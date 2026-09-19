@@ -26,5 +26,13 @@
     "education",
     "productivity",
     "developer"
+  ],
+  "shortcuts": [
+    {
+      "name": "Archive",
+      "short_name": "Archive",
+      "description": "Projects and growing personal archive",
+      "url": "/archive.html"
+    }
   ]
 }
