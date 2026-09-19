@@ -70,6 +70,7 @@ for (const test of cases) {
       }
     });
     document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+    if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
     await sleep(50);
   });
 
@@ -91,6 +92,14 @@ for (const test of cases) {
     assertions.axes = await page.locator('#researchAxes .research-axis').count();
     assertions.domains = await page.locator('#researchDomains .domain').count();
     assertions.projectRows = await page.locator('#projectDomainMap .project-domain-map-row').count();
+    assertions.skipLink = await page.locator('.skip-link').evaluate(el => {
+      const rect = el.getBoundingClientRect();
+      return {
+        top: Math.round(rect.top),
+        bottom: Math.round(rect.bottom),
+        focused: document.activeElement === el
+      };
+    });
     assertions.wordmark = await page.locator('.hero-wordmark').textContent();
     assertions.wordmarkVisual = await page.locator('.hero-wordmark').evaluate(el => {
       const rect = el.getBoundingClientRect();
@@ -121,7 +130,8 @@ for (const test of cases) {
       assertions.wordmarkVisual.height < 40 ||
       assertions.wordmarkVisual.opacity < .95 ||
       assertions.wordmarkVisual.visibility !== 'visible' ||
-      assertions.wordmarkVisual.display === 'none'
+      assertions.wordmarkVisual.display === 'none' ||
+      (assertions.skipLink && assertions.skipLink.bottom > 0 && !assertions.skipLink.focused)
     )) ||
     (test.path !== '/' && (assertions.domains < 1 || assertions.projects < 1));
 
