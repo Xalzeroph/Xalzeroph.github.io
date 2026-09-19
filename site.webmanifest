@@ -1,10 +1,10 @@
 {
-  "name": "Zihan Xu \u2014 Xalzeroph",
+  "name": "Zihan Xu — Xalzeroph",
   "short_name": "Xalzeroph",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f2f0ea",
-  "theme_color": "#10110f",
+  "theme_color": "#f2f0ea",
   "icons": [
     {
       "src": "/favicon.svg",
@@ -18,5 +18,13 @@
       "type": "image/png",
       "purpose": "any"
     }
+  ],
+  "id": "/",
+  "scope": "/",
+  "description": "Personal research and engineering homepage of Zihan Xu / Xalzeroph.",
+  "categories": [
+    "education",
+    "productivity",
+    "developer"
   ]
 }
