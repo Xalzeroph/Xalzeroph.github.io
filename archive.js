@@ -80,6 +80,8 @@
     item.classList.toggle('is-active', activeDomain === domain.slug);
     item.setAttribute('aria-pressed', String(activeDomain === domain.slug));
     item.setAttribute('aria-controls', 'archiveProjects');
+    item.setAttribute('aria-pressed', String(activeDomain === domain.slug));
+    item.setAttribute('aria-controls', 'archiveProjects');
 
     const number = document.createElement('i');
     number.textContent = String(index + 1).padStart(2, '0');
@@ -139,7 +141,11 @@
     history.replaceState(null, '', url);
 
     activeFilter = 'all';
-    filters.forEach(btn => btn.classList.toggle('is-active', btn.dataset.filter === 'all'));
+    filters.forEach(btn => {
+      const active = btn.dataset.filter === 'all';
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
     renderAll();
     document.querySelector('#projects')?.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth' });
   });
@@ -364,7 +370,12 @@
     });
     filters = [...filtersRoot.querySelectorAll('[data-filter]')];
     if (!filters.some(button => button.dataset.filter === activeFilter)) activeFilter = 'all';
-    filters.forEach(button => button.classList.toggle('is-active', button.dataset.filter === activeFilter));
+    filters.forEach(button => {
+      const active = button.dataset.filter === activeFilter;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
+      button.setAttribute('aria-controls', 'archiveProjects');
+    });
   }
 
   filtersRoot?.addEventListener('click', event => {
@@ -375,7 +386,11 @@
     const url = new URL(location.href);
     url.searchParams.delete('domain');
     history.replaceState(null, '', url);
-    filters.forEach(btn => btn.classList.toggle('is-active', btn === button));
+    filters.forEach(btn => {
+      const active = btn === button;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
     renderAll();
   });
 
@@ -396,10 +411,22 @@
       url.searchParams.delete('domain');
       history.replaceState(null, '', url);
 
-      filters.forEach(btn => btn.classList.toggle('is-active', btn.dataset.filter === 'all'));
+      filters.forEach(btn => {
+        const active = btn.dataset.filter === 'all';
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', String(active));
+      });
       renderAll();
       search?.blur();
     }
+  });
+
+  addEventListener('popstate', () => {
+    const requested = new URLSearchParams(location.search).get('domain') || '';
+    activeDomain = researchDomains.some(domain => domain.slug === requested) ? requested : '';
+    activeFilter = 'all';
+    rebuildFilters();
+    renderAll();
   });
 
   themeButton?.addEventListener('click', () => {
