@@ -1704,7 +1704,7 @@ html[data-theme="light"] .project:hover .project-wordmark {
 /* V8 — editorial rhythm, visual density, and unified type scale */
 :root {
   --text-xs: .72rem;
-  --text-sm: .84rem;
+  --text-sm: .89rem;
   --text-base: 1rem;
   --text-lg: clamp(1.24rem, 1.55vw, 1.46rem);
   --text-xl: clamp(2.75rem, 4.7vw, 4.55rem);
@@ -4409,4 +4409,37 @@ html[data-lang="zh"] .map-project-label b {
 /* V17.1 — scalable identity links */
 .identity-links-extra {
   display: contents;
+}
+
+
+/* V17.3 — editorial readability floor */
+.map-corner span,
+.map-domain-head span,
+.map-project-label span,
+.archive-project-index,
+.archive-row-meta,
+.archive-project-tags span,
+.archive-row-tags span {
+  font-size: max(.66rem, var(--text-xs));
+}
+
+.project-main > p,
+.axis-summary,
+.section-deck,
+.section-side,
+.about-copy > p:not(.about-lead),
+.method-step-copy p {
+  line-height: 1.68;
+}
+
+@media (max-width: 560px) {
+  .project-main > p,
+  .axis-summary,
+  .axis-question,
+  .section-deck,
+  .section-side,
+  .about-copy > p:not(.about-lead),
+  .method-step-copy p {
+    font-size: .9rem;
+  }
 }
