@@ -18,6 +18,64 @@ window.XALZEROPH_DATA = Object.freeze({
       zh: "从未知出发，穿过零，走向无限。"
     }
   },
+  researchAxes: [
+    {
+      slug: "systems",
+      code: "A / 01",
+      label: { en: "Systems", zh: "系统" },
+      title: { en: "Open-source systems research", zh: "开源系统研究" },
+      summary: {
+        en: "Architectures and infrastructure that make complex systems explicit, inspectable, and reusable.",
+        zh: "研究复杂系统的架构与基础设施，让结构显式、可检查、可复用。"
+      },
+      question: {
+        en: "How should a system be structured so new ideas remain easy to test?",
+        zh: "系统应如何组织，才能让新想法持续保持易于验证？"
+      }
+    },
+    {
+      slug: "modeling",
+      code: "B / 02",
+      label: { en: "Modeling", zh: "建模" },
+      title: { en: "Mathematical modeling", zh: "数学建模" },
+      summary: {
+        en: "Turning real processes into explicit assumptions, variables, constraints, and measurable dynamics.",
+        zh: "把真实过程转化为显式假设、变量、约束与可测量的动态。"
+      },
+      question: {
+        en: "What is the smallest model that still preserves the structure that matters?",
+        zh: "什么是仍能保留关键结构的最小模型？"
+      }
+    },
+    {
+      slug: "intelligence",
+      code: "C / 03",
+      label: { en: "Intelligence", zh: "智能" },
+      title: { en: "Intelligent systems", zh: "智能系统" },
+      summary: {
+        en: "Agents, memory, multimodality, embodiment, and adaptive behavior across changing environments.",
+        zh: "涵盖智能体、记忆、多模态、具身与变化环境中的自适应行为。"
+      },
+      question: {
+        en: "How can intelligent behavior remain adaptive without becoming opaque?",
+        zh: "智能行为如何保持自适应，同时不变得不可解释？"
+      }
+    },
+    {
+      slug: "engineering",
+      code: "D / 04",
+      label: { en: "Engineering", zh: "工程" },
+      title: { en: "Reliable engineering", zh: "可靠工程" },
+      summary: {
+        en: "Reproducibility, testing, observability, recovery, and operational discipline around real systems.",
+        zh: "关注可复现性、测试、可观测性、恢复与真实系统的运行纪律。"
+      },
+      question: {
+        en: "How do we make ambitious systems remain trustworthy under real constraints?",
+        zh: "高强度系统如何在真实约束下仍然保持可信？"
+      }
+    }
+  ],
   researchDomains: [
     {
       slug: "agents",
