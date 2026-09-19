@@ -56,6 +56,8 @@ for (const test of cases) {
     scrollTo(0, max);
     await sleep(80);
     scrollTo(0, 0);
+    dispatchEvent(new Event('scroll'));
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
     await sleep(80);
 
     // Full-page Chromium screenshots can skip offscreen content when
