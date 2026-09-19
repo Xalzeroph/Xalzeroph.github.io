@@ -212,4 +212,16 @@ Archive filtering supports:
 
 ## Design revision
 
-V16.1 pushes the site further from a portfolio template toward a long-lived research index. The research architecture is now fully encoded (`axes ↔ domains ↔ projects`): domains declare their durable research axes, and projects declare their domains. Selected Work gains a Project × Domain Map that communicates project coverage visually instead of adding more prose. Integrity validation now covers bilingual domain labels, project-domain references, script syntax, CSS structure, internal anchors, no-JavaScript fallbacks, system-language behavior, full Xalzeroph branding, sitemap coverage, and the project map host/renderer. The social-share visual is also aligned with the current pure-black/white Xalzeroph identity.
+V17 turns the current architecture into a more durable editorial system rather than continuing to layer portfolio components.
+
+Key changes:
+
+- Mobile is treated as an independent composition: Selected Work stacks cleanly, the dense Project × Domain matrix stays desktop-only on Home, and research domains use a compact mobile mosaic.
+- The public brand is consistently **Xalzeroph**. Small icon surfaces use a single `X`; legacy `XZ` marks are forbidden by integrity checks.
+- Research remains fully encoded as `axes ↔ domains ↔ projects`, with domain coverage visualized on Home and filterable in Archive.
+- Public identity links live in `profile.links`, so future verified Scholar / DBLP / CV / institutional links can be added once without rewriting multiple pages.
+- Experience / Publications / Writing / Talks support stable slugs, automatic chronological sorting, optional organization / venue / role / tags, bilingual copy, and `featured` promotion to Home.
+- Archive search, project categories, and research-domain views are shareable through URL state and restore correctly through browser history.
+- Obsolete Research Card / Principle Card / Hero Alias CSS has been removed; CI prevents those retired component selectors from returning.
+- The editorial readability floor is slightly higher for supporting prose while index/coordinate typography remains intentionally small.
+- Two automated gates protect the site: zero-dependency **Site Integrity** plus real-Chromium **Visual Audit** across desktop/mobile, light/dark, English/Chinese, and shareable Archive states.
