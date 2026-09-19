@@ -88,6 +88,18 @@ for (const test of cases) {
   await page.screenshot({ path: screenshot, fullPage: true });
 
   const assertions = {};
+  assertions.skipLinkVisual = await page.locator('.skip-link').evaluate(el => {
+    const rect = el.getBoundingClientRect();
+    const style = getComputedStyle(el);
+    return {
+      top: Math.round(rect.top),
+      bottom: Math.round(rect.bottom),
+      opacity: Number(style.opacity),
+      display: style.display,
+      visibility: style.visibility
+    };
+  });
+
   if (test.path === '/') {
     assertions.axes = await page.locator('#researchAxes .research-axis').count();
     assertions.domains = await page.locator('#researchDomains .domain').count();
@@ -112,6 +124,18 @@ for (const test of cases) {
         display: style.display
       };
     });
+
+    assertions.projectMapDisplay = await page.locator('#projectDomainMap').evaluate(el => getComputedStyle(el).display);
+
+    if (test.mobile) {
+      const titleBox = await page.locator('#work-title').boundingBox();
+      const sideBox = await page.locator('#work .section-side').boundingBox();
+      assertions.workMobileLayout = {
+        titleBottom: titleBox ? Math.round(titleBox.y + titleBox.height) : null,
+        sideTop: sideBox ? Math.round(sideBox.y) : null,
+        gap: titleBox && sideBox ? Math.round(sideBox.y - (titleBox.y + titleBox.height)) : null
+      };
+    }
   } else {
     assertions.domains = await page.locator('#archiveDomains .domain').count();
     assertions.projects = await page.locator('#archiveProjects .archive-project').count();
