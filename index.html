@@ -307,25 +307,39 @@
         <p class="section-deck">Make assumptions explicit enough that software, experiments, and evidence can disagree.</p>
       </div>
 
-      <div class="principles" role="list">
-        <article class="principle reveal" data-delay="0" data-ghost="C" role="listitem">
-          <div class="principle-top"><span class="principle-number">I</span><span class="principle-key">structure</span></div>
+      <div class="method-flow reveal" role="list" aria-label="Research method">
+        <div class="method-rail" aria-hidden="true"><i></i><i></i><i></i></div>
+
+        <article class="method-step" data-method="compose" role="listitem">
+          <div class="method-step-meta"><span>01</span><b>Structure</b></div>
           <div class="method-glyph glyph-compose" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
-          <h3>Compose</h3>
-          <p>Separate what should vary from what should stay dependable.</p>
+          <div class="method-step-copy">
+            <h3>Compose</h3>
+            <p>Separate what should vary from what should stay dependable.</p>
+          </div>
         </article>
-        <article class="principle reveal" data-delay="1" data-ghost="M" role="listitem">
-          <div class="principle-top"><span class="principle-number">II</span><span class="principle-key">signal</span></div>
+
+        <article class="method-step" data-method="measure" role="listitem">
+          <div class="method-step-meta"><span>02</span><b>Signal</b></div>
           <div class="method-glyph glyph-measure" aria-hidden="true"><i></i><i></i><i></i><i></i><span></span></div>
-          <h3>Measure</h3>
-          <p>Turn behavior into observable state and controlled comparison.</p>
+          <div class="method-step-copy">
+            <h3>Measure</h3>
+            <p>Turn behavior into observable state and controlled comparison.</p>
+          </div>
         </article>
-        <article class="principle reveal" data-delay="2" data-ghost="V" role="listitem">
-          <div class="principle-top"><span class="principle-number">III</span><span class="principle-key">evidence</span></div>
+
+        <article class="method-step" data-method="verify" role="listitem">
+          <div class="method-step-meta"><span>03</span><b>Evidence</b></div>
           <div class="method-glyph glyph-verify" aria-hidden="true"><i></i><i></i><span>✓</span></div>
-          <h3>Verify</h3>
-          <p>Preserve provenance and evidence so results can be challenged.</p>
+          <div class="method-step-copy">
+            <h3>Verify</h3>
+            <p>Preserve provenance and evidence so results can be challenged.</p>
+          </div>
         </article>
+      </div>
+
+      <div class="method-loop reveal" aria-hidden="true">
+        <span>Question</span><i></i><span>Structure</span><i></i><span>Signal</span><i></i><span>Evidence</span><i></i><span>Next question</span>
       </div>
     </section>
 
