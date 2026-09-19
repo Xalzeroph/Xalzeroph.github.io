@@ -398,3 +398,22 @@
 .archive-domain .domain-project-count::after {
   content: "";
 }
+
+
+/* V13.2 — project-to-domain map */
+.archive-project-domain-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 11px;
+}
+
+.archive-project-domain-list span {
+  padding: 4px 7px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--soft);
+  font-size: .6rem;
+  letter-spacing: .035em;
+  text-transform: none;
+}
