@@ -557,3 +557,53 @@
     min-height: 126px;
   }
 }
+
+
+/* V17.2 — scalable long-term archive rows */
+.archive-row-context {
+  display: block;
+  margin-top: 7px;
+  color: var(--soft);
+  font-size: .68rem;
+  font-weight: 650;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.archive-row-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 13px;
+}
+
+.archive-row-tags span {
+  padding: 4px 7px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--soft);
+  font-size: .61rem;
+}
+
+.archive-row-arrow {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.archive-row[id] {
+  scroll-margin-top: 96px;
+}
+
+.archive-row:target {
+  background: var(--ghost);
+}
+
+@media (max-width: 620px) {
+  .archive-row-context {
+    font-size: .64rem;
+  }
+
+  .archive-row-tags {
+    margin-top: 10px;
+  }
+}
