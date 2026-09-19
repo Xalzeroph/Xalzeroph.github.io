@@ -2,6 +2,20 @@
 
 Personal research and engineering site for **Zihan Xu / Xalzeroph**.
 
+## Identity authority
+
+The GitHub profile README is the semantic authority for the public identity layer.
+
+Core signature:
+
+> Questions become models. Models become code. Reality tests both.
+
+Current focus:
+
+> Open-source systems research, mathematical modeling, and reliable engineering.
+
+The homepage must not collapse the overall identity into one current subfield such as agent systems. AI agents, memory, multimodal intelligence, embodied intelligence, quantitative systems, and research infrastructure are project/research lanes under a broader systems + modeling + engineering identity.
+
 ## Product model
 
 The site is designed as two layers rather than one endlessly growing homepage:
@@ -104,4 +118,4 @@ Then open `http://localhost:8000`.
 
 ## Design revision
 
-V10 turns the site from a static portfolio into a durable personal publishing architecture. The homepage remains a curated high-signal surface; `archive.html` becomes the growing index. V10.1 adds data-driven project categories, full-archive search, and automatic homepage promotion for featured milestones. Future repositories, stronger career milestones, publications, writing, and talks are additive rather than redesign triggers.
+V11 re-centers the homepage around the GitHub profile identity. Xalzeroph becomes the dominant hero wordmark; Zihan Xu becomes the human-name anchor; the exact profile signature drives the hero narrative; and the current focus is broadened to open-source systems research, mathematical modeling, and reliable engineering. AI/agent work remains visible as one research lane rather than defining the entire site. The complete X / ZERO / ALEPH / Borges identity story is preserved in About.
