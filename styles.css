@@ -3887,3 +3887,102 @@ html[data-lang="zh"] .method-step-copy h3 {
     transform: none;
   }
 }
+
+
+/* V14.1 — Xalzeroph name anatomy */
+.name-anatomy {
+  margin-top: clamp(34px,4vw,54px);
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.name-letters {
+  display: grid;
+  grid-template-columns: repeat(9,minmax(0,1fr));
+  gap: 0;
+  max-width: 620px;
+  border-left: 1px solid var(--line);
+  border-top: 1px solid var(--line);
+}
+
+.name-letters span {
+  min-height: clamp(58px,6vw,82px);
+  display: grid;
+  place-items: center;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1.55rem,2.4vw,2.5rem);
+  font-style: italic;
+  transition: background .25s ease, color .25s ease;
+}
+
+.name-letters .letter-zero {
+  background: color-mix(in srgb,var(--ink) 4%,transparent);
+}
+
+.name-letters .letter-shared {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.name-traces {
+  max-width: 620px;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1.5fr auto;
+  gap: 18px;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.trace {
+  display: grid;
+  grid-template-columns: minmax(20px,1fr) auto;
+  gap: 8px;
+  align-items: center;
+  color: var(--soft);
+  font-size: .62rem;
+  letter-spacing: .12em;
+}
+
+.trace i {
+  height: 1px;
+  background: var(--line-strong);
+}
+
+.trace-zero i {
+  background: repeating-linear-gradient(90deg,var(--line-strong) 0 9px,transparent 9px 14px);
+}
+
+.trace-aleph i {
+  background: repeating-linear-gradient(90deg,var(--line-strong) 0 1px,transparent 1px 7px);
+}
+
+.trace b {
+  font-weight: 700;
+}
+
+.trace-aleph-zero {
+  display: block;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-style: italic;
+  letter-spacing: 0;
+}
+
+@media (max-width: 680px) {
+  .name-letters {
+    max-width: 100%;
+  }
+
+  .name-letters span {
+    min-height: 52px;
+    font-size: 1.4rem;
+  }
+
+  .name-traces {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
