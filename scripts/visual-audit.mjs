@@ -1,0 +1,115 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { chromium } from 'playwright';
+
+const base = process.env.BASE_URL || 'http://127.0.0.1:8000';
+const outDir = process.env.ARTIFACT_DIR || 'artifacts';
+await fs.mkdir(outDir, { recursive: true });
+
+const browser = await chromium.launch({ headless: true });
+const results = [];
+let failed = false;
+
+const cases = [
+  { name: 'home-desktop-light-en', path: '/', width: 1440, height: 1000, theme: 'light', lang: 'en' },
+  { name: 'home-desktop-dark-en', path: '/', width: 1440, height: 1000, theme: 'dark', lang: 'en' },
+  { name: 'home-mobile-light-en', path: '/', width: 390, height: 844, theme: 'light', lang: 'en', mobile: true },
+  { name: 'home-mobile-light-zh', path: '/', width: 390, height: 844, theme: 'light', lang: 'zh', mobile: true },
+  { name: 'archive-desktop-light-en', path: '/archive.html', width: 1440, height: 1000, theme: 'light', lang: 'en' },
+  { name: 'archive-mobile-light-en', path: '/archive.html', width: 390, height: 844, theme: 'light', lang: 'en', mobile: true }
+];
+
+for (const test of cases) {
+  const context = await browser.newContext({
+    viewport: { width: test.width, height: test.height },
+    deviceScaleFactor: 1,
+    isMobile: Boolean(test.mobile),
+    hasTouch: Boolean(test.mobile)
+  });
+
+  await context.addInitScript(({ theme, lang }) => {
+    localStorage.setItem('theme', theme);
+    localStorage.setItem('lang', lang);
+  }, { theme: test.theme, lang: test.lang });
+
+  const page = await context.newPage();
+  const consoleErrors = [];
+  const pageErrors = [];
+
+  page.on('console', message => {
+    if (message.type() === 'error') consoleErrors.push(message.text());
+  });
+  page.on('pageerror', error => pageErrors.push(error.message));
+
+  await page.goto(base + test.path, { waitUntil: 'networkidle' });
+  await page.waitForTimeout(350);
+
+  const metrics = await page.evaluate(() => ({
+    scrollWidth: document.documentElement.scrollWidth,
+    clientWidth: document.documentElement.clientWidth,
+    scrollHeight: document.documentElement.scrollHeight,
+    clientHeight: document.documentElement.clientHeight,
+    lang: document.documentElement.dataset.lang,
+    theme: document.documentElement.dataset.theme
+  }));
+
+  const overflow = metrics.scrollWidth - metrics.clientWidth;
+  const screenshot = path.join(outDir, test.name + '.png');
+  await page.screenshot({ path: screenshot, fullPage: true });
+
+  const assertions = {};
+  if (test.path === '/') {
+    assertions.axes = await page.locator('#researchAxes .research-axis').count();
+    assertions.domains = await page.locator('#researchDomains .domain').count();
+    assertions.projectRows = await page.locator('#projectDomainMap .project-domain-map-row').count();
+    assertions.wordmark = await page.locator('.hero-wordmark').textContent();
+  } else {
+    assertions.domains = await page.locator('#archiveDomains .domain').count();
+    assertions.projects = await page.locator('#archiveProjects .archive-project').count();
+  }
+
+  const structuralFailure =
+    overflow > 1 ||
+    consoleErrors.length > 0 ||
+    pageErrors.length > 0 ||
+    (test.path === '/' && (assertions.axes < 1 || assertions.domains < 1 || assertions.projectRows < 1)) ||
+    (test.path !== '/' && (assertions.domains < 1 || assertions.projects < 1));
+
+  if (structuralFailure) failed = true;
+
+  results.push({
+    ...test,
+    metrics,
+    horizontalOverflowPx: overflow,
+    assertions,
+    consoleErrors,
+    pageErrors,
+    screenshot
+  });
+
+  await context.close();
+}
+
+await browser.close();
+await fs.writeFile(
+  path.join(outDir, 'visual-audit.json'),
+  JSON.stringify({ generatedAt: new Date().toISOString(), base, failed, results }, null, 2)
+);
+
+for (const result of results) {
+  console.log(
+    '[visual-audit]',
+    result.name,
+    'overflow=' + result.horizontalOverflowPx,
+    'lang=' + result.metrics.lang,
+    'theme=' + result.metrics.theme,
+    JSON.stringify(result.assertions)
+  );
+}
+
+if (failed) {
+  console.error('[visual-audit] structural visual audit failed');
+  process.exit(1);
+}
+
+console.log('[visual-audit] ok');
