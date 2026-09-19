@@ -4262,3 +4262,18 @@ html[data-lang="zh"] .map-project-label b {
     color: var(--soft);
   }
 }
+
+
+/* V16.2 — identity must never depend on scroll reveal */
+.js .hero-title.reveal,
+.js .hero-title.reveal.visible {
+  opacity: 1;
+  transform: none;
+  clip-path: none;
+  transition: none;
+}
+
+.hero-wordmark {
+  opacity: 1;
+  visibility: visible;
+}
