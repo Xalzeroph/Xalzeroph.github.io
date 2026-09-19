@@ -2977,3 +2977,190 @@ h2,
     grid-column: 1 / -1;
   }
 }
+
+
+/* V11 — Xalzeroph-first identity and broad research framing */
+.hero {
+  grid-template-columns: minmax(0, 1.28fr) minmax(360px, .72fr);
+  gap: clamp(42px, 5vw, 76px);
+}
+
+.hero-copy {
+  max-width: none;
+}
+
+.hero-meta {
+  max-width: 880px;
+}
+
+.hero-title {
+  margin-top: clamp(34px, 4vw, 52px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.hero-wordmark {
+  display: block;
+  margin-left: -.055em;
+  font-family: var(--serif);
+  font-size: clamp(5.6rem, 10.8vw, 11.2rem);
+  font-style: italic;
+  font-weight: 400;
+  line-height: .76;
+  letter-spacing: -.085em;
+  white-space: nowrap;
+}
+
+.hero-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  max-width: none;
+  font-family: var(--sans);
+  font-size: .82rem;
+  font-weight: 720;
+  line-height: 1;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.hero-name::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: var(--ink);
+}
+
+.hero-name::after {
+  content: "/ Zihan Xu";
+  font: inherit;
+  letter-spacing: inherit;
+  color: transparent;
+  display: none;
+}
+
+.hero-signature {
+  max-width: 720px;
+  margin-top: clamp(30px, 3vw, 42px);
+  font-family: var(--serif);
+  font-size: clamp(1.34rem, 2vw, 1.78rem);
+  line-height: 1.38;
+  letter-spacing: -.025em;
+}
+
+.hero-signature strong {
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .17em;
+  text-decoration-color: var(--line-strong);
+}
+
+.hero-focus {
+  color: var(--muted);
+  font-size: .78rem;
+  letter-spacing: .06em;
+}
+
+.hero-visual {
+  width: min(36vw, 450px);
+  align-self: center;
+}
+
+.origin {
+  font-size: clamp(4.7rem, 9vw, 8rem);
+}
+
+.idea-flow {
+  width: min(100%, 700px);
+}
+
+.thesis-band {
+  min-height: 250px;
+}
+
+.thesis-copy {
+  max-width: 840px;
+}
+
+.research-constellation {
+  height: clamp(240px, 26vw, 340px);
+}
+
+.node-model { left: 9%; top: 29%; }
+.node-memory { right: 12%; top: 26%; }
+.node-world { left: 15%; bottom: 22%; }
+.node-evidence { right: 10%; bottom: 20%; }
+
+html[data-lang="zh"] .hero-wordmark {
+  font-family: var(--serif);
+  letter-spacing: -.085em;
+}
+
+html[data-lang="zh"] .hero-name {
+  font-family: var(--sans);
+  letter-spacing: .12em;
+}
+
+html[data-lang="zh"] .hero-signature {
+  font-family: var(--serif-zh);
+  line-height: 1.55;
+  letter-spacing: -.015em;
+}
+
+@media (max-width: 1040px) {
+  .hero {
+    grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr);
+  }
+
+  .hero-wordmark {
+    font-size: clamp(5rem, 10vw, 8rem);
+  }
+
+  .hero-visual {
+    width: min(35vw, 390px);
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-wordmark {
+    font-size: clamp(4.5rem, 19vw, 7.2rem);
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-name {
+    font-size: .74rem;
+  }
+
+  .hero-signature {
+    max-width: 34ch;
+  }
+
+  .hero-visual {
+    width: min(86vw, 410px);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-wordmark {
+    font-size: 17.5vw;
+    letter-spacing: -.075em;
+  }
+
+  .hero-meta {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .availability {
+    max-width: none;
+    text-align: left;
+  }
+}
