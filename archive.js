@@ -8,7 +8,9 @@
   const search = document.querySelector('#archiveSearch');
   const projectRoot = document.querySelector('#archiveProjects');
   const empty = document.querySelector('#archiveEmpty');
-  const filters = [...document.querySelectorAll('[data-filter]')];
+  const filtersRoot = document.querySelector('#archiveFilters');
+  let filters = [...document.querySelectorAll('[data-filter]')];
+  const categoryLabels = data.projectCategories || {};
   const progress = document.querySelector('#archiveProgress');
   const header = document.querySelector('#archiveHeader');
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -61,8 +63,8 @@
     search?.setAttribute('placeholder', t('searchPlaceholder'));
     langButton?.setAttribute('aria-label', lang() === 'zh' ? strings.zh.toEnglish : strings.en.toChinese);
     applyTheme(root.dataset.theme || 'light');
-    renderProjects();
-    renderCollections();
+    rebuildFilters();
+    renderAll();
   }
 
   function createProject(project, index) {
@@ -101,9 +103,19 @@
     return a;
   }
 
+  function query() {
+    return (search?.value || '').trim().toLowerCase();
+  }
+
+  function matchesQuery(value) {
+    const q = query();
+    if (!q) return true;
+    return JSON.stringify(value).toLowerCase().includes(q);
+  }
+
   function renderProjects() {
-    if (!projectRoot) return;
-    const q = (search?.value || '').trim().toLowerCase();
+    if (!projectRoot) return 0;
+    const q = query();
     const visible = projects.filter(project => {
       const matchesFilter = activeFilter === 'all' || project.category === activeFilter;
       const haystack = [
@@ -117,24 +129,31 @@
 
     projectRoot.replaceChildren(...visible.map((project, index) => createProject(project, index)));
     document.querySelector('#projectCount').textContent = String(projects.length).padStart(2, '0');
-    if (empty) empty.hidden = visible.length !== 0;
+    return visible.length;
   }
 
   function renderCollections() {
+    let visibleTotal = 0;
     ['experience','publications','writing','talks'].forEach(name => {
       const items = Array.isArray(data[name]) ? data[name] : [];
       const section = document.querySelector(`[data-collection="${name}"]`);
       const nav = document.querySelector(`[data-archive-nav="${name}"]`);
       if (!section) return;
-      section.hidden = items.length === 0;
       if (nav) nav.hidden = items.length === 0;
-      if (!items.length) return;
+      if (!items.length) {
+        section.hidden = true;
+        return;
+      }
+
+      const visibleItems = items.filter(matchesQuery);
+      section.hidden = visibleItems.length === 0;
+      visibleTotal += visibleItems.length;
 
       const count = section.querySelector('[data-count]');
       if (count) count.textContent = String(items.length).padStart(2, '0');
       const rootEl = section.querySelector('[data-render]');
       if (!rootEl) return;
-      rootEl.replaceChildren(...items.map(item => {
+      rootEl.replaceChildren(...visibleItems.map(item => {
         const row = document.createElement(item.url ? 'a' : 'article');
         row.className = 'archive-row';
         if (item.url) row.href = item.url;
@@ -160,15 +179,36 @@
         return row;
       }));
     });
+    return visibleTotal;
   }
 
-  filters.forEach(button => button.addEventListener('click', () => {
-    activeFilter = button.dataset.filter || 'all';
-    filters.forEach(btn => btn.classList.toggle('is-active', btn === button));
-    renderProjects();
-  }));
+  function renderAll() {
+    const projectMatches = renderProjects();
+    const collectionMatches = renderCollections();
+    if (empty) empty.hidden = projectMatches + collectionMatches !== 0;
+  }
 
-  search?.addEventListener('input', renderProjects);
+  function rebuildFilters() {
+    if (!filtersRoot) return;
+    const categories = [...new Set(projects.map(project => project.category).filter(Boolean))];
+    filtersRoot.querySelectorAll('[data-generated-filter]').forEach(node => node.remove());
+    categories.forEach(category => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.filter = category;
+      button.dataset.generatedFilter = 'true';
+      button.textContent = categoryLabels[category]?.[lang()] || categoryLabels[category]?.en || category;
+      filtersRoot.appendChild(button);
+    });
+    filters = [...filtersRoot.querySelectorAll('[data-filter]')];
+    filters.forEach(button => button.addEventListener('click', () => {
+      activeFilter = button.dataset.filter || 'all';
+      filters.forEach(btn => btn.classList.toggle('is-active', btn === button));
+      renderAll();
+    }));
+  }
+
+  search?.addEventListener('input', renderAll);
   document.addEventListener('keydown', event => {
     if (event.key === '/' && !event.metaKey && !event.ctrlKey && document.activeElement !== search) {
       event.preventDefault();
