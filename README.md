@@ -47,4 +47,4 @@ The repository should be named exactly `Xalzeroph.github.io` and published from 
 
 ## Design revision
 
-V5 adds editorial section navigation, distinct flagship-project geometry, refined typography, motion, dark-mode depth, safe-area handling, and performance-oriented rendering while keeping the site framework-free.
+V6 deepens the same design system rather than replacing it: cursor-aware ambient depth, scroll-driven editorial motion, refined dark-mode material, project-specific sigil choreography, active navigation underlines, section-boundary animation, and compact mobile-header behavior. The site remains framework-free, accessible, and reduced-motion aware.
