@@ -998,3 +998,457 @@ html[data-theme="dark"] .section-rail { mix-blend-mode: screen; }
 @media (prefers-reduced-motion: reduce) {
   .hero-mark::after, .palette[open] { animation: none !important; }
 }
+
+/* V6 — spatial polish, material depth, and motion hierarchy */
+:root {
+  --ease-out: cubic-bezier(.16,.8,.24,1);
+  --ease-spring: cubic-bezier(.2,.9,.2,1.08);
+  --header-h: 72px;
+  --cursor-x: 50vw;
+  --cursor-y: 18vh;
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+html {
+  scrollbar-gutter: stable;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background:
+    radial-gradient(920px 520px at var(--cursor-x) var(--cursor-y), color-mix(in srgb, var(--ink) 2.2%, transparent), transparent 72%),
+    var(--bg);
+  transition: background-color .35s ease, color .35s ease;
+}
+
+html[data-theme="dark"] {
+  --bg: #0a0b0c;
+  --paper: #101214;
+  --ink: #ece9e0;
+  --muted: #9b9c97;
+  --soft: #6e706c;
+  --line: rgba(236, 233, 224, .12);
+  --line-strong: rgba(236, 233, 224, .26);
+  --ghost: rgba(236, 233, 224, .045);
+  --glass: rgba(10, 11, 12, .72);
+  --shadow: 0 30px 90px rgba(0,0,0,.32);
+}
+
+html[data-theme="dark"] body {
+  background:
+    radial-gradient(980px 580px at var(--cursor-x) var(--cursor-y), rgba(255,255,255,.026), transparent 72%),
+    linear-gradient(180deg, #0a0b0c 0%, #0b0c0d 46%, #090a0b 100%);
+}
+
+.site-header {
+  transition:
+    transform .45s var(--ease-out),
+    background-color .3s ease,
+    border-color .3s ease,
+    box-shadow .3s ease;
+}
+
+.site-header.is-hidden {
+  transform: translateY(calc(-100% - env(safe-area-inset-top)));
+}
+
+.site-header.is-scrolled {
+  box-shadow: 0 14px 40px color-mix(in srgb, var(--ink) 5%, transparent);
+}
+
+.nav a {
+  position: relative;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: -.52rem;
+  height: 1px;
+  background: var(--ink);
+  transition: right .38s var(--ease-out);
+}
+
+.nav a:hover::after,
+.nav a[aria-current="true"]::after {
+  right: 0;
+}
+
+.brand-x,
+.brand-z {
+  display: inline-block;
+  transition: transform .4s var(--ease-spring), opacity .25s ease;
+}
+
+.brand:hover .brand-x {
+  transform: translate(-1px,-1px) rotate(-5deg);
+}
+
+.brand:hover .brand-z {
+  transform: translate(1px,1px) rotate(5deg);
+}
+
+.hero {
+  min-height: min(960px, calc(100svh - 10px));
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+  background-size: 8.333% 100%, 100% 12.5%;
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,.36), transparent 82%);
+  opacity: .16;
+}
+
+.hero-copy,
+.hero-visual,
+.hero-scroll {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-name {
+  letter-spacing: -.072em;
+}
+
+.hero-alias {
+  transform-origin: left center;
+  transition: letter-spacing .4s var(--ease-out), opacity .3s ease;
+}
+
+.hero-title:hover .hero-alias {
+  letter-spacing: .018em;
+  opacity: .78;
+}
+
+.hero-visual {
+  perspective: 900px;
+}
+
+.hero-mark {
+  transform-style: preserve-3d;
+  filter: drop-shadow(0 26px 45px color-mix(in srgb, var(--ink) 7%, transparent));
+}
+
+.hero-mark::before {
+  content: "";
+  position: absolute;
+  inset: -7%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, transparent 48%, color-mix(in srgb, var(--ink) 2.2%, transparent) 49%, transparent 66%);
+  transform: translateZ(-1px);
+}
+
+.hero-scroll span {
+  animation: scroll-pulse 2.1s ease-in-out infinite;
+}
+
+.thesis-band {
+  border-block: 1px solid var(--line);
+  background:
+    linear-gradient(90deg, transparent, color-mix(in srgb, var(--ink) 1.4%, transparent) 50%, transparent);
+}
+
+.section {
+  position: relative;
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: min(var(--max), calc(100% - 48px));
+  height: 1px;
+  transform: translateX(-50%) scaleX(.15);
+  transform-origin: left;
+  background: var(--line);
+  opacity: .65;
+  transition: transform .9s var(--ease-out);
+}
+
+.section:has(.visible)::before {
+  transform: translateX(-50%) scaleX(1);
+}
+
+.section-head h2 {
+  letter-spacing: -.055em;
+}
+
+.section-index {
+  transition: transform .6s var(--ease-out), color .3s ease;
+}
+
+.section:hover > .section-index {
+  transform: translateY(-4px);
+  color: var(--line-strong);
+}
+
+.research-card {
+  transform-style: preserve-3d;
+  transition:
+    transform .45s var(--ease-out),
+    background-color .3s ease,
+    border-color .3s ease,
+    box-shadow .35s ease;
+}
+
+.research-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 70px color-mix(in srgb, var(--ink) 6%, transparent);
+}
+
+.card-watermark {
+  transition: transform .55s var(--ease-out), opacity .35s ease;
+}
+
+.research-card:hover .card-watermark {
+  transform: translate(-6px,-5px) rotate(-3deg);
+  opacity: .9;
+}
+
+.project {
+  --sigil-rx: 0deg;
+  --sigil-ry: 0deg;
+  --sigil-tx: 0px;
+  --sigil-ty: 0px;
+  isolation: isolate;
+}
+
+.project::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(560px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--ink) 4.4%, transparent), transparent 44%);
+  opacity: 0;
+  transition: opacity .35s ease;
+  pointer-events: none;
+}
+
+.project:hover::after {
+  opacity: 1;
+}
+
+.project-main h3 {
+  transition: letter-spacing .42s var(--ease-out), transform .42s var(--ease-out);
+}
+
+.project:hover .project-main h3 {
+  letter-spacing: -.058em;
+  transform: translateX(4px);
+}
+
+.project-sigil {
+  transform:
+    perspective(520px)
+    translate3d(var(--sigil-tx), var(--sigil-ty), 0)
+    rotateX(var(--sigil-rx))
+    rotateY(var(--sigil-ry));
+  transition:
+    transform .2s ease-out,
+    border-color .3s ease,
+    color .3s ease,
+    box-shadow .35s ease;
+  will-change: transform;
+}
+
+.project:hover .project-sigil {
+  box-shadow:
+    0 18px 50px color-mix(in srgb, var(--ink) 7%, transparent),
+    inset 0 0 0 1px color-mix(in srgb, var(--ink) 4%, transparent);
+}
+
+.project[data-project="noetrium"]:hover .project-sigil {
+  animation: sigil-orbit 10s linear infinite;
+}
+
+.project[data-project="anchorbell"]:hover .project-sigil i:nth-of-type(2) {
+  animation: bell-swing 1.8s ease-in-out infinite;
+  transform-origin: 50% -24px;
+}
+
+.project[data-project="charterion"]:hover .project-sigil i {
+  animation: node-pulse 1.6s ease-in-out infinite alternate;
+}
+
+.project[data-project="charterion"]:hover .project-sigil i:nth-of-type(2) {
+  animation-delay: .35s;
+}
+
+.project-arrow {
+  transition: transform .4s var(--ease-spring), background-color .3s ease, color .3s ease;
+}
+
+.project:hover .project-arrow {
+  transform: translate(4px,-4px) rotate(4deg);
+}
+
+.project:hover .project-arrow span {
+  display: inline-block;
+  transform: rotate(-4deg);
+}
+
+.principle {
+  transition: transform .45s var(--ease-out), box-shadow .35s ease, background-color .3s ease;
+}
+
+.principle:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 64px color-mix(in srgb, var(--ink) 5%, transparent);
+}
+
+.name-story {
+  transition: border-color .3s ease, background-color .3s ease;
+}
+
+.name-story[open] {
+  border-color: var(--line-strong);
+  background: color-mix(in srgb, var(--paper) 82%, transparent);
+}
+
+.footer {
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: "X / Z";
+  position: absolute;
+  right: 0;
+  bottom: -.22em;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(5rem, 12vw, 10rem);
+  color: color-mix(in srgb, var(--ink) 2.6%, transparent);
+  pointer-events: none;
+}
+
+@keyframes scroll-pulse {
+  0%, 100% { transform: scaleY(.45); opacity: .4; transform-origin: top; }
+  50% { transform: scaleY(1); opacity: 1; transform-origin: top; }
+}
+
+@keyframes sigil-orbit {
+  from { rotate: 0deg; }
+  to { rotate: 360deg; }
+}
+
+@keyframes bell-swing {
+  0%,100% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+}
+
+@keyframes node-pulse {
+  from { transform: scale(.8); opacity: .55; }
+  to { transform: scale(1.25); opacity: 1; }
+}
+
+@supports (animation-timeline: view()) {
+  .thesis-band::after {
+    animation: thesis-drift linear both;
+    animation-timeline: view();
+    animation-range: entry 0% exit 100%;
+  }
+
+  .section-index {
+    animation: index-drift linear both;
+    animation-timeline: view();
+    animation-range: entry 0% exit 100%;
+  }
+
+  .project-wordmark {
+    animation: wordmark-drift linear both;
+    animation-timeline: view();
+    animation-range: entry 0% exit 100%;
+  }
+
+  @keyframes thesis-drift {
+    from { transform: translateX(5vw); }
+    to { transform: translateX(-5vw); }
+  }
+
+  @keyframes index-drift {
+    from { transform: translateY(22px); }
+    to { transform: translateY(-22px); }
+  }
+
+  @keyframes wordmark-drift {
+    from { translate: 22px -50%; }
+    to { translate: -22px -50%; }
+  }
+}
+
+@supports (-webkit-touch-callout: none) {
+  .hero {
+    min-height: calc(100svh - env(safe-area-inset-top));
+  }
+
+  .site-header {
+    backdrop-filter: saturate(135%) blur(18px);
+    -webkit-backdrop-filter: saturate(135%) blur(18px);
+  }
+}
+
+@media (max-width: 860px) {
+  :root { --header-h: 64px; }
+
+  .site-header.is-hidden {
+    transform: translateY(calc(-100% - env(safe-area-inset-top) - 8px));
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .project:hover .project-main h3 {
+    transform: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero::after {
+    background-size: 25% 100%, 100% 12.5%;
+    opacity: .11;
+  }
+
+  .research-card:hover,
+  .principle:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .project::after {
+    display: none;
+  }
+
+  .footer::before {
+    right: -1.4rem;
+    font-size: 5.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-scroll span,
+  .project[data-project="noetrium"]:hover .project-sigil,
+  .project[data-project="anchorbell"]:hover .project-sigil i:nth-of-type(2),
+  .project[data-project="charterion"]:hover .project-sigil i {
+    animation: none !important;
+  }
+
+  .site-header {
+    transform: none !important;
+  }
+}
