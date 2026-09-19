@@ -2403,3 +2403,313 @@ h2,
     animation: none !important;
   }
 }
+
+
+/* V9 — visual-first hero and spatial rhythm */
+.hero {
+  grid-template-columns: minmax(0, 1.05fr) minmax(390px, .95fr);
+  gap: clamp(48px, 6vw, 92px);
+  padding-top: clamp(62px, 7vw, 96px);
+}
+
+.hero-copy {
+  max-width: 780px;
+}
+
+.hero-meta {
+  max-width: 760px;
+}
+
+.hero-title {
+  margin-top: clamp(30px, 4vw, 48px);
+}
+
+.hero-name {
+  max-width: 6ch;
+}
+
+.lede {
+  max-width: 650px;
+  margin-top: clamp(28px, 3vw, 40px);
+}
+
+.hero-focus {
+  margin-top: 22px;
+}
+
+.idea-flow {
+  display: grid;
+  grid-template-columns: auto minmax(28px,1fr) auto minmax(28px,1fr) auto minmax(28px,1fr) auto;
+  align-items: center;
+  gap: 10px;
+  width: min(100%, 650px);
+  margin-top: 28px;
+}
+
+.idea-flow > span {
+  display: grid;
+  gap: 3px;
+  min-width: 74px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  line-height: 1.1;
+}
+
+.idea-flow > span b {
+  color: var(--soft);
+  font-family: var(--sans);
+  font-size: var(--text-xs);
+  font-weight: 650;
+  letter-spacing: .12em;
+}
+
+.idea-flow > i {
+  position: relative;
+  display: block;
+  height: 1px;
+  background: var(--line-strong);
+}
+
+.idea-flow > i::after {
+  content: "";
+  position: absolute;
+  right: -1px;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  border-top: 1px solid var(--ink);
+  border-right: 1px solid var(--ink);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.idea-flow .flow-final {
+  font-style: italic;
+}
+
+.hero-links {
+  margin-top: 28px;
+}
+
+.hero-visual {
+  width: min(41vw, 510px);
+  justify-self: end;
+}
+
+.hero-mark {
+  filter: none;
+}
+
+.hero-mark::before {
+  inset: -2%;
+  opacity: .62;
+}
+
+.hero-mark::after {
+  inset: 21%;
+}
+
+.origin {
+  font-size: clamp(5rem, 10vw, 9.2rem);
+}
+
+.visual-caption {
+  margin-top: 18px;
+}
+
+.visual-meta {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.visual-scale {
+  display: grid;
+  grid-template-columns: auto 1fr auto 1fr auto;
+  gap: 10px;
+  align-items: center;
+  margin-top: 9px;
+  color: var(--soft);
+  font-size: var(--text-xs);
+  font-family: var(--serif);
+  font-style: italic;
+}
+
+.visual-scale i {
+  height: 1px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      var(--line-strong) 0 1px,
+      transparent 1px 8px
+    );
+}
+
+.hero-scroll {
+  opacity: .72;
+}
+
+/* Give each major section one dominant visual anchor instead of competing text. */
+.research-constellation {
+  background:
+    radial-gradient(circle at center, var(--ghost), transparent 43%);
+}
+
+.constellation-core {
+  transition: transform .5s var(--ease-out), background-color .3s ease, color .3s ease;
+}
+
+.research-constellation:hover .constellation-core {
+  transform: translate(-50%, -50%) scale(1.08);
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.project-canvas {
+  transition: border-color .3s ease, transform .45s var(--ease-out);
+}
+
+.project:hover .project-canvas {
+  border-color: var(--line-strong);
+  transform: translateX(-4px);
+}
+
+.canvas-noetrium .canvas-node,
+.canvas-charterion .canvas-node {
+  transition: transform .35s ease, opacity .35s ease;
+}
+
+.project[data-project="noetrium"]:hover .canvas-noetrium .n1 { transform: scale(1.6); }
+.project[data-project="noetrium"]:hover .canvas-noetrium .n2 { transform: scale(.7); opacity: .4; }
+.project[data-project="noetrium"]:hover .canvas-noetrium .n3 { transform: scale(1.25); }
+
+.project[data-project="charterion"]:hover .canvas-charterion .n1 { transform: translate(4px,3px); }
+.project[data-project="charterion"]:hover .canvas-charterion .n2 { transform: translate(-4px,4px); }
+.project[data-project="charterion"]:hover .canvas-charterion .n3 { transform: translate(5px,-4px); }
+.project[data-project="charterion"]:hover .canvas-charterion .n4 { transform: translate(-3px,-4px); }
+
+.canvas-anchorbell .a1,
+.canvas-anchorbell .a2 {
+  transition: transform .7s var(--ease-out);
+}
+
+.project[data-project="anchorbell"]:hover .canvas-anchorbell .a1 {
+  transform: translate(-50%, -50%) rotate(8deg);
+}
+.project[data-project="anchorbell"]:hover .canvas-anchorbell .a2 {
+  transform: translate(-50%, -50%) rotate(-8deg);
+}
+
+.method-glyph {
+  transition: transform .45s var(--ease-out);
+}
+
+.principle:hover .method-glyph {
+  transform: translateY(-5px);
+}
+
+.footer-line {
+  letter-spacing: .02em;
+}
+
+@media (max-width: 980px) {
+  .hero {
+    grid-template-columns: minmax(0,1.1fr) minmax(320px,.9fr);
+  }
+
+  .hero-visual {
+    width: min(39vw, 430px);
+  }
+
+  .idea-flow {
+    grid-template-columns: auto 1fr auto 1fr auto 1fr auto;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+
+  .hero-copy {
+    max-width: none;
+  }
+
+  .hero-name {
+    max-width: none;
+  }
+
+  .hero-visual {
+    width: min(88vw, 430px);
+    justify-self: center;
+  }
+
+  .idea-flow {
+    grid-template-columns: 1fr 26px 1fr;
+    gap: 12px;
+    max-width: 420px;
+  }
+
+  .idea-flow > i:nth-of-type(2) {
+    display: none;
+  }
+
+  .idea-flow > span:nth-of-type(3) {
+    grid-column: 1;
+    margin-top: 8px;
+  }
+
+  .idea-flow > i:nth-of-type(3) {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .idea-flow > span:nth-of-type(4) {
+    grid-column: 3;
+    grid-row: 2;
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero {
+    padding-top: 52px;
+  }
+
+  .hero-meta {
+    align-items: flex-start;
+  }
+
+  .availability {
+    white-space: normal;
+    max-width: 150px;
+    text-align: right;
+  }
+
+  .idea-flow > span {
+    min-width: 0;
+    font-size: .98rem;
+  }
+
+  .visual-meta,
+  .visual-scale {
+    width: 92%;
+    margin-inline: auto;
+  }
+}
+
+@media (hover: none) {
+  .project:hover .project-canvas,
+  .principle:hover .method-glyph {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .research-constellation:hover .constellation-core,
+  .project:hover .project-canvas,
+  .principle:hover .method-glyph {
+    transform: none !important;
+  }
+}
