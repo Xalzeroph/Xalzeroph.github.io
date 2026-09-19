@@ -265,7 +265,10 @@ const zhContent = [
   ['.availability', '<span class="status-dot" aria-hidden="true"></span>探索可持续进化的智能系统'],
   ['.lede', '我构建并研究能够<em>记忆</em>、<em>行动</em>、<em>适应</em>，同时仍然可以被严格检验的智能系统。'],
   ['.hero-focus', '智能体 <span>·</span> 记忆 <span>·</span> 多模态 <span>·</span> 具身'],
-  ['.manifesto', '问题成为模型。模型成为代码。<strong>现实检验一切。</strong>'],
+  ['.idea-flow span:nth-of-type(1)', '<b>01</b>问题'],
+  ['.idea-flow span:nth-of-type(2)', '<b>02</b>模型'],
+  ['.idea-flow span:nth-of-type(3)', '<b>03</b>代码'],
+  ['.idea-flow span:nth-of-type(4)', '<b>04</b>现实'],
   ['.hero-links a[href="#work"]', '代表作品 <span>↓</span>'],
   ['.axis-x', '未知 / x'],
   ['.axis-a', '阿列夫'],
@@ -392,6 +395,7 @@ function applyLanguage(lang) {
 
   document.querySelector('.nav')?.setAttribute('aria-label', zh ? '主导航' : 'Primary navigation');
   document.querySelector('.hero-links')?.setAttribute('aria-label', zh ? '个人链接' : 'Profile links');
+  document.querySelector('.idea-flow')?.setAttribute('aria-label', zh ? '问题成为模型，模型成为代码，现实检验二者' : 'Questions become models, models become code, reality tests both');
   document.querySelector('.thesis-band')?.setAttribute('aria-label', zh ? '研究命题' : 'Research thesis');
   document.querySelector('.project-list')?.setAttribute('aria-label', zh ? '旗舰项目' : 'Flagship projects');
   document.querySelector('.identity-links')?.setAttribute('aria-label', zh ? '身份链接' : 'Identity links');
