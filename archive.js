@@ -9,6 +9,7 @@
   const search = document.querySelector('#archiveSearch');
   const projectRoot = document.querySelector('#archiveProjects');
   const empty = document.querySelector('#archiveEmpty');
+  const status = document.querySelector('#archiveStatus');
   const filtersRoot = document.querySelector('#archiveFilters');
   let filters = [...document.querySelectorAll('[data-filter]')];
   const categoryLabels = data.projectCategories || {};
@@ -76,6 +77,8 @@
     item.className = 'domain archive-domain';
     item.dataset.domain = domain.slug || 'field';
     item.classList.toggle('is-active', activeDomain === domain.slug);
+    item.setAttribute('aria-pressed', String(activeDomain === domain.slug));
+    item.setAttribute('aria-controls', 'archiveProjects');
 
     const number = document.createElement('i');
     number.textContent = String(index + 1).padStart(2, '0');
@@ -266,6 +269,13 @@
     const projectMatches = renderProjects();
     const collectionMatches = renderCollections();
 
+    if (status) {
+      const total = projectMatches + collectionMatches;
+      status.textContent = lang() === 'zh'
+        ? `当前显示 ${projectMatches} 个项目，${collectionMatches} 条其他内容。`
+        : `Showing ${projectMatches} projects and ${collectionMatches} other items.`;
+    }
+
     if (empty) {
       const projectNarrowing = Boolean(activeDomain) || activeFilter !== 'all';
       if (projectNarrowing) empty.hidden = projectMatches !== 0;
@@ -308,6 +318,21 @@
     if (event.key === '/' && !event.metaKey && !event.ctrlKey && document.activeElement !== search) {
       event.preventDefault();
       search?.focus();
+      return;
+    }
+
+    if (event.key === 'Escape' && (query() || activeDomain || activeFilter !== 'all')) {
+      if (search) search.value = '';
+      activeDomain = '';
+      activeFilter = 'all';
+
+      const url = new URL(location.href);
+      url.searchParams.delete('domain');
+      history.replaceState(null, '', url);
+
+      filters.forEach(btn => btn.classList.toggle('is-active', btn.dataset.filter === 'all'));
+      renderAll();
+      search?.blur();
     }
   });
 
