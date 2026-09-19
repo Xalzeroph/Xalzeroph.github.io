@@ -16,6 +16,28 @@ Current focus:
 
 The homepage must not collapse the overall identity into one current subfield such as agent systems. AI agents, memory, multimodal intelligence, embodied intelligence, quantitative systems, and research infrastructure are project/research lanes under a broader systems + modeling + engineering identity.
 
+## Research taxonomy
+
+The site separates durable capability axes from concrete research domains.
+
+Durable axes:
+
+- Systems
+- Modeling
+- Intelligence
+- Engineering
+
+Concrete domains currently include:
+
+- Agent Systems
+- Quantitative Systems
+- Embodied Intelligence
+- Multimodal Intelligence
+- Memory & Self-Evolution
+- Scientific Infrastructure
+
+The domain list may expand over time without redefining the overall identity. Concrete domains belong under the broader systems + modeling + intelligence + engineering frame.
+
 ## Product model
 
 The site is designed as two layers rather than one endlessly growing homepage:
@@ -118,4 +140,4 @@ Then open `http://localhost:8000`.
 
 ## Design revision
 
-V11 re-centers the homepage around the GitHub profile identity. Xalzeroph becomes the dominant hero wordmark; Zihan Xu becomes the human-name anchor; the exact profile signature drives the hero narrative; and the current focus is broadened to open-source systems research, mathematical modeling, and reliable engineering. AI/agent work remains visible as one research lane rather than defining the entire site. The complete X / ZERO / ALEPH / Borges identity story is preserved in About.
+V12 replaces the visible X/Z monogram with the full Xalzeroph wordmark across the homepage, archive, 404 surface, and footer watermark. It also introduces a dedicated Research Domains matrix so concrete fields — Agent Systems, Quantitative Systems, Embodied Intelligence, Multimodal Intelligence, Memory & Self-Evolution, and Scientific Infrastructure — remain explicit without narrowing the broader identity.
