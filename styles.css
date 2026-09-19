@@ -4555,3 +4555,9 @@ html[data-lang="zh"] .map-project-label b {
     min-height: 126px;
   }
 }
+
+
+/* V17.1 — scalable identity links */
+.identity-links-extra {
+  display: contents;
+}
