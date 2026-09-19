@@ -182,3 +182,64 @@ if (finePointer.matches && !reduceMotion.matches) {
     });
   });
 }
+
+// V6 — ambient pointer depth and mobile header choreography
+let ambientFrame = 0;
+if (finePointer.matches && !reduceMotion.matches) {
+  window.addEventListener('pointermove', event => {
+    if (ambientFrame) return;
+    ambientFrame = requestAnimationFrame(() => {
+      root.style.setProperty('--cursor-x', `${event.clientX}px`);
+      root.style.setProperty('--cursor-y', `${event.clientY}px`);
+      ambientFrame = 0;
+    });
+  }, { passive: true });
+
+  document.querySelectorAll('.project').forEach(project => {
+    const sigil = project.querySelector('.project-sigil');
+    if (!sigil) return;
+
+    project.addEventListener('pointermove', event => {
+      const rect = project.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - .5;
+      const y = (event.clientY - rect.top) / rect.height - .5;
+      project.style.setProperty('--sigil-tx', `${x * 7}px`);
+      project.style.setProperty('--sigil-ty', `${y * 7}px`);
+      project.style.setProperty('--sigil-rx', `${y * -6}deg`);
+      project.style.setProperty('--sigil-ry', `${x * 8}deg`);
+    });
+
+    project.addEventListener('pointerleave', () => {
+      project.style.setProperty('--sigil-tx', '0px');
+      project.style.setProperty('--sigil-ty', '0px');
+      project.style.setProperty('--sigil-rx', '0deg');
+      project.style.setProperty('--sigil-ry', '0deg');
+    });
+  });
+}
+
+let lastScrollY = window.scrollY;
+let headerDirectionFrame = 0;
+window.addEventListener('scroll', () => {
+  if (headerDirectionFrame) return;
+  headerDirectionFrame = requestAnimationFrame(() => {
+    const y = window.scrollY;
+    const delta = y - lastScrollY;
+    const compactViewport = window.matchMedia('(max-width: 860px)').matches;
+
+    if (compactViewport && y > 180 && Math.abs(delta) > 6) {
+      siteHeader?.classList.toggle('is-hidden', delta > 0);
+    } else if (!compactViewport || y < 120) {
+      siteHeader?.classList.remove('is-hidden');
+    }
+
+    lastScrollY = y;
+    headerDirectionFrame = 0;
+  });
+}, { passive: true });
+
+window.addEventListener('resize', () => {
+  if (!window.matchMedia('(max-width: 860px)').matches) {
+    siteHeader?.classList.remove('is-hidden');
+  }
+}, { passive: true });
