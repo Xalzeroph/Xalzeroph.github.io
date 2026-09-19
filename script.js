@@ -443,6 +443,7 @@ function applyLanguage(lang) {
   renderResearchAxes(zh ? 'zh' : 'en');
   renderResearchDomains(zh ? 'zh' : 'en');
   syncFeaturedProjects(zh ? 'zh' : 'en');
+  renderProjectDomainMap(zh ? 'zh' : 'en');
 
   zhContent.forEach(([selector, translated]) => {
     const el = document.querySelector(selector);
@@ -498,6 +499,91 @@ langToggle?.addEventListener('click', () => {
 
   try { localStorage.setItem('lang', next); } catch (_) {}
 });
+
+function renderProjectDomainMap(lang) {
+  const rootEl = document.querySelector('#projectDomainMap');
+  if (!rootEl) return;
+
+  const key = lang === 'zh' ? 'zh' : 'en';
+  const domains = Array.isArray(siteData.researchDomains) ? siteData.researchDomains : [];
+  const projects = (Array.isArray(siteData.projects) ? siteData.projects : []).filter(project => project.featured);
+
+  rootEl.style.setProperty('--domain-count', Math.max(1, domains.length));
+  rootEl.replaceChildren();
+
+  const viewport = document.createElement('div');
+  viewport.className = 'project-domain-map-viewport';
+  viewport.setAttribute('role', 'table');
+  viewport.setAttribute('aria-label', key === 'zh' ? '旗舰项目与研究领域对应关系' : 'Flagship projects by research domain');
+
+  const head = document.createElement('div');
+  head.className = 'project-domain-map-head';
+  head.setAttribute('role', 'row');
+
+  const corner = document.createElement('div');
+  corner.className = 'map-corner';
+  corner.setAttribute('role', 'columnheader');
+  corner.innerHTML = key === 'zh'
+    ? '<span>项目</span><b>研究版图</b>'
+    : '<span>Projects</span><b>Research map</b>';
+  head.appendChild(corner);
+
+  domains.forEach((domain, index) => {
+    const a = document.createElement('a');
+    a.className = 'map-domain-head';
+    a.dataset.domain = domain.slug || '';
+    a.href = `archive.html?domain=${encodeURIComponent(domain.slug || '')}#projects`;
+    a.setAttribute('role', 'columnheader');
+    a.setAttribute('aria-label', domain.title?.[key] || domain.title?.en || domain.slug || '');
+    const n = document.createElement('span');
+    n.textContent = String(index + 1).padStart(2, '0');
+    const b = document.createElement('b');
+    b.textContent = domain.short?.[key] || domain.short?.en || domain.title?.[key] || domain.title?.en || '';
+    a.append(n, b);
+    head.appendChild(a);
+  });
+
+  viewport.appendChild(head);
+
+  const body = document.createElement('div');
+  body.className = 'project-domain-map-body';
+  body.setAttribute('role', 'rowgroup');
+
+  projects.forEach((project, projectIndex) => {
+    const row = document.createElement('div');
+    row.className = 'project-domain-map-row';
+    row.dataset.project = project.slug || '';
+    row.setAttribute('role', 'row');
+
+    const label = document.createElement('a');
+    label.className = 'map-project-label';
+    label.href = project.url || '#';
+    label.setAttribute('role', 'rowheader');
+    const meta = document.createElement('span');
+    meta.textContent = `${String(projectIndex + 1).padStart(2,'0')} / ${project.code || ''}`;
+    const name = document.createElement('b');
+    name.textContent = project.title || '';
+    label.append(meta, name);
+    row.appendChild(label);
+
+    domains.forEach(domain => {
+      const linked = (project.domains || []).includes(domain.slug);
+      const cell = document.createElement('span');
+      cell.className = `map-cell${linked ? ' is-linked' : ''}`;
+      cell.dataset.domain = domain.slug || '';
+      cell.setAttribute('role', 'cell');
+      cell.setAttribute('aria-label', `${project.title || ''} — ${domain.title?.[key] || domain.title?.en || domain.slug || ''}: ${linked ? (key === 'zh' ? '关联' : 'linked') : (key === 'zh' ? '未关联' : 'not linked')}`);
+      const dot = document.createElement('i');
+      cell.appendChild(dot);
+      row.appendChild(cell);
+    });
+
+    body.appendChild(row);
+  });
+
+  viewport.appendChild(body);
+  rootEl.appendChild(viewport);
+}
 
 function syncFeaturedProjects(lang) {
   const key = lang === 'zh' ? 'zh' : 'en';
