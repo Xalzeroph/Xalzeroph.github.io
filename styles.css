@@ -4227,3 +4227,38 @@ html[data-lang="zh"] .map-project-label b {
     transition: none !important;
   }
 }
+
+
+/* V16.1 — domain ↔ research-axis notation */
+.domain-axes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+  padding-right: 48px;
+}
+
+.domain-axes > span {
+  min-width: 22px;
+  height: 22px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--soft);
+  font: 700 .58rem/1 var(--sans);
+  letter-spacing: .04em;
+  transition: border-color .24s ease, color .24s ease, background .24s ease;
+}
+
+.domain:hover .domain-axes > span {
+  border-color: color-mix(in srgb,var(--bg) 30%,transparent);
+  color: var(--bg);
+}
+
+@media (hover: none) {
+  .domain:hover .domain-axes > span {
+    border-color: var(--line);
+    color: var(--soft);
+  }
+}
