@@ -51,6 +51,7 @@
   </script>
 
   <link rel="stylesheet" href="styles.css" />
+  <script defer src="site-data.js"></script>
   <script defer src="script.js"></script>
 
   <script type="application/ld+json">
@@ -94,6 +95,7 @@
       <a href="#work" data-section-link="work">Work</a>
       <a href="#method" data-section-link="method">Method</a>
       <a href="#about" data-section-link="about">About</a>
+      <a class="nav-archive" href="archive.html">Archive</a>
     </nav>
     <div class="header-actions">
       <button class="lang-button" id="langToggle" data-magnetic type="button" aria-label="切换到中文">
@@ -246,7 +248,7 @@
         </div>
         <div class="section-side">
           <p>Systems that survive real experiments, users, and operational constraints.</p>
-          <a class="text-link desktop-only" data-magnetic href="https://github.com/Xalzeroph?tab=repositories">GitHub profile <span>↗</span></a>
+          <div class="work-links"><a class="text-link desktop-only" data-magnetic href="archive.html">Full archive <span>↗</span></a><a class="text-link desktop-only" data-magnetic href="https://github.com/Xalzeroph?tab=repositories">GitHub <span>↗</span></a></div>
         </div>
       </div>
 
@@ -373,6 +375,31 @@
         </div>
       </div>
     </section>
+
+    <section class="archive-gateway" aria-labelledby="archive-gateway-title">
+      <a class="shell archive-gateway-inner" href="archive.html">
+        <div class="archive-gateway-copy">
+          <p class="kicker">Archive</p>
+          <h2 id="archive-gateway-title" class="archive-gateway-title">The long view.</h2>
+          <p class="archive-gateway-deck">A curated home up front. A growing index behind it.</p>
+          <span class="archive-gateway-link">Explore archive <b>↗</b></span>
+        </div>
+        <div class="archive-gateway-visual" aria-hidden="true">
+          <div class="archive-metrics">
+            <span><b id="archiveProjectCount">03</b><i>projects</i></span>
+            <span><b>04</b><i>research lanes</i></span>
+            <span><b>∞</b><i>room to grow</i></span>
+          </div>
+          <div class="archive-stack">
+            <span data-stack="01"><i></i><b>Projects</b></span>
+            <span data-stack="02"><i></i><b>Research</b></span>
+            <span data-stack="03"><i></i><b>Writing</b></span>
+            <span data-stack="04"><i></i><b>Timeline</b></span>
+            <span data-stack="05"><i></i><b>Talks</b></span>
+          </div>
+        </div>
+      </a>
+    </section>
   </main>
 
   <footer class="footer shell">
@@ -390,6 +417,7 @@
     <a href="#work"><span>Selected work</span><kbd>W</kbd></a>
     <a href="#method"><span>Method</span><kbd>M</kbd></a>
     <a href="#about"><span>About</span><kbd>A</kbd></a>
+    <a href="archive.html"><span>Archive</span><kbd>↗</kbd></a>
     <a href="https://github.com/Xalzeroph"><span>GitHub</span><kbd>↗</kbd></a>
     <a href="https://orcid.org/0009-0000-1782-2981"><span>ORCID</span><kbd>↗</kbd></a>
   </dialog>
