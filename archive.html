@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" class="no-js" data-theme="light" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="The growing archive of Zihan Xu / Xalzeroph — projects, research, writing, talks, and experience." />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="author" content="Zihan Xu" />
+  <link rel="canonical" href="https://xalzeroph.github.io/archive.html" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta property="og:title" content="Archive — Zihan Xu / Xalzeroph" />
+  <meta property="og:description" content="Projects, research, writing, talks, and experience — one growing index." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://xalzeroph.github.io/archive.html" />
+  <meta property="og:image" content="https://xalzeroph.github.io/og.png" />
+  <title>Archive — Zihan Xu / Xalzeroph</title>
+  <script>
+    document.documentElement.classList.replace('no-js', 'js');
+    try {
+      const savedTheme = localStorage.getItem('theme');
+      const systemDark = matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = savedTheme || (systemDark ? 'dark' : 'light');
+
+      const savedLang = localStorage.getItem('lang');
+      const systemLang = (navigator.language || '').toLowerCase();
+      const systemDefault = systemLang.startsWith('zh') ? 'zh' : 'en';
+      const lang = savedLang === 'zh' || savedLang === 'en' ? savedLang : systemDefault;
+      document.documentElement.dataset.lang = lang;
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="archive.css" />
+  <script defer src="site-data.js"></script>
+  <script defer src="archive.js"></script>
+</head>
+<body class="archive-page">
+  <a class="skip-link" href="#archiveMain">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="archiveProgress"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header archive-header" id="archiveHeader">
+    <a class="brand" href="index.html" aria-label="Zihan Xu — home">
+      <span class="brand-x">X</span><span class="brand-slash">/</span><span class="brand-z">Z</span>
+    </a>
+    <nav class="nav archive-nav" aria-label="Archive navigation">
+      <a href="index.html" data-i18n="home">Home</a>
+      <a href="#projects" data-i18n="projects">Projects</a>
+      <a href="#experience" data-archive-nav="experience" data-i18n="experience">Experience</a>
+      <a href="#publications" data-archive-nav="publications" data-i18n="publications">Publications</a>
+      <a href="#writing" data-archive-nav="writing" data-i18n="writing">Writing</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-button" id="archiveLang" type="button" aria-label="切换到中文">
+        <span class="lang-zh">中</span><i aria-hidden="true">/</i><span class="lang-en">EN</span>
+      </button>
+      <button class="icon-button" id="archiveTheme" type="button" aria-label="Use dark theme" aria-pressed="false"><span aria-hidden="true">◐</span></button>
+    </div>
+  </header>
+
+  <main id="archiveMain">
+    <section class="archive-hero shell">
+      <div>
+        <p class="kicker" data-i18n="archive">Archive</p>
+        <h1 class="archive-title" data-i18n="longView">The long view.</h1>
+      </div>
+      <div class="archive-intro">
+        <p data-i18n="archiveDeck">Projects, research, writing, talks, and experience — one growing index.</p>
+        <div class="archive-symbol" aria-hidden="true">
+          <span>X</span><i></i><span>0</span><i></i><span>∞</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="archive-control shell" aria-label="Archive controls">
+      <label class="archive-search">
+        <span class="sr-only" data-i18n="searchLabel">Search archive</span>
+        <input id="archiveSearch" type="search" autocomplete="off" placeholder="Search archive…" />
+        <kbd>/</kbd>
+      </label>
+      <div class="archive-filters" id="archiveFilters" aria-label="Project filters">
+        <button class="is-active" type="button" data-filter="all" data-i18n="all">All</button>
+        <button type="button" data-filter="research" data-i18n="research">Research</button>
+        <button type="button" data-filter="systems" data-i18n="systems">Systems</button>
+        <button type="button" data-filter="quant" data-i18n="quant">Quant</button>
+      </div>
+    </section>
+
+    <section class="archive-section shell" id="projects">
+      <div class="archive-section-head">
+        <div>
+          <p class="kicker" data-i18n="projects">Projects</p>
+          <h2 data-i18n="builtSystems">Built systems.</h2>
+        </div>
+        <span class="archive-count" id="projectCount">00</span>
+      </div>
+      <div class="archive-projects" id="archiveProjects"></div>
+      <p class="archive-empty" id="archiveEmpty" hidden data-i18n="noResults">No matching items.</p>
+    </section>
+
+    <section class="archive-section shell" id="experience" data-collection="experience" hidden>
+      <div class="archive-section-head"><div><p class="kicker" data-i18n="experience">Experience</p><h2 data-i18n="trajectory">Trajectory.</h2></div><span class="archive-count" data-count></span></div>
+      <div class="archive-rows" data-render></div>
+    </section>
+
+    <section class="archive-section shell" id="publications" data-collection="publications" hidden>
+      <div class="archive-section-head"><div><p class="kicker" data-i18n="publications">Publications</p><h2 data-i18n="publishedWork">Published work.</h2></div><span class="archive-count" data-count></span></div>
+      <div class="archive-rows" data-render></div>
+    </section>
+
+    <section class="archive-section shell" id="writing" data-collection="writing" hidden>
+      <div class="archive-section-head"><div><p class="kicker" data-i18n="writing">Writing</p><h2 data-i18n="notesEssays">Notes & essays.</h2></div><span class="archive-count" data-count></span></div>
+      <div class="archive-rows" data-render></div>
+    </section>
+
+    <section class="archive-section shell" id="talks" data-collection="talks" hidden>
+      <div class="archive-section-head"><div><p class="kicker" data-i18n="talks">Talks</p><h2 data-i18n="speaking">Speaking.</h2></div><span class="archive-count" data-count></span></div>
+      <div class="archive-rows" data-render></div>
+    </section>
+  </main>
+
+  <footer class="footer shell archive-footer">
+    <p>© <span id="archiveYear">2026</span> Zihan Xu / Xalzeroph</p>
+    <p data-i18n="growthModel">Curated home · Growing archive · Structured data</p>
+    <a class="back-top" href="index.html" data-i18n="backHome">Back home <span>↗</span></a>
+  </footer>
+</body>
+</html>
