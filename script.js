@@ -317,21 +317,6 @@ const zhContent = [
   ['#work .work-links a[href="archive.html"]', '完整档案 <span>↗</span>'],
   ['#work .work-links a[href*="github.com"]', 'GitHub <span>↗</span>'],
 
-  ['.project[data-project="noetrium"] .project-meta > span:last-child', '科研操作系统'],
-  ['.project[data-project="noetrium"] .project-state', '开源'],
-  ['.project[data-project="noetrium"] .project-main > p', '面向可编程智能体实验的科研操作系统，提供持久身份、回放、恢复与证据能力。'],
-  ['.project[data-project="noetrium"] .project-tags', '<span>AI 智能体</span><span>科研系统</span><span>可复现性</span>'],
-
-  ['.project[data-project="anchorbell"] .project-meta > span:last-child', '量化系统'],
-  ['.project[data-project="anchorbell"] .project-state', '工程系统'],
-  ['.project[data-project="anchorbell"] .project-main > p', 'Rust 优先的量化引擎，面向确定性回放、执行、市场微观结构与自适应风险。'],
-  ['.project[data-project="anchorbell"] .project-tags', '<span>Rust</span><span>回放</span><span>执行与风险</span>'],
-
-  ['.project[data-project="charterion"] .project-meta > span:last-child', '智能体控制平面'],
-  ['.project[data-project="charterion"] .project-state', '开源'],
-  ['.project[data-project="charterion"] .project-main > p', '本地优先的多智能体工程控制平面，提供持久角色、隔离工作与独立审查。'],
-  ['.project[data-project="charterion"] .project-tags', '<span>多智能体</span><span>工程控制</span><span>本地优先</span>'],
-
   ['#method .kicker', '方法'],
   ['#method-title', '把问题本身<br />写进系统。'],
   ['#method .section-deck', '让假设足够显式，使软件、实验和证据可以彼此冲突。'],
@@ -425,6 +410,7 @@ function applyLanguage(lang) {
   root.dataset.lang = zh ? 'zh' : 'en';
   root.lang = zh ? 'zh-CN' : 'en';
   renderResearchDomains(zh ? 'zh' : 'en');
+  syncFeaturedProjects(zh ? 'zh' : 'en');
 
   zhContent.forEach(([selector, translated]) => {
     const el = document.querySelector(selector);
@@ -480,6 +466,46 @@ langToggle?.addEventListener('click', () => {
 
   try { localStorage.setItem('lang', next); } catch (_) {}
 });
+
+function syncFeaturedProjects(lang) {
+  const key = lang === 'zh' ? 'zh' : 'en';
+  const projects = Array.isArray(siteData.projects) ? siteData.projects : [];
+
+  projects.filter(project => project.featured).forEach(project => {
+    const el = document.querySelector(`.project[data-project="${project.slug}"]`);
+    if (!el) return;
+
+    if (project.url) el.href = project.url;
+
+    const code = el.querySelector('.project-code');
+    if (code) {
+      const index = String(projects.filter(p => p.featured).findIndex(p => p.slug === project.slug) + 1).padStart(2,'0');
+      code.innerHTML = `<b>${index}</b><i> / ${project.code || project.slug.slice(0,3).toUpperCase()}</i>`;
+    }
+
+    const type = el.querySelector('.project-meta > span:last-child');
+    if (type) type.textContent = project.label?.[key] || project.label?.en || '';
+
+    const state = el.querySelector('.project-state');
+    if (state) state.textContent = project.state?.[key] || project.state?.en || '';
+
+    const title = el.querySelector('.project-main h3');
+    if (title) title.textContent = project.title || '';
+
+    const description = el.querySelector('.project-main > p');
+    if (description) description.textContent = project.description?.[key] || project.description?.en || '';
+
+    const tags = el.querySelector('.project-tags');
+    if (tags) {
+      const values = project.tags?.[key] || project.tags?.en || [];
+      tags.replaceChildren(...values.map(value => {
+        const span = document.createElement('span');
+        span.textContent = value;
+        return span;
+      }));
+    }
+  });
+}
 
 function renderHomeHighlights() {
   const section = document.querySelector('#futureHighlights');
