@@ -441,3 +441,10 @@
   color: var(--ink);
   border-bottom: 1px solid var(--line-strong);
 }
+
+
+/* V16.1 — archive domain-axis notation */
+.archive-domain.is-active .domain-axes > span {
+  border-color: color-mix(in srgb,var(--bg) 32%,transparent);
+  color: var(--bg);
+}
