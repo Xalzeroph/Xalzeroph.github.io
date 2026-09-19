@@ -265,7 +265,13 @@
     const domainMatches = renderDomains();
     const projectMatches = renderProjects();
     const collectionMatches = renderCollections();
-    if (empty) empty.hidden = domainMatches + projectMatches + collectionMatches !== 0;
+
+    if (empty) {
+      const projectNarrowing = Boolean(activeDomain) || activeFilter !== 'all';
+      if (projectNarrowing) empty.hidden = projectMatches !== 0;
+      else if (query()) empty.hidden = domainMatches + projectMatches + collectionMatches !== 0;
+      else empty.hidden = true;
+    }
   }
 
   function rebuildFilters() {
