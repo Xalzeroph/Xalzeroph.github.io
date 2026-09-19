@@ -42,7 +42,22 @@ for (const test of cases) {
   page.on('pageerror', error => pageErrors.push(error.message));
 
   await page.goto(base + test.path, { waitUntil: 'networkidle' });
-  await page.waitForTimeout(350);
+  await page.waitForTimeout(250);
+
+  // Exercise the real scroll/reveal path before capturing a full-page image.
+  await page.evaluate(async () => {
+    const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+    const step = Math.max(420, Math.floor(innerHeight * 0.72));
+    const max = Math.max(0, document.documentElement.scrollHeight - innerHeight);
+    for (let y = 0; y <= max; y += step) {
+      scrollTo(0, y);
+      await sleep(32);
+    }
+    scrollTo(0, max);
+    await sleep(80);
+    scrollTo(0, 0);
+    await sleep(80);
+  });
 
   const metrics = await page.evaluate(() => ({
     scrollWidth: document.documentElement.scrollWidth,
