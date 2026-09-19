@@ -79,36 +79,42 @@ window.XALZEROPH_DATA = Object.freeze({
   researchDomains: [
     {
       slug: "agents",
+      axes: ["systems", "intelligence", "engineering"],
       title: { en: "Agent Systems", zh: "智能体系统" },
       short: { en: "Agent", zh: "智能体" },
       keywords: { en: "agency · tools · multi-agent", zh: "自主性 · 工具 · 多智能体" }
     },
     {
       slug: "quant",
+      axes: ["modeling", "systems", "engineering"],
       title: { en: "Quantitative Systems", zh: "量化系统" },
       short: { en: "Quant", zh: "量化" },
       keywords: { en: "markets · stochastic systems · risk", zh: "市场 · 随机系统 · 风险" }
     },
     {
       slug: "embodied",
+      axes: ["intelligence", "systems"],
       title: { en: "Embodied Intelligence", zh: "具身智能" },
       short: { en: "Embodied", zh: "具身" },
       keywords: { en: "perception · action · world", zh: "感知 · 行动 · 世界" }
     },
     {
       slug: "multimodal",
+      axes: ["intelligence", "modeling"],
       title: { en: "Multimodal Intelligence", zh: "多模态智能" },
       short: { en: "Multimodal", zh: "多模态" },
       keywords: { en: "vision · language · interaction", zh: "视觉 · 语言 · 交互" }
     },
     {
       slug: "memory",
+      axes: ["intelligence", "systems"],
       title: { en: "Memory & Self-Evolution", zh: "记忆与自进化" },
       short: { en: "Memory", zh: "记忆" },
       keywords: { en: "experience · adaptation · learning", zh: "经验 · 适应 · 学习" }
     },
     {
       slug: "science",
+      axes: ["systems", "modeling", "engineering"],
       title: { en: "Scientific Infrastructure", zh: "科研基础设施" },
       short: { en: "Science", zh: "科研" },
       keywords: { en: "experiments · evidence · reproducibility", zh: "实验 · 证据 · 可复现性" }
