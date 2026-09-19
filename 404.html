@@ -12,7 +12,7 @@
       document.documentElement.dataset.theme = dark ? 'dark' : 'light';
 
       const savedLang = localStorage.getItem('lang');
-      const zh = savedLang ? savedLang === 'zh' : (navigator.language || '').toLowerCase().startsWith('zh');
+      const zh = savedLang === 'zh';
       document.documentElement.dataset.lang = zh ? 'zh' : 'en';
       document.documentElement.lang = zh ? 'zh-CN' : 'en';
       document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#000000' : '#ffffff');
