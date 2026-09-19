@@ -12,7 +12,10 @@
       document.documentElement.dataset.theme = dark ? 'dark' : 'light';
 
       const savedLang = localStorage.getItem('lang');
-      const zh = savedLang === 'zh';
+      const systemLang = (navigator.language || '').toLowerCase();
+      const systemDefault = systemLang.startsWith('zh') ? 'zh' : 'en';
+      const lang = savedLang === 'zh' || savedLang === 'en' ? savedLang : systemDefault;
+      const zh = lang === 'zh';
       document.documentElement.dataset.lang = zh ? 'zh' : 'en';
       document.documentElement.lang = zh ? 'zh-CN' : 'en';
       document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#000000' : '#ffffff');
