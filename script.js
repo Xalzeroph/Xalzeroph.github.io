@@ -1,4 +1,5 @@
 const root = document.documentElement;
+const siteData = window.XALZEROPH_DATA || {};
 const body = document.body;
 const themeToggle = document.querySelector('#themeToggle');
 const langToggle = document.querySelector('#langToggle');
@@ -259,6 +260,7 @@ const zhContent = [
   ['.nav a[data-section-link="work"]', '作品'],
   ['.nav a[data-section-link="method"]', '方法'],
   ['.nav a[data-section-link="about"]', '关于'],
+  ['.nav-archive', '档案'],
   ['.menu-label', '菜单'],
 
   ['.eyebrow', '智能体系统 · 科研基础设施 · 开源'],
@@ -349,13 +351,27 @@ const zhContent = [
   ['.name-story div p:nth-child(1)', '<strong>Xalzeroph</strong> 从代数中的未知数 <code>X</code> 开始；名字中完整保留了 <code>ZERO</code>，同时按顺序保留 <code>ALEPH</code>。两者重叠，让人联想到 ℵ₀——阿列夫零，第一个无限基数。'],
   ['.name-story div p:nth-child(2)', '这个名字也是一种方法论的缩写：从未知开始，把问题压缩成结构，再不断推进那些可以被表示、被计算、被检验的边界。'],
 
+  ['.archive-gateway .kicker', '档案'],
+  ['.archive-gateway-title', '长期视野。'],
+  ['.archive-gateway-deck', '首页保持精选，长期内容在背后持续生长。'],
+  ['.archive-gateway-link', '浏览档案 <b>↗</b>'],
+  ['.archive-metrics span:nth-child(1) i', '项目'],
+  ['.archive-metrics span:nth-child(2) i', '研究方向'],
+  ['.archive-metrics span:nth-child(3) i', '持续生长'],
+  ['.archive-stack span:nth-child(1) b', '项目'],
+  ['.archive-stack span:nth-child(2) b', '研究'],
+  ['.archive-stack span:nth-child(3) b', '写作'],
+  ['.archive-stack span:nth-child(4) b', '经历'],
+  ['.archive-stack span:nth-child(5) b', '演讲'],
+
   ['.footer-line', '静态构建 · 无框架 · 无追踪'],
   ['.back-top', '返回顶部 <span>↑</span>'],
   ['#paletteTitle', '导航'],
   ['#palette a[href="#research"] span', '研究'],
   ['#palette a[href="#work"] span', '代表作品'],
   ['#palette a[href="#method"] span', '方法'],
-  ['#palette a[href="#about"] span', '关于']
+  ['#palette a[href="#about"] span', '关于'],
+  ['#palette a[href="archive.html"] span', '档案']
 ];
 
 function captureOriginalContent() {
@@ -424,5 +440,10 @@ langToggle?.addEventListener('click', () => {
 
   try { localStorage.setItem('lang', next); } catch (_) {}
 });
+
+const archiveProjectCount = document.querySelector('#archiveProjectCount');
+if (archiveProjectCount && Array.isArray(siteData.projects)) {
+  archiveProjectCount.textContent = String(siteData.projects.length).padStart(2, '0');
+}
 
 applyLanguage(root.dataset.lang || 'en');
