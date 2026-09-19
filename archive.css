@@ -417,3 +417,27 @@
   letter-spacing: .035em;
   text-transform: none;
 }
+
+
+/* V15.1 — archive no-JS fallback */
+.archive-noscript {
+  margin-top: 36px;
+  padding: 20px 0 24px;
+  border-block: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.6;
+}
+
+.archive-noscript p {
+  margin: 0;
+}
+
+.archive-noscript p + p {
+  margin-top: 8px;
+}
+
+.archive-noscript a {
+  color: var(--ink);
+  border-bottom: 1px solid var(--line-strong);
+}
