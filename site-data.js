@@ -4,7 +4,19 @@ window.XALZEROPH_DATA = Object.freeze({
     name: "Zihan Xu",
     alias: "Xalzeroph",
     github: "https://github.com/Xalzeroph",
-    orcid: "https://orcid.org/0009-0000-1782-2981"
+    orcid: "https://orcid.org/0009-0000-1782-2981",
+    signature: {
+      en: "Questions become models. Models become code. Reality tests both.",
+      zh: "问题成为模型。模型成为代码。现实检验二者。"
+    },
+    focus: {
+      en: "Open-source systems research, mathematical modeling, and reliable engineering.",
+      zh: "开源系统研究、数学建模与可靠工程。"
+    },
+    nameLine: {
+      en: "From the unknown, through zero, toward infinity.",
+      zh: "从未知出发，穿过零，走向无限。"
+    }
   },
   projectCategories: {
     research: { en: "Research", zh: "研究" },
