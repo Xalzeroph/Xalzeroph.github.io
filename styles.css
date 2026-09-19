@@ -844,7 +844,7 @@ html[data-theme="dark"] .section-rail { mix-blend-mode: screen; }
 
 .thesis-band { position: relative; overflow: hidden; }
 .thesis-band::after {
-  content: "UNKNOWN → STRUCTURE → EVIDENCE";
+  content: "SYSTEMS · MODELING · INTELLIGENCE · ENGINEERING";
   position: absolute;
   right: -1.5vw;
   bottom: -0.25em;
@@ -4378,5 +4378,94 @@ html[data-lang="zh"] .map-project-label b {
   #work .section-side {
     color: var(--muted);
     line-height: 1.7;
+  }
+}
+
+
+/* V16.4 — responsive consolidation and current identity rhythm */
+/* Late-version rules intentionally live at the end of the cascade so older
+   breakpoint declarations cannot re-introduce narrow two-column headings. */
+@media (max-width: 860px) {
+  .split-head {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+
+  .section-deck,
+  .section-side {
+    justify-self: start;
+    width: min(100%, 38rem);
+    max-width: 38rem;
+    margin: 0;
+  }
+
+  .section-head h2 {
+    max-width: 12ch;
+  }
+
+  #research-title {
+    max-width: 10ch;
+  }
+
+  #work-title {
+    max-width: 12ch;
+  }
+
+  #method-title {
+    max-width: 14ch;
+  }
+
+  .work-links {
+    margin-top: 16px;
+  }
+}
+
+@media (max-width: 560px) {
+  .section-head {
+    margin-bottom: 38px;
+  }
+
+  .section-head h2,
+  #method-title {
+    font-size: clamp(2.55rem, 11.5vw, 3.5rem);
+    line-height: .96;
+  }
+
+  #research-title,
+  #work-title {
+    font-size: clamp(2.65rem, 12vw, 3.65rem);
+  }
+
+  .section-deck,
+  .section-side {
+    max-width: 34ch;
+    font-size: .82rem;
+    line-height: 1.65;
+  }
+
+  .project-domain-map {
+    position: relative;
+    scrollbar-color: var(--line-strong) transparent;
+  }
+
+  .project-domain-map::after {
+    content: "↔";
+    position: sticky;
+    right: 8px;
+    bottom: 8px;
+    z-index: 4;
+    float: right;
+    width: 28px;
+    height: 28px;
+    margin: -36px 8px 8px 0;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--soft);
+    font-size: .68rem;
+    pointer-events: none;
   }
 }
