@@ -3199,3 +3199,231 @@ html[data-lang="zh"] .name-story-line em {
 html[data-lang="zh"] .visual-caption {
   letter-spacing: .12em;
 }
+
+
+/* V12 — Xalzeroph wordmark and research domain matrix */
+.brand-wordmark {
+  align-items: center;
+  letter-spacing: 0;
+}
+
+.brand-word {
+  display: inline-block;
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -.035em;
+  transition: opacity .22s ease, transform .35s var(--ease-out);
+}
+
+.brand-wordmark:hover .brand-word {
+  transform: translateX(2px);
+  opacity: .72;
+}
+
+/* Remove the old monogram language from visible footer branding. */
+.footer::before {
+  content: "Xalzeroph";
+  right: -.03em;
+  bottom: -.2em;
+  font-size: clamp(4.4rem, 11vw, 9rem);
+  letter-spacing: -.065em;
+}
+
+.research-domains {
+  position: relative;
+  margin: 0 0 clamp(52px, 6vw, 82px);
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.domains-head {
+  min-height: 72px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.domains-head .kicker {
+  margin: 0;
+}
+
+.domains-coordinate {
+  color: var(--soft);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+
+.domains-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+}
+
+.domain {
+  position: relative;
+  min-height: 172px;
+  padding: 24px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  transition: background .28s ease, color .28s ease, padding .35s var(--ease-out);
+}
+
+.domain::after {
+  content: "";
+  position: absolute;
+  width: 104px;
+  height: 104px;
+  right: -35px;
+  top: -38px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  transition: transform .48s var(--ease-out), border-color .28s ease;
+}
+
+.domain > i {
+  position: absolute;
+  left: 24px;
+  top: 20px;
+  color: var(--soft);
+  font: 600 var(--text-xs)/1 var(--sans);
+  font-style: normal;
+  letter-spacing: .12em;
+}
+
+.domain > b {
+  position: relative;
+  z-index: 1;
+  max-width: 16ch;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1.3rem, 2vw, 1.85rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -.035em;
+}
+
+.domain > em {
+  position: relative;
+  z-index: 1;
+  margin-top: 11px;
+  color: var(--muted);
+  font: 500 .68rem/1.45 var(--sans);
+  font-style: normal;
+  letter-spacing: .045em;
+}
+
+.domain:hover {
+  padding-left: 30px;
+  background: var(--ink);
+}
+
+.domain:hover::after {
+  border-color: color-mix(in srgb,var(--bg) 28%,transparent);
+  transform: scale(1.35);
+}
+
+.domain:hover > i,
+.domain:hover > b,
+.domain:hover > em {
+  color: var(--bg);
+}
+
+.domain-agent::before,
+.domain-quant::before,
+.domain-embodied::before,
+.domain-multimodal::before,
+.domain-memory::before,
+.domain-science::before {
+  content: "";
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  width: 8px;
+  height: 8px;
+  background: var(--ink);
+  border-radius: 50%;
+  box-shadow: 0 0 0 6px var(--ghost);
+  transition: background .28s ease, transform .35s ease;
+}
+
+.domain:hover::before {
+  background: var(--bg);
+  transform: scale(1.35);
+}
+
+html[data-lang="zh"] .domain > b {
+  font-family: var(--serif-zh);
+  letter-spacing: -.02em;
+}
+
+html[data-lang="zh"] .domain > em {
+  letter-spacing: .08em;
+}
+
+@media (max-width: 900px) {
+  .brand-word {
+    font-size: 1rem;
+  }
+
+  .domains-grid {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .brand-word {
+    font-size: .92rem;
+  }
+
+  .domains-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .domain {
+    min-height: 138px;
+  }
+
+  .domain > b {
+    font-size: 1.5rem;
+  }
+
+  .footer::before {
+    font-size: 18vw;
+  }
+}
+
+@media (hover: none) {
+  .domain:hover {
+    padding-left: 24px;
+    background: transparent;
+  }
+
+  .domain:hover > i,
+  .domain:hover > b {
+    color: var(--ink);
+  }
+
+  .domain:hover > em {
+    color: var(--muted);
+  }
+
+  .domain:hover::before {
+    background: var(--ink);
+    transform: none;
+  }
+
+  .domain:hover::after {
+    border-color: var(--line);
+    transform: none;
+  }
+}
