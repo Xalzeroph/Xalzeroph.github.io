@@ -61,7 +61,10 @@ window.XALZEROPH_DATA = Object.freeze({
       title: "Noetrium",
       url: "https://github.com/Xalzeroph/Noetrium",
       category: "research",
+      domains: ["agents", "memory", "science"],
       featured: true,
+      code: "NOE",
+      state: { en: "Open source", zh: "开源" },
       label: { en: "Research OS", zh: "科研操作系统" },
       description: {
         en: "A research OS for programmable agent experiments with durable identity, replay, recovery, and evidence.",
@@ -77,7 +80,10 @@ window.XALZEROPH_DATA = Object.freeze({
       title: "AnchorBell",
       url: "https://github.com/Xalzeroph/AnchorBell",
       category: "quant",
+      domains: ["quant"],
       featured: true,
+      code: "ANB",
+      state: { en: "Engineering", zh: "工程系统" },
       label: { en: "Quant systems", zh: "量化系统" },
       description: {
         en: "A Rust-first quantitative engine for deterministic replay, execution, market microstructure, and adaptive risk.",
@@ -93,7 +99,10 @@ window.XALZEROPH_DATA = Object.freeze({
       title: "Charterion",
       url: "https://github.com/Xalzeroph/Charterion",
       category: "systems",
+      domains: ["agents"],
       featured: true,
+      code: "CHA",
+      state: { en: "Open source", zh: "开源" },
       label: { en: "Agent control plane", zh: "智能体控制平面" },
       description: {
         en: "A local-first control plane for durable, role-based multi-agent engineering with isolated work and review.",
