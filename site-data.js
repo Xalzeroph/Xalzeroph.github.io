@@ -5,6 +5,24 @@ window.XALZEROPH_DATA = Object.freeze({
     alias: "Xalzeroph",
     github: "https://github.com/Xalzeroph",
     orcid: "https://orcid.org/0009-0000-1782-2981",
+    links: [
+      {
+        slug: "github",
+        label: { en: "GitHub", zh: "GitHub" },
+        url: "https://github.com/Xalzeroph",
+        rel: "me",
+        primary: true,
+        about: true
+      },
+      {
+        slug: "orcid",
+        label: { en: "ORCID", zh: "ORCID" },
+        url: "https://orcid.org/0009-0000-1782-2981",
+        rel: "me",
+        primary: true,
+        about: true
+      }
+    ],
     signature: {
       en: "Questions become models. Models become code. Reality tests both.",
       zh: "问题成为模型。模型成为代码。现实检验二者。"
