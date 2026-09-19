@@ -141,7 +141,10 @@ for (const test of cases) {
   } else {
     assertions.domains = await page.locator('#archiveDomains .domain').count();
     assertions.projects = await page.locator('#archiveProjects .archive-project').count();
-    assertions.activeDomain = await page.locator('#archiveDomains .archive-domain[aria-pressed="true"]').getAttribute('data-domain').catch(() => null);
+    const activeDomainLocator = page.locator('#archiveDomains .archive-domain[aria-pressed="true"]');
+    assertions.activeDomain = await activeDomainLocator.count()
+      ? await activeDomainLocator.first().getAttribute('data-domain')
+      : null;
     assertions.searchValue = await page.locator('#archiveSearch').inputValue();
   }
 
