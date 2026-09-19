@@ -285,7 +285,7 @@ const zhContent = [
   ['#research-title', '系统、模型<br />与现实。'],
   ['#research .section-deck', '我的工作横跨开放系统、数学模型、智能系统与可靠工程。'],
   ['#research-domains-title', '研究领域'],
-  ['.domains-coordinate', '01 / 子领域'],
+  ['.domains-coordinate', '02 / 子领域'],
   ['.domain-agent b', '智能体系统'],
   ['.domain-agent em', '自主性 · 工具 · 多智能体'],
   ['.domain-quant b', '量化系统'],
@@ -302,6 +302,26 @@ const zhContent = [
   ['.node-memory b', '模型'],
   ['.node-world b', '智能'],
   ['.node-evidence b', '工程'],
+
+  ['.research-axis:nth-child(1) .axis-title > span', '系统'],
+  ['.research-axis:nth-child(1) .axis-title h3', '开源系统研究'],
+  ['.research-axis:nth-child(1) .axis-summary', '研究复杂系统的架构与基础设施，让结构显式、可检查、可复用。'],
+  ['.research-axis:nth-child(1) .axis-question', '<span>问题</span>系统应如何组织，才能让新想法持续保持易于验证？'],
+
+  ['.research-axis:nth-child(2) .axis-title > span', '建模'],
+  ['.research-axis:nth-child(2) .axis-title h3', '数学建模'],
+  ['.research-axis:nth-child(2) .axis-summary', '把真实过程转化为显式假设、变量、约束与可测量的动态。'],
+  ['.research-axis:nth-child(2) .axis-question', '<span>问题</span>什么是仍能保留关键结构的最小模型？'],
+
+  ['.research-axis:nth-child(3) .axis-title > span', '智能'],
+  ['.research-axis:nth-child(3) .axis-title h3', '智能系统'],
+  ['.research-axis:nth-child(3) .axis-summary', '涵盖智能体、记忆、多模态、具身与变化环境中的自适应行为。'],
+  ['.research-axis:nth-child(3) .axis-question', '<span>问题</span>智能行为如何保持自适应，同时不变得不可解释？'],
+
+  ['.research-axis:nth-child(4) .axis-title > span', '工程'],
+  ['.research-axis:nth-child(4) .axis-title h3', '可靠工程'],
+  ['.research-axis:nth-child(4) .axis-summary', '关注可复现性、测试、可观测性、恢复与真实系统的运行纪律。'],
+  ['.research-axis:nth-child(4) .axis-question', '<span>问题</span>高强度系统如何在真实约束下仍然保持可信？']',
 
   ['#research .research-card:nth-child(1) .card-tag', '系统'],
   ['#research .research-card:nth-child(1) h3', '开源系统研究'],
@@ -324,9 +344,10 @@ const zhContent = [
   ['#research .research-card:nth-child(4) .research-question', '<span>问题</span>高强度系统如何在真实约束下仍然保持可信？'],
 
   ['#work .kicker', '代表作品'],
-  ['#work-title', '三个系统。<br />一个执念。'],
-  ['#work .section-side p', '构建能够承受真实实验、用户与运行约束的系统。'],
-  ['#work .section-side a', 'GitHub 主页 <span>↗</span>'],
+  ['#work-title', '精选系统。<br />不同问题。'],
+  ['#work .section-side p', '精选作品横跨科研基础设施、量化系统与多智能体工程。'],
+  ['#work .work-links a[href="archive.html"]', '完整档案 <span>↗</span>'],
+  ['#work .work-links a[href*="github.com"]', 'GitHub <span>↗</span>'],
 
   ['.project[data-project="noetrium"] .project-meta > span:last-child', '科研操作系统'],
   ['.project[data-project="noetrium"] .project-state', '开源'],
@@ -393,6 +414,36 @@ const zhContent = [
   ['#palette a[href="archive.html"] span', '档案']
 ];
 
+function renderResearchDomains(lang) {
+  const rootEl = document.querySelector('#researchDomains');
+  const domains = Array.isArray(siteData.researchDomains) ? siteData.researchDomains : [];
+  if (!rootEl) return;
+
+  const key = lang === 'zh' ? 'zh' : 'en';
+  rootEl.replaceChildren(...domains.map((domain, index) => {
+    const item = document.createElement('span');
+    item.className = `domain domain-${domain.slug || 'field'}`;
+    item.dataset.domain = domain.slug || 'field';
+
+    const number = document.createElement('i');
+    number.textContent = String(index + 1).padStart(2, '0');
+
+    const symbol = document.createElement('span');
+    symbol.className = 'domain-symbol';
+    symbol.setAttribute('aria-hidden', 'true');
+    symbol.appendChild(document.createElement('i'));
+
+    const title = document.createElement('b');
+    title.textContent = domain.title?.[key] || domain.title?.en || domain.slug || '';
+
+    const keywords = document.createElement('em');
+    keywords.textContent = domain.keywords?.[key] || domain.keywords?.en || '';
+
+    item.append(number, symbol, title, keywords);
+    return item;
+  }));
+}
+
 function captureOriginalContent() {
   zhContent.forEach(([selector]) => {
     const el = document.querySelector(selector);
@@ -405,6 +456,7 @@ function applyLanguage(lang) {
   const zh = lang === 'zh';
   root.dataset.lang = zh ? 'zh' : 'en';
   root.lang = zh ? 'zh-CN' : 'en';
+  renderResearchDomains(zh ? 'zh' : 'en');
 
   zhContent.forEach(([selector, translated]) => {
     const el = document.querySelector(selector);
