@@ -2922,3 +2922,58 @@ h2,
     padding-left: 0;
   }
 }
+
+
+/* V10.1 — future featured milestones */
+.future-highlights[hidden] { display: none; }
+
+.highlight-rows {
+  border-top: 1px solid var(--line);
+}
+
+.highlight-row {
+  display: grid;
+  grid-template-columns: 120px minmax(0,1fr) auto;
+  gap: clamp(24px,4vw,60px);
+  align-items: center;
+  min-height: 118px;
+  border-bottom: 1px solid var(--line);
+}
+
+.highlight-row-meta {
+  color: var(--soft);
+  font-size: var(--text-xs);
+  letter-spacing: .08em;
+}
+
+.highlight-row h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.5rem,2.5vw,2.35rem);
+  font-weight: 400;
+  letter-spacing: -.035em;
+}
+
+.highlight-row p {
+  margin: 8px 0 0;
+  max-width: 62ch;
+  color: var(--muted);
+  font-size: var(--text-sm);
+}
+
+.highlight-row-arrow {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+@media (max-width: 620px) {
+  .highlight-row {
+    grid-template-columns: 1fr auto;
+    gap: 10px 18px;
+    padding-block: 22px;
+  }
+
+  .highlight-row-meta {
+    grid-column: 1 / -1;
+  }
+}
