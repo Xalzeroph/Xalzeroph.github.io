@@ -57,6 +57,18 @@ for (const test of cases) {
     await sleep(80);
     scrollTo(0, 0);
     await sleep(80);
+
+    // Full-page Chromium screenshots can skip offscreen content when
+    // content-visibility:auto is active. Force paint only for audit capture.
+    document.querySelectorAll('*').forEach(el => {
+      const style = getComputedStyle(el);
+      if (style.contentVisibility === 'auto') {
+        el.style.contentVisibility = 'visible';
+        el.style.containIntrinsicSize = 'auto';
+      }
+    });
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+    await sleep(50);
   });
 
   const metrics = await page.evaluate(() => ({
