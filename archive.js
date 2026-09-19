@@ -226,6 +226,37 @@
     return visible.length;
   }
 
+  function localizedValue(value) {
+    if (value == null) return '';
+    if (typeof value === 'object' && !Array.isArray(value)) {
+      return value[lang()] || value.en || value.zh || '';
+    }
+    return String(value);
+  }
+
+  function archiveSortValue(item) {
+    if (Number.isFinite(Number(item?.sort))) return Number(item.sort);
+
+    const date = Date.parse(item?.date || '');
+    if (Number.isFinite(date)) return date;
+
+    const year = Number.parseInt(item?.year, 10);
+    if (Number.isFinite(year)) return Date.UTC(year, 0, 1);
+
+    const periodYear = String(item?.period || '').match(/(?:19|20)\d{2}/);
+    if (periodYear) return Date.UTC(Number(periodYear[0]), 0, 1);
+
+    return 0;
+  }
+
+  function sortedArchiveItems(items) {
+    return [...items].sort((a, b) => {
+      const delta = archiveSortValue(b) - archiveSortValue(a);
+      if (delta) return delta;
+      return localizedValue(a?.title).localeCompare(localizedValue(b?.title));
+    });
+  }
+
   function renderCollections() {
     let visibleTotal = 0;
     ['experience','publications','writing','talks'].forEach(name => {
@@ -239,7 +270,7 @@
         return;
       }
 
-      const visibleItems = items.filter(matchesQuery);
+      const visibleItems = sortedArchiveItems(items.filter(matchesQuery));
       section.hidden = visibleItems.length === 0;
       visibleTotal += visibleItems.length;
 
@@ -250,6 +281,7 @@
       rootEl.replaceChildren(...visibleItems.map(item => {
         const row = document.createElement(item.url ? 'a' : 'article');
         row.className = 'archive-row';
+        if (item.slug) row.id = `${name}-${item.slug}`;
         if (item.url) row.href = item.url;
 
         const meta = document.createElement('span');
@@ -258,16 +290,38 @@
 
         const main = document.createElement('div');
         const h3 = document.createElement('h3');
-        h3.textContent = item.title?.[lang()] || item.title?.en || item.title || '';
+        h3.textContent = localizedValue(item.title);
         main.appendChild(h3);
-        const description = item.description?.[lang()] || item.description?.en || item.description;
+
+        const context = localizedValue(item.venue || item.organization || item.role || item.meta);
+        if (context) {
+          const contextEl = document.createElement('span');
+          contextEl.className = 'archive-row-context';
+          contextEl.textContent = context;
+          main.appendChild(contextEl);
+        }
+
+        const description = localizedValue(item.description);
         if (description) {
           const p = document.createElement('p');
           p.textContent = description;
           main.appendChild(p);
         }
 
+        const tagsValue = item.tags?.[lang()] || item.tags?.en || item.tags;
+        if (Array.isArray(tagsValue) && tagsValue.length) {
+          const tags = document.createElement('div');
+          tags.className = 'archive-row-tags';
+          tags.replaceChildren(...tagsValue.map(value => {
+            const span = document.createElement('span');
+            span.textContent = value;
+            return span;
+          }));
+          main.appendChild(tags);
+        }
+
         const arrow = document.createElement('span');
+        arrow.className = 'archive-row-arrow';
         arrow.textContent = item.url ? '↗' : '';
         row.append(meta, main, arrow);
         return row;
