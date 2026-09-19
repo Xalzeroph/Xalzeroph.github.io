@@ -47,4 +47,4 @@ The repository should be named exactly `Xalzeroph.github.io` and published from 
 
 ## Design revision
 
-V7 replaces the warm paper palette with an absolute monochrome system: pure white, pure black, and neutral gray only. It also adds persistent Chinese/English language switching across the full visible experience, Chinese-specific typography and rhythm, monochrome interaction states, and a bilingual 404 page while preserving the V6 motion and accessibility system.
+V8 rebalances the site around a tighter six-step type scale, shorter copy, more negative space, and more non-text structure. Research now includes a diagrammatic constellation; each flagship project has a distinct visual canvas; Method has three geometric glyphs. Both English and Chinese copy were shortened together so language switching preserves the same visual density. The monochrome, motion, accessibility, and framework-free constraints remain intact.
