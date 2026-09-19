@@ -3,6 +3,7 @@
   const data = window.XALZEROPH_DATA || {};
   const projects = Array.isArray(data.projects) ? data.projects : [];
   const researchDomains = Array.isArray(data.researchDomains) ? data.researchDomains : [];
+  const researchAxes = Array.isArray(data.researchAxes) ? data.researchAxes : [];
   const themeButton = document.querySelector('#archiveTheme');
   const langButton = document.querySelector('#archiveLang');
   const themeColor = document.querySelector('meta[name="theme-color"]');
@@ -94,12 +95,23 @@
     const keywords = document.createElement('em');
     keywords.textContent = domain.keywords?.[lang()] || domain.keywords?.en || '';
 
+    const axisWrap = document.createElement('span');
+    axisWrap.className = 'domain-axes';
+    (domain.axes || []).forEach(slug => {
+      const axis = researchAxes.find(item => item.slug === slug);
+      if (!axis) return;
+      const marker = document.createElement('span');
+      marker.textContent = (axis.slug || '').slice(0,1).toUpperCase();
+      marker.title = axis.label?.[lang()] || axis.label?.en || axis.slug || '';
+      axisWrap.appendChild(marker);
+    });
+
     const count = document.createElement('small');
     const linked = projects.filter(project => (project.domains || []).includes(domain.slug)).length;
     count.className = 'domain-project-count';
     count.textContent = String(linked).padStart(2, '0');
 
-    item.append(number, symbol, title, keywords, count);
+    item.append(number, symbol, title, keywords, axisWrap, count);
     return item;
   }
 
