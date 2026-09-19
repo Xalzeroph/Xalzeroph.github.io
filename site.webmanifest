@@ -1,0 +1,22 @@
+{
+  "name": "Zihan Xu \u2014 Xalzeroph",
+  "short_name": "Xalzeroph",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f0ea",
+  "theme_color": "#10110f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
