@@ -206,7 +206,8 @@ Archive filtering supports:
 - free-text search
 - project categories
 - research-domain filtering
-- shareable `?domain=<slug>` states
+- shareable `?q=<query>`, `?category=<category>`, and `?domain=<slug>` states
+- browser back/forward restoration of archive state
 - bilingual labels
 
 ## Design revision
