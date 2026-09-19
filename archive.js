@@ -43,9 +43,11 @@
     }
   };
 
-  let activeFilter = 'all';
-  let activeDomain = new URLSearchParams(location.search).get('domain') || '';
+  const initialParams = new URLSearchParams(location.search);
+  let activeFilter = initialParams.get('category') || 'all';
+  let activeDomain = initialParams.get('domain') || '';
   if (activeDomain && !researchDomains.some(domain => domain.slug === activeDomain)) activeDomain = '';
+  if (search && initialParams.get('q')) search.value = initialParams.get('q');
 
   function lang() { return root.dataset.lang === 'zh' ? 'zh' : 'en'; }
   function t(key) { return strings[lang()][key] || strings.en[key] || key; }
@@ -135,12 +137,8 @@
     const slug = button.dataset.domain || '';
     activeDomain = activeDomain === slug ? '' : slug;
 
-    const url = new URL(location.href);
-    if (activeDomain) url.searchParams.set('domain', activeDomain);
-    else url.searchParams.delete('domain');
-    history.replaceState(null, '', url);
-
     activeFilter = 'all';
+    syncUrlState();
     filters.forEach(btn => {
       const active = btn.dataset.filter === 'all';
       btn.classList.toggle('is-active', active);
@@ -199,6 +197,22 @@
 
   function query() {
     return (search?.value || '').trim().toLowerCase();
+  }
+
+  function syncUrlState() {
+    const url = new URL(location.href);
+    const q = (search?.value || '').trim();
+
+    if (q) url.searchParams.set('q', q);
+    else url.searchParams.delete('q');
+
+    if (activeDomain) url.searchParams.set('domain', activeDomain);
+    else url.searchParams.delete('domain');
+
+    if (activeFilter !== 'all') url.searchParams.set('category', activeFilter);
+    else url.searchParams.delete('category');
+
+    history.replaceState(null, '', url);
   }
 
   function matchesQuery(value) {
@@ -383,9 +397,7 @@
     if (!button || !filtersRoot.contains(button)) return;
     activeFilter = button.dataset.filter || 'all';
     activeDomain = '';
-    const url = new URL(location.href);
-    url.searchParams.delete('domain');
-    history.replaceState(null, '', url);
+    syncUrlState();
     filters.forEach(btn => {
       const active = btn === button;
       btn.classList.toggle('is-active', active);
@@ -394,7 +406,10 @@
     renderAll();
   });
 
-  search?.addEventListener('input', renderAll);
+  search?.addEventListener('input', () => {
+    syncUrlState();
+    renderAll();
+  });
   document.addEventListener('keydown', event => {
     if (event.key === '/' && !event.metaKey && !event.ctrlKey && document.activeElement !== search) {
       event.preventDefault();
@@ -407,9 +422,7 @@
       activeDomain = '';
       activeFilter = 'all';
 
-      const url = new URL(location.href);
-      url.searchParams.delete('domain');
-      history.replaceState(null, '', url);
+      syncUrlState();
 
       filters.forEach(btn => {
         const active = btn.dataset.filter === 'all';
@@ -422,9 +435,11 @@
   });
 
   addEventListener('popstate', () => {
-    const requested = new URLSearchParams(location.search).get('domain') || '';
-    activeDomain = researchDomains.some(domain => domain.slug === requested) ? requested : '';
-    activeFilter = 'all';
+    const params = new URLSearchParams(location.search);
+    const requestedDomain = params.get('domain') || '';
+    activeDomain = researchDomains.some(domain => domain.slug === requestedDomain) ? requestedDomain : '';
+    activeFilter = params.get('category') || 'all';
+    if (search) search.value = params.get('q') || '';
     rebuildFilters();
     renderAll();
   });
