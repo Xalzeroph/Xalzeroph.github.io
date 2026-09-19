@@ -300,15 +300,20 @@ const zhContent = [
   ['#method .kicker', '方法'],
   ['#method-title', '把问题本身<br />写进系统。'],
   ['#method .section-deck', '让假设足够显式，使软件、实验和证据可以彼此冲突。'],
-  ['#method .principle:nth-child(1) .principle-key', '结构'],
-  ['#method .principle:nth-child(1) h3', '组合'],
-  ['#method .principle:nth-child(1) p', '把应该变化的部分，与应该保持可靠的基础设施分开。'],
-  ['#method .principle:nth-child(2) .principle-key', '信号'],
-  ['#method .principle:nth-child(2) h3', '测量'],
-  ['#method .principle:nth-child(2) p', '把行为转化为可观测状态与受控比较。'],
-  ['#method .principle:nth-child(3) .principle-key', '证据'],
-  ['#method .principle:nth-child(3) h3', '验证'],
-  ['#method .principle:nth-child(3) p', '保留来源与证据，让结果能够被质疑和验证。'],
+
+  ['.method-step[data-method="compose"] .method-step-meta b', '结构'],
+  ['.method-step[data-method="compose"] h3', '组合'],
+  ['.method-step[data-method="compose"] p', '把应该变化的部分，与应该保持可靠的基础设施分开。'],
+
+  ['.method-step[data-method="measure"] .method-step-meta b', '信号'],
+  ['.method-step[data-method="measure"] h3', '测量'],
+  ['.method-step[data-method="measure"] p', '把行为转化为可观测状态与受控比较。'],
+
+  ['.method-step[data-method="verify"] .method-step-meta b', '证据'],
+  ['.method-step[data-method="verify"] h3', '验证'],
+  ['.method-step[data-method="verify"] p', '保留来源与证据，让结果能够被质疑和验证。'],
+
+  ['.method-loop', '<span>问题</span><i></i><span>结构</span><i></i><span>信号</span><i></i><span>证据</span><i></i><span>下一个问题</span>'],
 
   ['#about .kicker', '关于'],
   ['#about-title', '从未知出发，<br />穿过零，<br />走向无限。'],
