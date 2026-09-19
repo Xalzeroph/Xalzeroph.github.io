@@ -1465,3 +1465,99 @@ html[data-theme="dark"] body {
     to { translate: -22px 0; }
   }
 }
+
+
+/* V6.2 — project motion composition and touch-state polish */
+.project:hover .project-sigil,
+.project:focus-visible .project-sigil {
+  transform:
+    perspective(520px)
+    translate3d(var(--sigil-tx), var(--sigil-ty), 0)
+    rotateX(var(--sigil-rx))
+    rotateY(var(--sigil-ry))
+    scale(1.035);
+  border-color: var(--line-strong);
+}
+
+.project[data-project="noetrium"]:hover .project-sigil {
+  animation: none;
+}
+
+.project[data-project="noetrium"]:hover .project-sigil i:nth-of-type(1),
+.project[data-project="noetrium"]:focus-visible .project-sigil i:nth-of-type(1) {
+  animation: noe-node-a 1.7s ease-in-out infinite;
+}
+
+.project[data-project="noetrium"]:hover .project-sigil i:nth-of-type(2),
+.project[data-project="noetrium"]:focus-visible .project-sigil i:nth-of-type(2) {
+  animation: noe-node-b 1.7s .22s ease-in-out infinite;
+}
+
+@keyframes noe-node-a {
+  0%,100% { transform: scale(.72); opacity: .42; }
+  50% { transform: scale(1.38); opacity: 1; }
+}
+
+@keyframes noe-node-b {
+  0%,100% { transform: scale(1.25); opacity: .86; }
+  50% { transform: scale(.68); opacity: .32; }
+}
+
+@media (hover: none) {
+  .research-card:hover,
+  .principle:hover,
+  .project:hover .project-main,
+  .project:hover .project-main h3,
+  .project:hover .project-wordmark,
+  .project:hover .project-arrow,
+  .project:hover .project-sigil,
+  .brand:hover .brand-x,
+  .brand:hover .brand-z {
+    transform: none;
+  }
+
+  .project:hover::after,
+  .research-card:hover::before {
+    opacity: 0;
+  }
+
+  .project[data-project="noetrium"]:hover .project-sigil i,
+  .project[data-project="anchorbell"]:hover .project-sigil i,
+  .project[data-project="charterion"]:hover .project-sigil i {
+    animation: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --line: color-mix(in srgb, var(--ink) 28%, transparent);
+    --line-strong: color-mix(in srgb, var(--ink) 48%, transparent);
+  }
+
+  .muted,
+  .section-deck,
+  .section-side,
+  .project-main > p,
+  .research-card > p {
+    color: var(--ink);
+  }
+}
+
+@media (forced-colors: active) {
+  .grain,
+  .hero::before,
+  .hero::after,
+  .thesis-band::after,
+  .project-wordmark,
+  .about::after,
+  .footer::before {
+    display: none;
+  }
+
+  .project,
+  .research-card,
+  .principle,
+  .name-story {
+    border: 1px solid CanvasText;
+  }
+}
