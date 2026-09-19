@@ -47,4 +47,4 @@ The repository should be named exactly `Xalzeroph.github.io` and published from 
 
 ## Design revision
 
-V8 rebalances the site around a tighter six-step type scale, shorter copy, more negative space, and more non-text structure. Research now includes a diagrammatic constellation; each flagship project has a distinct visual canvas; Method has three geometric glyphs. Both English and Chinese copy were shortened together so language switching preserves the same visual density. The monochrome, motion, accessibility, and framework-free constraints remain intact.
+V9 makes the hero more visual and less textual. The right-side X/0/∞ system is larger, the former manifesto becomes a diagrammatic Question → Model → Code → Reality flow, and project/method visuals gain restrained motion. Language initialization now follows the browser language only for Chinese vs. non-Chinese users: Chinese systems default to Chinese, every other system defaults to English, and an explicit user choice always overrides the system default.
