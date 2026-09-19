@@ -351,6 +351,10 @@ const zhContent = [
   ['.name-story div p:nth-child(1)', '<strong>Xalzeroph</strong> 从代数中的未知数 <code>X</code> 开始；名字中完整保留了 <code>ZERO</code>，同时按顺序保留 <code>ALEPH</code>。两者重叠，让人联想到 ℵ₀——阿列夫零，第一个无限基数。'],
   ['.name-story div p:nth-child(2)', '这个名字也是一种方法论的缩写：从未知开始，把问题压缩成结构，再不断推进那些可以被表示、被计算、被检验的边界。'],
 
+  ['#futureHighlights .kicker', '精选'],
+  ['#future-highlights-title', '重要里程碑。'],
+  ['#futureHighlights .section-deck', '从长期档案中晋升到首页的少量经历、论文、写作或演讲成果。'],
+
   ['.archive-gateway .kicker', '档案'],
   ['.archive-gateway-title', '长期视野。'],
   ['.archive-gateway-deck', '首页保持精选，长期内容在背后持续生长。'],
@@ -425,6 +429,7 @@ function applyLanguage(lang) {
   langToggle?.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
   langToggle?.setAttribute('title', zh ? 'Switch to English' : '切换到中文');
 
+  renderHomeHighlights();
   applyTheme(root.dataset.theme || 'light');
 }
 
@@ -441,9 +446,66 @@ langToggle?.addEventListener('click', () => {
   try { localStorage.setItem('lang', next); } catch (_) {}
 });
 
+function renderHomeHighlights() {
+  const section = document.querySelector('#futureHighlights');
+  const rootEl = document.querySelector('#homeHighlights');
+  if (!section || !rootEl) return;
+
+  const collections = ['experience', 'publications', 'writing', 'talks'];
+  const items = collections.flatMap(type =>
+    (Array.isArray(siteData[type]) ? siteData[type] : [])
+      .filter(item => item && item.featured)
+      .map(item => ({ ...item, _type: type }))
+  );
+
+  section.hidden = items.length === 0;
+  if (!items.length) {
+    rootEl.replaceChildren();
+    return;
+  }
+
+  const zh = root.dataset.lang === 'zh';
+  const rows = items.map(item => {
+    const row = document.createElement(item.url ? 'a' : 'article');
+    row.className = 'highlight-row';
+    if (item.url) row.href = item.url;
+
+    const meta = document.createElement('span');
+    meta.className = 'highlight-row-meta';
+    meta.textContent = item.period || item.year || item.date || item._type;
+
+    const main = document.createElement('div');
+    const h3 = document.createElement('h3');
+    h3.textContent = typeof item.title === 'object'
+      ? (item.title[zh ? 'zh' : 'en'] || item.title.en || '')
+      : (item.title || '');
+    main.appendChild(h3);
+
+    const desc = typeof item.description === 'object'
+      ? (item.description[zh ? 'zh' : 'en'] || item.description.en || '')
+      : item.description;
+    if (desc) {
+      const p = document.createElement('p');
+      p.textContent = desc;
+      main.appendChild(p);
+    }
+
+    const arrow = document.createElement('span');
+    arrow.className = 'highlight-row-arrow';
+    arrow.textContent = item.url ? '↗' : '';
+
+    row.append(meta, main, arrow);
+    return row;
+  });
+
+  rootEl.replaceChildren(...rows);
+}
+
 const archiveProjectCount = document.querySelector('#archiveProjectCount');
 if (archiveProjectCount && Array.isArray(siteData.projects)) {
   archiveProjectCount.textContent = String(siteData.projects.length).padStart(2, '0');
 }
+
+renderHomeHighlights();
 
 applyLanguage(root.dataset.lang || 'en');
