@@ -1452,3 +1452,16 @@ html[data-theme="dark"] body {
     transform: none !important;
   }
 }
+
+
+/* V6.1 — scroll-timeline composition fix */
+@supports (animation-timeline: view()) {
+  .project-wordmark {
+    animation-name: wordmark-drift-v6;
+  }
+
+  @keyframes wordmark-drift-v6 {
+    from { translate: 22px 0; }
+    to { translate: -22px 0; }
+  }
+}
