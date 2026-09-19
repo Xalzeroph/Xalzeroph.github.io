@@ -3164,3 +3164,20 @@ html[data-lang="zh"] .hero-signature {
     text-align: left;
   }
 }
+
+
+/* V11.1 — identity story finish */
+.name-story-line {
+  margin-top: 1.5em !important;
+  color: var(--ink);
+  font-size: 1.12em;
+}
+
+.name-story-line em {
+  font-family: var(--serif);
+  letter-spacing: -.015em;
+}
+
+html[data-lang="zh"] .name-story-line em {
+  font-family: var(--serif-zh);
+}
