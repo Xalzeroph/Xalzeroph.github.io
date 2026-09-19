@@ -38,7 +38,7 @@ These are long-lived capability axes and should change rarely.
 - Memory & Self-Evolution
 - Scientific Infrastructure
 
-Domains live in `site-data.js` and are rendered automatically on both Home and Archive. They may expand over time without redefining the overall identity.
+Domains live in `site-data.js` and are rendered automatically on both Home and Archive. Each domain declares its related durable-axis slugs, so the taxonomy is encoded rather than implied. They may expand over time without redefining the overall identity.
 
 ### 3. Projects
 
@@ -171,4 +171,4 @@ Archive filtering supports:
 
 ## Design revision
 
-V16 pushes the site further from a portfolio template toward a long-lived research index. The research architecture remains data-driven (`axes → domains → projects`), while Selected Work gains a Project × Domain Map that communicates project coverage visually instead of adding more prose. Integrity validation now covers bilingual domain labels, project-domain references, script syntax, CSS structure, internal anchors, no-JavaScript fallbacks, system-language behavior, full Xalzeroph branding, sitemap coverage, and the project map host/renderer. The social-share visual is also aligned with the current pure-black/white Xalzeroph identity.
+V16.1 pushes the site further from a portfolio template toward a long-lived research index. The research architecture is now fully encoded (`axes ↔ domains ↔ projects`): domains declare their durable research axes, and projects declare their domains. Selected Work gains a Project × Domain Map that communicates project coverage visually instead of adding more prose. Integrity validation now covers bilingual domain labels, project-domain references, script syntax, CSS structure, internal anchors, no-JavaScript fallbacks, system-language behavior, full Xalzeroph branding, sitemap coverage, and the project map host/renderer. The social-share visual is also aligned with the current pure-black/white Xalzeroph identity.
