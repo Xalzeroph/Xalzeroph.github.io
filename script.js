@@ -274,7 +274,7 @@ const zhContent = [
   ['.hero-links a[href="#work"]', '代表作品 <span>↓</span>'],
   ['.axis-x', '未知 / x'],
   ['.axis-a', '阿列夫'],
-  ['.visual-caption', '<span>未知</span><i></i><span>结构</span><i></i><span>证据</span>'],
+  ['.visual-caption', '<span>未知</span><i></i><span>零</span><i></i><span>无限</span>'],
   ['.hero-scroll', '<span></span>向下探索'],
 
   ['.thesis-label', '当前关注'],
@@ -343,7 +343,7 @@ const zhContent = [
   ['#method .principle:nth-child(3) p', '保留来源与证据，让结果能够被质疑和验证。'],
 
   ['#about .kicker', '关于'],
-  ['#about-title', '从未知出发，<br />走向结构。'],
+  ['#about-title', '从未知出发，<br />穿过零，<br />走向无限。'],
   ['.about-lead', '我的工作横跨<em>开源系统研究、数学建模与可靠工程</em>，项目范围从 AI 科研基础设施到量化与工程系统。'],
   ['.about-copy > p:not(.about-lead)', '我更偏爱能够从问题走到模型、代码、实验，并最终经受真实约束检验的想法。'],
   ['.name-story summary span:first-child', '为什么叫 “Xalzeroph”？'],
