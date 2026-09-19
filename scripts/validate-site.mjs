@@ -57,7 +57,22 @@ for (const [i, axis] of (data.researchAxes || []).entries()) {
 
 for (const [i, domain] of (data.researchDomains || []).entries()) {
   requireBi(domain.title, `researchDomains[${i}].title`);
+  requireBi(domain.short, `researchDomains[${i}].short`);
   requireBi(domain.keywords, `researchDomains[${i}].keywords`);
+
+  if (!Array.isArray(domain.axes) || domain.axes.length < 1) {
+    fail(`researchDomains[${i}].axes must contain at least one research-axis slug`);
+  } else {
+    for (const axis of domain.axes) {
+      if (!axisSlugs.has(axis)) fail(`research domain ${domain.slug} references unknown axis: ${axis}`);
+    }
+  }
+}
+
+// every research axis must own at least one domain
+for (const axis of axisSlugs) {
+  const used = (data.researchDomains || []).some(domain => (domain.axes || []).includes(axis));
+  if (!used) fail(`research axis has no domains: ${axis}`);
 }
 
 for (const [i, project] of (data.projects || []).entries()) {
