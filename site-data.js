@@ -1,0 +1,67 @@
+window.XALZEROPH_DATA = Object.freeze({
+  version: 1,
+  profile: {
+    name: "Zihan Xu",
+    alias: "Xalzeroph",
+    github: "https://github.com/Xalzeroph",
+    orcid: "https://orcid.org/0009-0000-1782-2981"
+  },
+  projects: [
+    {
+      slug: "noetrium",
+      title: "Noetrium",
+      url: "https://github.com/Xalzeroph/Noetrium",
+      category: "research",
+      featured: true,
+      label: { en: "Research OS", zh: "科研操作系统" },
+      description: {
+        en: "A research OS for programmable agent experiments with durable identity, replay, recovery, and evidence.",
+        zh: "面向可编程智能体实验的科研操作系统，提供持久身份、回放、恢复与证据能力。"
+      },
+      tags: {
+        en: ["AI agents", "Research systems", "Reproducibility"],
+        zh: ["AI 智能体", "科研系统", "可复现性"]
+      }
+    },
+    {
+      slug: "anchorbell",
+      title: "AnchorBell",
+      url: "https://github.com/Xalzeroph/AnchorBell",
+      category: "quant",
+      featured: true,
+      label: { en: "Quant systems", zh: "量化系统" },
+      description: {
+        en: "A Rust-first quantitative engine for deterministic replay, execution, market microstructure, and adaptive risk.",
+        zh: "Rust 优先的量化引擎，面向确定性回放、执行、市场微观结构与自适应风险。"
+      },
+      tags: {
+        en: ["Rust", "Replay", "Execution & risk"],
+        zh: ["Rust", "回放", "执行与风险"]
+      }
+    },
+    {
+      slug: "charterion",
+      title: "Charterion",
+      url: "https://github.com/Xalzeroph/Charterion",
+      category: "systems",
+      featured: true,
+      label: { en: "Agent control plane", zh: "智能体控制平面" },
+      description: {
+        en: "A local-first control plane for durable, role-based multi-agent engineering with isolated work and review.",
+        zh: "本地优先的多智能体工程控制平面，提供持久角色、隔离工作与独立审查。"
+      },
+      tags: {
+        en: ["Multi-agent", "Engineering control", "Local-first"],
+        zh: ["多智能体", "工程控制", "本地优先"]
+      }
+    }
+  ],
+
+  // These collections intentionally start empty. The archive hides empty
+  // sections automatically, so future achievements can be added without
+  // redesigning the homepage or publishing placeholder content.
+  experience: [],
+  publications: [],
+  writing: [],
+  talks: []
+});
