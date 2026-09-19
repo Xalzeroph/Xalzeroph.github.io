@@ -334,7 +334,7 @@ const zhContent = [
   ['.archive-gateway-deck', '首页保持精选，长期内容在背后持续生长。'],
   ['.archive-gateway-link', '浏览档案 <b>↗</b>'],
   ['.archive-metrics span:nth-child(1) i', '项目'],
-  ['.archive-metrics span:nth-child(2) i', '研究方向'],
+  ['.archive-metrics span:nth-child(2) i', '研究领域'],
   ['.archive-metrics span:nth-child(3) i', '持续生长'],
   ['.archive-stack span:nth-child(1) b', '项目'],
   ['.archive-stack span:nth-child(2) b', '研究'],
@@ -595,8 +595,12 @@ function renderHomeHighlights() {
 }
 
 const archiveProjectCount = document.querySelector('#archiveProjectCount');
+const archiveDomainCount = document.querySelector('#archiveDomainCount');
 if (archiveProjectCount && Array.isArray(siteData.projects)) {
   archiveProjectCount.textContent = String(siteData.projects.length).padStart(2, '0');
+}
+if (archiveDomainCount && Array.isArray(siteData.researchDomains)) {
+  archiveDomainCount.textContent = String(siteData.researchDomains.length).padStart(2, '0');
 }
 
 renderHomeHighlights();
