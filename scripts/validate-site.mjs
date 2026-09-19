@@ -232,6 +232,26 @@ const checkBalancedBraces = (source, label) => {
 checkBalancedBraces(styles, 'styles.css');
 checkBalancedBraces(archiveCss, 'archive.css');
 
+const forbiddenLegacyCss = [
+  '.research-card',
+  '.research-grid',
+  '.research-question',
+  '.card-watermark',
+  '.card-top',
+  '.card-index',
+  '.card-tag',
+  '.principle',
+  '.principles',
+  '.principle-top',
+  '.principle-number',
+  '.principle-key',
+  '.hero-alias',
+  '.manifesto'
+];
+for (const selector of forbiddenLegacyCss) {
+  if (styles.includes(selector)) fail(`legacy CSS selector returned: ${selector}`);
+}
+
 const checkHtmlStructure = (source, label) => {
   const ids = [...source.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   const seen = new Set();
