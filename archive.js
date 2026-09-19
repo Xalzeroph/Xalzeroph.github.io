@@ -1,0 +1,211 @@
+(() => {
+  const root = document.documentElement;
+  const data = window.XALZEROPH_DATA || {};
+  const projects = Array.isArray(data.projects) ? data.projects : [];
+  const themeButton = document.querySelector('#archiveTheme');
+  const langButton = document.querySelector('#archiveLang');
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  const search = document.querySelector('#archiveSearch');
+  const projectRoot = document.querySelector('#archiveProjects');
+  const empty = document.querySelector('#archiveEmpty');
+  const filters = [...document.querySelectorAll('[data-filter]')];
+  const progress = document.querySelector('#archiveProgress');
+  const header = document.querySelector('#archiveHeader');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+  const strings = {
+    en: {
+      home: 'Home', projects: 'Projects', experience: 'Experience', publications: 'Publications',
+      writing: 'Writing', talks: 'Talks', archive: 'Archive', longView: 'The long view.',
+      archiveDeck: 'Projects, research, writing, talks, and experience — one growing index.',
+      searchLabel: 'Search archive', searchPlaceholder: 'Search archive…', all: 'All',
+      research: 'Research', systems: 'Systems', quant: 'Quant', builtSystems: 'Built systems.',
+      trajectory: 'Trajectory.', publishedWork: 'Published work.', notesEssays: 'Notes & essays.',
+      speaking: 'Speaking.', noResults: 'No matching items.',
+      growthModel: 'Curated home · Growing archive · Structured data', backHome: 'Back home',
+      useLight: 'Use light theme', useDark: 'Use dark theme', toChinese: '切换到中文'
+    },
+    zh: {
+      home: '首页', projects: '项目', experience: '经历', publications: '论文',
+      writing: '写作', talks: '演讲', archive: '档案', longView: '长期视野。',
+      archiveDeck: '项目、研究、写作、演讲与经历——一个持续生长的个人索引。',
+      searchLabel: '搜索档案', searchPlaceholder: '搜索档案…', all: '全部',
+      research: '研究', systems: '系统', quant: '量化', builtSystems: '构建的系统。',
+      trajectory: '轨迹。', publishedWork: '公开成果。', notesEssays: '笔记与文章。',
+      speaking: '演讲。', noResults: '没有匹配内容。',
+      growthModel: '精选首页 · 生长档案 · 结构化数据', backHome: '返回首页',
+      useLight: '切换到浅色模式', useDark: '切换到深色模式', toEnglish: 'Switch to English'
+    }
+  };
+
+  let activeFilter = 'all';
+
+  function lang() { return root.dataset.lang === 'zh' ? 'zh' : 'en'; }
+  function t(key) { return strings[lang()][key] || strings.en[key] || key; }
+
+  function applyTheme(theme) {
+    const dark = theme === 'dark';
+    root.dataset.theme = dark ? 'dark' : 'light';
+    themeButton?.setAttribute('aria-pressed', String(dark));
+    themeButton?.setAttribute('aria-label', dark ? t('useLight') : t('useDark'));
+    themeColor?.setAttribute('content', dark ? '#000000' : '#ffffff');
+  }
+
+  function applyLanguage(next) {
+    root.dataset.lang = next === 'zh' ? 'zh' : 'en';
+    root.lang = next === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.dataset.i18n;
+      if (strings[lang()][key]) el.textContent = strings[lang()][key];
+    });
+    search?.setAttribute('placeholder', t('searchPlaceholder'));
+    langButton?.setAttribute('aria-label', lang() === 'zh' ? strings.zh.toEnglish : strings.en.toChinese);
+    applyTheme(root.dataset.theme || 'light');
+    renderProjects();
+    renderCollections();
+  }
+
+  function createProject(project, index) {
+    const a = document.createElement('a');
+    a.className = 'archive-project';
+    a.href = project.url;
+    a.dataset.category = project.category || 'systems';
+    const label = project.label?.[lang()] || project.label?.en || '';
+    const description = project.description?.[lang()] || project.description?.en || '';
+    const tags = project.tags?.[lang()] || project.tags?.en || [];
+
+    const n = document.createElement('span');
+    n.className = 'archive-project-index';
+    n.textContent = String(index + 1).padStart(2, '0');
+
+    const title = document.createElement('div');
+    title.className = 'archive-project-title';
+    const h3 = document.createElement('h3');
+    h3.textContent = project.title;
+    const type = document.createElement('span');
+    type.textContent = label;
+    title.append(h3, type);
+
+    const p = document.createElement('p');
+    p.textContent = description;
+
+    const tagWrap = document.createElement('div');
+    tagWrap.className = 'archive-project-tags';
+    tags.forEach(tag => {
+      const span = document.createElement('span');
+      span.textContent = tag;
+      tagWrap.appendChild(span);
+    });
+
+    a.append(n, title, p, tagWrap);
+    return a;
+  }
+
+  function renderProjects() {
+    if (!projectRoot) return;
+    const q = (search?.value || '').trim().toLowerCase();
+    const visible = projects.filter(project => {
+      const matchesFilter = activeFilter === 'all' || project.category === activeFilter;
+      const haystack = [
+        project.title,
+        project.label?.en, project.label?.zh,
+        project.description?.en, project.description?.zh,
+        ...(project.tags?.en || []), ...(project.tags?.zh || [])
+      ].filter(Boolean).join(' ').toLowerCase();
+      return matchesFilter && (!q || haystack.includes(q));
+    });
+
+    projectRoot.replaceChildren(...visible.map((project, index) => createProject(project, index)));
+    document.querySelector('#projectCount').textContent = String(projects.length).padStart(2, '0');
+    if (empty) empty.hidden = visible.length !== 0;
+  }
+
+  function renderCollections() {
+    ['experience','publications','writing','talks'].forEach(name => {
+      const items = Array.isArray(data[name]) ? data[name] : [];
+      const section = document.querySelector(`[data-collection="${name}"]`);
+      const nav = document.querySelector(`[data-archive-nav="${name}"]`);
+      if (!section) return;
+      section.hidden = items.length === 0;
+      if (nav) nav.hidden = items.length === 0;
+      if (!items.length) return;
+
+      const count = section.querySelector('[data-count]');
+      if (count) count.textContent = String(items.length).padStart(2, '0');
+      const rootEl = section.querySelector('[data-render]');
+      if (!rootEl) return;
+      rootEl.replaceChildren(...items.map(item => {
+        const row = document.createElement(item.url ? 'a' : 'article');
+        row.className = 'archive-row';
+        if (item.url) row.href = item.url;
+
+        const meta = document.createElement('span');
+        meta.className = 'archive-row-meta';
+        meta.textContent = item.period || item.year || item.date || '';
+
+        const main = document.createElement('div');
+        const h3 = document.createElement('h3');
+        h3.textContent = item.title?.[lang()] || item.title?.en || item.title || '';
+        main.appendChild(h3);
+        const description = item.description?.[lang()] || item.description?.en || item.description;
+        if (description) {
+          const p = document.createElement('p');
+          p.textContent = description;
+          main.appendChild(p);
+        }
+
+        const arrow = document.createElement('span');
+        arrow.textContent = item.url ? '↗' : '';
+        row.append(meta, main, arrow);
+        return row;
+      }));
+    });
+  }
+
+  filters.forEach(button => button.addEventListener('click', () => {
+    activeFilter = button.dataset.filter || 'all';
+    filters.forEach(btn => btn.classList.toggle('is-active', btn === button));
+    renderProjects();
+  }));
+
+  search?.addEventListener('input', renderProjects);
+  document.addEventListener('keydown', event => {
+    if (event.key === '/' && !event.metaKey && !event.ctrlKey && document.activeElement !== search) {
+      event.preventDefault();
+      search?.focus();
+    }
+  });
+
+  themeButton?.addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    const change = () => applyTheme(next);
+    if (document.startViewTransition && !reduceMotion.matches) document.startViewTransition(change);
+    else change();
+    try { localStorage.setItem('theme', next); } catch (_) {}
+  });
+
+  langButton?.addEventListener('click', () => {
+    const next = lang() === 'zh' ? 'en' : 'zh';
+    const change = () => applyLanguage(next);
+    if (document.startViewTransition && !reduceMotion.matches) document.startViewTransition(change);
+    else change();
+    try { localStorage.setItem('lang', next); } catch (_) {}
+  });
+
+  let ticking = false;
+  addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const y = scrollY;
+      const max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+      progress?.style.setProperty('transform', `scaleX(${Math.min(1, y / max)})`);
+      header?.classList.toggle('is-scrolled', y > 28);
+      ticking = false;
+    });
+  }, { passive: true });
+
+  document.querySelector('#archiveYear').textContent = new Date().getFullYear();
+  applyTheme(root.dataset.theme || 'light');
+  applyLanguage(root.dataset.lang || 'en');
+})();
