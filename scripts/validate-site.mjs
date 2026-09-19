@@ -114,6 +114,93 @@ if ((data.projects || []).filter(p => p.featured).length > 5) {
   fail('homepage should remain curated: no more than 5 featured projects');
 }
 
+
+
+const archiveCss = read('archive.css');
+const styles = read('styles.css');
+const page404 = read('404.html');
+const manifestText = read('site.webmanifest');
+const sitemap = read('sitemap.xml');
+
+const parseOnly = (source, label) => {
+  try {
+    new Function(source);
+  } catch (error) {
+    fail(`${label} syntax error: ${error.message}`);
+  }
+};
+
+parseOnly(script, 'script.js');
+parseOnly(archiveScript, 'archive.js');
+
+try {
+  JSON.parse(manifestText);
+} catch (error) {
+  fail(`site.webmanifest is invalid JSON: ${error.message}`);
+}
+
+const checkBalancedBraces = (source, label) => {
+  let depth = 0;
+  for (const ch of source) {
+    if (ch === '{') depth++;
+    else if (ch === '}') depth--;
+    if (depth < 0) {
+      fail(`${label} has an early closing brace`);
+      return;
+    }
+  }
+  if (depth !== 0) fail(`${label} has unbalanced braces: ${depth}`);
+};
+
+checkBalancedBraces(styles, 'styles.css');
+checkBalancedBraces(archiveCss, 'archive.css');
+
+const checkHtmlStructure = (source, label) => {
+  const ids = [...source.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+  const seen = new Set();
+  for (const id of ids) {
+    if (seen.has(id)) fail(`${label} contains duplicate id: ${id}`);
+    seen.add(id);
+  }
+
+  const anchors = [...source.matchAll(/href="#([^"]+)"/g)].map(match => match[1]);
+  for (const anchor of anchors) {
+    if (!seen.has(anchor)) fail(`${label} has unresolved internal anchor: #${anchor}`);
+  }
+};
+
+checkHtmlStructure(index, 'index.html');
+checkHtmlStructure(archive, 'archive.html');
+
+if (!index.includes('id="projectDomainMap"')) fail('index.html missing #projectDomainMap host');
+if (!script.includes('renderProjectDomainMap')) fail('homepage project-domain-map renderer missing');
+if (!index.includes('<noscript>')) fail('homepage must include a no-JavaScript fallback');
+if (!archive.includes('<noscript>')) fail('archive must include a no-JavaScript fallback');
+
+for (const [i, domain] of (data.researchDomains || []).entries()) {
+  requireBi(domain.short, `researchDomains[${i}].short`);
+}
+
+for (const [i, project] of (data.projects || []).entries()) {
+  if (!Array.isArray(project.domains) || project.domains.length < 1) {
+    fail(`projects[${i}].domains must contain at least one research-domain slug`);
+  }
+}
+
+const languageRule = "systemLang.startsWith('zh') ? 'zh' : 'en'";
+if (!index.includes(languageRule)) fail('homepage browser-language rule changed unexpectedly');
+if (!archive.includes(languageRule)) fail('archive browser-language rule changed unexpectedly');
+if (!page404.includes(languageRule)) fail('404 browser-language rule changed unexpectedly');
+
+if (index.includes('class="brand-x"') || archive.includes('class="brand-x"')) {
+  fail('legacy visible X/Z monogram returned');
+}
+if (!page404.includes('Xalzeroph')) fail('404 page must use the full Xalzeroph wordmark');
+
+if (!sitemap.includes('https://xalzeroph.github.io/')) fail('sitemap missing homepage');
+if (!sitemap.includes('https://xalzeroph.github.io/archive.html')) fail('sitemap missing archive');
+
+
 if (!process.exitCode) {
   console.log(`[site-integrity] ok — ${data.researchAxes.length} axes, ${data.researchDomains.length} domains, ${data.projects.length} projects`);
 }
