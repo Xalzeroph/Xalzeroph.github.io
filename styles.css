@@ -3181,3 +3181,21 @@ html[data-lang="zh"] .hero-signature {
 html[data-lang="zh"] .name-story-line em {
   font-family: var(--serif-zh);
 }
+
+
+/* V11.2 — X zero infinity visual closure */
+.about #about-title {
+  max-width: 10ch;
+}
+
+.visual-caption {
+  letter-spacing: .065em;
+}
+
+.visual-meta span:first-child {
+  letter-spacing: .1em;
+}
+
+html[data-lang="zh"] .visual-caption {
+  letter-spacing: .12em;
+}
