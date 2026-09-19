@@ -4469,3 +4469,89 @@ html[data-lang="zh"] .map-project-label b {
     pointer-events: none;
   }
 }
+
+
+/* V17.1 — compact mobile research mosaic */
+@media (max-width: 680px) {
+  .split-head {
+    display: block;
+  }
+
+  .split-head > .section-deck,
+  .split-head > .section-side {
+    display: block;
+    width: 100%;
+    max-width: 34rem;
+    margin: 22px 0 0;
+  }
+
+  .domains-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .domain {
+    min-height: 158px;
+    padding: 17px 16px 15px;
+  }
+
+  .domain > i {
+    left: 16px;
+    top: 15px;
+  }
+
+  .domain-symbol {
+    right: 12px;
+    top: 13px;
+    width: 34px;
+    height: 34px;
+  }
+
+  .domain > b {
+    max-width: 12ch;
+    font-size: 1.12rem;
+    line-height: 1.08;
+  }
+
+  .domain > em {
+    max-width: 18ch;
+    margin-top: 8px;
+    font-size: .58rem;
+    line-height: 1.45;
+  }
+
+  .domain-axes {
+    gap: 4px;
+    margin-top: 9px;
+    padding-right: 30px;
+  }
+
+  .domain-axes > span {
+    min-width: 19px;
+    height: 19px;
+    font-size: .52rem;
+  }
+
+  .domain-project-count {
+    right: 14px;
+    bottom: 15px;
+    font-size: .56rem;
+  }
+
+  #method {
+    padding-bottom: 68px;
+  }
+
+  .method-loop {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .domains-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .domain {
+    min-height: 126px;
+  }
+}
