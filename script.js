@@ -464,6 +464,8 @@ function applyLanguage(lang) {
     else if (originalContent.has(selector)) el.innerHTML = originalContent.get(selector);
   });
 
+  syncProfileLinks(zh ? 'zh' : 'en');
+
   const railLabels = zh
     ? { top: '首页', research: '研究', work: '作品', method: '方法', about: '关于' }
     : { top: 'Index', research: 'Research', work: 'Work', method: 'Method', about: 'About' };
@@ -595,6 +597,39 @@ function renderProjectDomainMap(lang) {
 
   viewport.appendChild(body);
   rootEl.appendChild(viewport);
+}
+
+function syncProfileLinks(lang) {
+  const key = lang === 'zh' ? 'zh' : 'en';
+  const links = Array.isArray(siteData.profile?.links) ? siteData.profile.links : [];
+
+  document.querySelectorAll('[data-profile-link]').forEach(anchor => {
+    const link = links.find(item => item.slug === anchor.dataset.profileLink);
+    if (!link) return;
+    anchor.href = link.url;
+    if (link.rel) anchor.rel = link.rel;
+    else anchor.removeAttribute('rel');
+    anchor.innerHTML = `${link.label?.[key] || link.label?.en || link.slug} <span>↗</span>`;
+  });
+
+  const extra = document.querySelector('#identityLinksExtra');
+  if (extra) {
+    const represented = new Set(
+      [...document.querySelectorAll('.identity-links [data-profile-link]')]
+        .map(anchor => anchor.dataset.profileLink)
+        .filter(Boolean)
+    );
+
+    const additional = links.filter(link => link.about && !represented.has(link.slug));
+    extra.replaceChildren(...additional.map(link => {
+      const anchor = document.createElement('a');
+      anchor.href = link.url;
+      anchor.dataset.profileLink = link.slug;
+      if (link.rel) anchor.rel = link.rel;
+      anchor.innerHTML = `${link.label?.[key] || link.label?.en || link.slug} <span>↗</span>`;
+      return anchor;
+    }));
+  }
 }
 
 function syncFeaturedProjects(lang) {
