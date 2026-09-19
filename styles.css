@@ -3986,3 +3986,14 @@ html[data-lang="zh"] .method-step-copy h3 {
     grid-template-columns: repeat(2,1fr);
   }
 }
+
+
+/* V15 — domain coverage collision fix */
+.domain-agent::before,
+.domain-quant::before,
+.domain-embodied::before,
+.domain-multimodal::before,
+.domain-memory::before,
+.domain-science::before {
+  display: none;
+}
