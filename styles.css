@@ -1325,7 +1325,7 @@ html[data-theme="dark"] body {
 }
 
 .footer::before {
-  content: "X / Z";
+  content: "Xalzeroph";
   position: absolute;
   right: 0;
   bottom: -.22em;
