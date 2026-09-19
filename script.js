@@ -291,26 +291,6 @@ const zhContent = [
   ['.node-world b', '智能'],
   ['.node-evidence b', '工程'],
 
-  ['.research-axis:nth-child(1) .axis-title > span', '系统'],
-  ['.research-axis:nth-child(1) .axis-title h3', '开源系统研究'],
-  ['.research-axis:nth-child(1) .axis-summary', '研究复杂系统的架构与基础设施，让结构显式、可检查、可复用。'],
-  ['.research-axis:nth-child(1) .axis-question', '<span>问题</span>系统应如何组织，才能让新想法持续保持易于验证？'],
-
-  ['.research-axis:nth-child(2) .axis-title > span', '建模'],
-  ['.research-axis:nth-child(2) .axis-title h3', '数学建模'],
-  ['.research-axis:nth-child(2) .axis-summary', '把真实过程转化为显式假设、变量、约束与可测量的动态。'],
-  ['.research-axis:nth-child(2) .axis-question', '<span>问题</span>什么是仍能保留关键结构的最小模型？'],
-
-  ['.research-axis:nth-child(3) .axis-title > span', '智能'],
-  ['.research-axis:nth-child(3) .axis-title h3', '智能系统'],
-  ['.research-axis:nth-child(3) .axis-summary', '涵盖智能体、记忆、多模态、具身与变化环境中的自适应行为。'],
-  ['.research-axis:nth-child(3) .axis-question', '<span>问题</span>智能行为如何保持自适应，同时不变得不可解释？'],
-
-  ['.research-axis:nth-child(4) .axis-title > span', '工程'],
-  ['.research-axis:nth-child(4) .axis-title h3', '可靠工程'],
-  ['.research-axis:nth-child(4) .axis-summary', '关注可复现性、测试、可观测性、恢复与真实系统的运行纪律。'],
-  ['.research-axis:nth-child(4) .axis-question', '<span>问题</span>高强度系统如何在真实约束下仍然保持可信？'],
-
   ['#work .kicker', '代表作品'],
   ['#work-title', '精选系统。<br />不同问题。'],
   ['#work .section-side p', '精选作品横跨科研基础设施、量化系统与多智能体工程。'],
@@ -367,16 +347,57 @@ const zhContent = [
   ['#palette a[href="archive.html"] span', '档案']
 ];
 
+function renderResearchAxes(lang) {
+  const rootEl = document.querySelector('#researchAxes');
+  const axes = Array.isArray(siteData.researchAxes) ? siteData.researchAxes : [];
+  if (!rootEl) return;
+
+  const key = lang === 'zh' ? 'zh' : 'en';
+  rootEl.replaceChildren(...axes.map(axis => {
+    const article = document.createElement('article');
+    article.className = 'research-axis';
+    article.dataset.axis = axis.slug || '';
+
+    const index = document.createElement('span');
+    index.className = 'axis-index';
+    index.textContent = axis.code || '';
+
+    const titleWrap = document.createElement('div');
+    titleWrap.className = 'axis-title';
+    const label = document.createElement('span');
+    label.textContent = axis.label?.[key] || axis.label?.en || '';
+    const title = document.createElement('h3');
+    title.textContent = axis.title?.[key] || axis.title?.en || '';
+    titleWrap.append(label, title);
+
+    const summary = document.createElement('p');
+    summary.className = 'axis-summary';
+    summary.textContent = axis.summary?.[key] || axis.summary?.en || '';
+
+    const question = document.createElement('p');
+    question.className = 'axis-question';
+    const qLabel = document.createElement('span');
+    qLabel.textContent = key === 'zh' ? '问题' : 'Question';
+    question.append(qLabel, document.createTextNode(axis.question?.[key] || axis.question?.en || ''));
+
+    article.append(index, titleWrap, summary, question);
+    return article;
+  }));
+}
+
 function renderResearchDomains(lang) {
   const rootEl = document.querySelector('#researchDomains');
   const domains = Array.isArray(siteData.researchDomains) ? siteData.researchDomains : [];
+  const projects = Array.isArray(siteData.projects) ? siteData.projects : [];
   if (!rootEl) return;
 
   const key = lang === 'zh' ? 'zh' : 'en';
   rootEl.replaceChildren(...domains.map((domain, index) => {
-    const item = document.createElement('span');
+    const linked = projects.filter(project => (project.domains || []).includes(domain.slug)).length;
+    const item = document.createElement(linked ? 'a' : 'span');
     item.className = `domain domain-${domain.slug || 'field'}`;
     item.dataset.domain = domain.slug || 'field';
+    if (linked) item.href = `archive.html?domain=${encodeURIComponent(domain.slug)}#projects`;
 
     const number = document.createElement('i');
     number.textContent = String(index + 1).padStart(2, '0');
@@ -392,7 +413,12 @@ function renderResearchDomains(lang) {
     const keywords = document.createElement('em');
     keywords.textContent = domain.keywords?.[key] || domain.keywords?.en || '';
 
-    item.append(number, symbol, title, keywords);
+    const count = document.createElement('small');
+    count.className = 'domain-project-count';
+    count.textContent = String(linked).padStart(2, '0');
+    count.setAttribute('aria-label', key === 'zh' ? `${linked} 个关联项目` : `${linked} linked projects`);
+
+    item.append(number, symbol, title, keywords, count);
     return item;
   }));
 }
@@ -409,6 +435,7 @@ function applyLanguage(lang) {
   const zh = lang === 'zh';
   root.dataset.lang = zh ? 'zh' : 'en';
   root.lang = zh ? 'zh-CN' : 'en';
+  renderResearchAxes(zh ? 'zh' : 'en');
   renderResearchDomains(zh ? 'zh' : 'en');
   syncFeaturedProjects(zh ? 'zh' : 'en');
 
