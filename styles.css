@@ -3427,3 +3427,227 @@ html[data-lang="zh"] .domain > em {
     transform: none;
   }
 }
+
+
+/* V13 — editorial research axes and scalable domains */
+.research-axes {
+  border-top: 1px solid var(--line);
+  margin-bottom: clamp(60px, 7vw, 92px);
+}
+
+.research-axis {
+  position: relative;
+  display: grid;
+  grid-template-columns: 72px minmax(210px,.72fr) minmax(240px,1fr) minmax(260px,.92fr);
+  gap: clamp(20px,3vw,42px);
+  align-items: start;
+  min-height: 152px;
+  padding: 28px 0 30px;
+  border-bottom: 1px solid var(--line);
+  transition: padding .4s var(--ease-out), background .25s ease;
+}
+
+.research-axis::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 1px;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .45s var(--ease-out);
+}
+
+.research-axis:hover {
+  padding-inline: 14px;
+  background: var(--ghost);
+}
+
+.research-axis:hover::after {
+  transform: scaleX(1);
+}
+
+.axis-index {
+  color: var(--soft);
+  font-size: var(--text-xs);
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.axis-title > span,
+.axis-question > span {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--soft);
+  font-size: .64rem;
+  font-weight: 680;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.axis-title h3 {
+  margin: 0;
+  max-width: 13ch;
+  font-family: var(--serif);
+  font-size: clamp(1.55rem, 2.4vw, 2.35rem);
+  font-weight: 400;
+  line-height: 1.03;
+  letter-spacing: -.04em;
+}
+
+.axis-summary,
+.axis-question {
+  margin: 0;
+  max-width: 44ch;
+  color: var(--muted);
+  font-size: .87rem;
+  line-height: 1.65;
+}
+
+.axis-question {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: .98rem;
+  line-height: 1.5;
+}
+
+.research-domains {
+  margin-bottom: 0;
+}
+
+.domains-grid {
+  grid-template-columns: repeat(3, minmax(0,1fr));
+}
+
+.domain {
+  text-decoration: none;
+  color: inherit;
+}
+
+.domain-symbol {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  width: 44px;
+  height: 44px;
+  opacity: .78;
+}
+
+.domain-symbol::before,
+.domain-symbol::after,
+.domain-symbol i {
+  content: "";
+  position: absolute;
+  display: block;
+  border: 1px solid var(--line-strong);
+}
+
+.domain-symbol::before {
+  inset: 4px;
+  border-radius: 50%;
+}
+
+.domain-symbol::after {
+  left: 50%;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  border: 0;
+  background: var(--line-strong);
+}
+
+.domain-symbol i {
+  left: 0;
+  top: 50%;
+  width: 100%;
+  height: 1px;
+  border: 0;
+  background: var(--line-strong);
+}
+
+.domain[data-domain="quant"] .domain-symbol::before {
+  border-radius: 0;
+  transform: rotate(45deg) scale(.68);
+}
+
+.domain[data-domain="embodied"] .domain-symbol::before {
+  border-radius: 50% 50% 8px 8px;
+}
+
+.domain[data-domain="multimodal"] .domain-symbol::before {
+  inset: 7px 2px;
+  border-radius: 50%;
+  transform: rotate(-28deg);
+}
+
+.domain[data-domain="memory"] .domain-symbol::before {
+  inset: 3px 10px;
+  border-radius: 999px;
+}
+
+.domain[data-domain="science"] .domain-symbol::before {
+  inset: 7px;
+  border-radius: 0;
+  transform: rotate(45deg);
+}
+
+.domain:hover .domain-symbol::before,
+.domain:hover .domain-symbol::after,
+.domain:hover .domain-symbol i {
+  border-color: color-mix(in srgb,var(--bg) 55%,transparent);
+  background-color: color-mix(in srgb,var(--bg) 55%,transparent);
+}
+
+html[data-lang="zh"] .axis-title h3,
+html[data-lang="zh"] .axis-question {
+  font-family: var(--serif-zh);
+}
+
+@media (max-width: 980px) {
+  .research-axis {
+    grid-template-columns: 54px minmax(190px,.72fr) minmax(0,1fr);
+  }
+
+  .axis-question {
+    grid-column: 2 / -1;
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .research-axis {
+    grid-template-columns: 34px 1fr;
+    gap: 12px 18px;
+    min-height: 0;
+    padding-block: 24px;
+  }
+
+  .axis-summary,
+  .axis-question {
+    grid-column: 2;
+  }
+
+  .axis-question {
+    margin-top: 5px;
+  }
+
+  .research-axis:hover {
+    padding-inline: 0;
+    background: transparent;
+  }
+
+  .domains-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .domain {
+    min-height: 132px;
+  }
+}
+
+@media (hover: none) {
+  .research-axis:hover {
+    padding-inline: 0;
+    background: transparent;
+  }
+}
