@@ -42,6 +42,7 @@
   };
 
   let activeFilter = 'all';
+  let activeDomain = new URLSearchParams(location.search).get('domain') || '';
 
   function lang() { return root.dataset.lang === 'zh' ? 'zh' : 'en'; }
   function t(key) { return strings[lang()][key] || strings.en[key] || key; }
@@ -69,9 +70,11 @@
   }
 
   function createDomain(domain, index) {
-    const item = document.createElement('span');
-    item.className = `domain domain-${domain.slug || 'field'}`;
+    const item = document.createElement('button');
+    item.type = 'button';
+    item.className = 'domain archive-domain';
     item.dataset.domain = domain.slug || 'field';
+    item.classList.toggle('is-active', activeDomain === domain.slug);
 
     const number = document.createElement('i');
     number.textContent = String(index + 1).padStart(2, '0');
@@ -87,7 +90,12 @@
     const keywords = document.createElement('em');
     keywords.textContent = domain.keywords?.[lang()] || domain.keywords?.en || '';
 
-    item.append(number, symbol, title, keywords);
+    const count = document.createElement('small');
+    const linked = projects.filter(project => (project.domains || []).includes(domain.slug)).length;
+    count.className = 'domain-project-count';
+    count.textContent = String(linked).padStart(2, '0');
+
+    item.append(number, symbol, title, keywords, count);
     return item;
   }
 
@@ -99,9 +107,26 @@
     const count = document.querySelector('#domainCount');
     if (count) count.textContent = String(researchDomains.length).padStart(2, '0');
     const section = document.querySelector('#domains');
-    if (section) section.hidden = query() && visible.length === 0;
+    if (section) section.hidden = Boolean(query()) && visible.length === 0;
     return visible.length;
   }
+
+  document.querySelector('#archiveDomains')?.addEventListener('click', event => {
+    const button = event.target.closest('.archive-domain[data-domain]');
+    if (!button) return;
+    const slug = button.dataset.domain || '';
+    activeDomain = activeDomain === slug ? '' : slug;
+
+    const url = new URL(location.href);
+    if (activeDomain) url.searchParams.set('domain', activeDomain);
+    else url.searchParams.delete('domain');
+    history.replaceState(null, '', url);
+
+    activeFilter = 'all';
+    filters.forEach(btn => btn.classList.toggle('is-active', btn.dataset.filter === 'all'));
+    renderAll();
+    document.querySelector('#projects')?.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+  });
 
   function createProject(project, index) {
     const a = document.createElement('a');
@@ -158,9 +183,15 @@
         project.title,
         project.label?.en, project.label?.zh,
         project.description?.en, project.description?.zh,
-        ...(project.tags?.en || []), ...(project.tags?.zh || [])
+        ...(project.tags?.en || []), ...(project.tags?.zh || []),
+        ...(project.domains || []),
+        ...(project.domains || []).flatMap(slug => {
+          const domain = researchDomains.find(item => item.slug === slug);
+          return [domain?.title?.en, domain?.title?.zh];
+        })
       ].filter(Boolean).join(' ').toLowerCase();
-      return matchesFilter && (!q || haystack.includes(q));
+      const matchesDomain = !activeDomain || (project.domains || []).includes(activeDomain);
+      return matchesFilter && matchesDomain && (!q || haystack.includes(q));
     });
 
     projectRoot.replaceChildren(...visible.map((project, index) => createProject(project, index)));
@@ -246,6 +277,10 @@
     const button = event.target.closest('[data-filter]');
     if (!button || !filtersRoot.contains(button)) return;
     activeFilter = button.dataset.filter || 'all';
+    activeDomain = '';
+    const url = new URL(location.href);
+    url.searchParams.delete('domain');
+    history.replaceState(null, '', url);
     filters.forEach(btn => btn.classList.toggle('is-active', btn === button));
     renderAll();
   });
