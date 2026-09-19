@@ -4284,3 +4284,99 @@ html[data-lang="zh"] .map-project-label b {
 .skip-link:not(:focus-visible) {
   transform: translateY(-150%);
 }
+
+
+/* V17 — mobile editorial simplification */
+/* Keep the accessibility shortcut completely out of normal visual flow. */
+.skip-link {
+  top: -120px;
+  transform: none;
+  opacity: 0;
+  pointer-events: none;
+}
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: 12px;
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+
+/* Mobile is a separate composition, not a shrunken desktop. */
+@media (max-width: 680px) {
+  .split-head {
+    display: block;
+  }
+
+  .split-head > .section-side,
+  .split-head > .section-deck {
+    display: block;
+    width: 100%;
+    max-width: 34rem;
+    margin: 28px 0 0;
+    justify-self: auto;
+  }
+
+  .split-head > .section-side .work-links {
+    margin-top: 18px;
+  }
+
+  #work .section-head {
+    margin-bottom: 42px;
+  }
+
+  #work .project-domain-map {
+    display: none;
+  }
+
+  .research-domains {
+    margin-top: 8px;
+  }
+
+  .domain {
+    min-height: 126px;
+    padding: 20px 20px 18px;
+  }
+
+  .domain > b {
+    max-width: 15ch;
+    font-size: 1.42rem;
+  }
+
+  .domain > em {
+    max-width: 28ch;
+    font-size: .66rem;
+  }
+
+  .domain-axes {
+    margin-top: 10px;
+  }
+
+  .domain-project-count {
+    bottom: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding-block: 84px;
+  }
+
+  .section-head {
+    margin-bottom: 38px;
+  }
+
+  .axis-summary,
+  .axis-question {
+    font-size: .91rem;
+  }
+
+  .research-axis {
+    padding-block: 26px;
+  }
+
+  #work .section-side {
+    color: var(--muted);
+    line-height: 1.7;
+  }
+}
