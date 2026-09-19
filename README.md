@@ -48,6 +48,8 @@ The relationship is therefore:
 
 `Research axes → Research domains → Projects`
 
+The homepage also renders a data-driven **Project × Domain Map** for featured projects. This is a visual coverage matrix rather than another prose section: research domains form columns, flagship projects form rows, and linked domain relationships are marked directly from `project.domains`.
+
 ## Product model
 
 The site is designed as two layers rather than one endlessly growing homepage:
@@ -64,7 +66,7 @@ New work enters the archive first. Only unusually important milestones should be
 ## Visual system
 
 - Absolute monochrome: pure white, pure black, and neutral gray.
-- X / 0 / ∞ identity language: unknown → structure → evidence.
+- X / 0 / ∞ identity language: unknown → zero → infinity, with X / ZERO / ALEPH as the explicit name-construction motif.
 - A compact six-step type scale rather than many one-off text sizes.
 - Diagrammatic research and project visuals to prevent text-wall density.
 - Editorial spacing, restrained motion, and strong section boundaries.
@@ -144,6 +146,8 @@ When a collection becomes non-empty, its section and navigation entry appear aut
 - `favicon.svg` / `site.webmanifest` — identity and install metadata.
 - `robots.txt` / `sitemap.xml` — crawl metadata.
 - `.nojekyll` — plain static GitHub Pages deployment.
+- `scripts/validate-site.mjs` — zero-dependency structural/data integrity validator.
+- `.github/workflows/site-integrity.yml` — CI gate for the static site contract.
 
 ## Local preview
 
@@ -167,4 +171,4 @@ Archive filtering supports:
 
 ## Design revision
 
-V15 consolidates the site into a scalable research identity system. The visible brand is Xalzeroph; the homepage uses editorial research axes instead of a 2×2 card wall; concrete research domains are data-driven and linked to projects; Archive exposes the same research map with domain filtering; flagship project copy synchronizes from structured data; Method is a continuous Compose → Measure → Verify flow; About includes a visual Xalzeroph letter anatomy; and no-JavaScript fallbacks preserve the core research structure.
+V16 pushes the site further from a portfolio template toward a long-lived research index. The research architecture remains data-driven (`axes → domains → projects`), while Selected Work gains a Project × Domain Map that communicates project coverage visually instead of adding more prose. Integrity validation now covers bilingual domain labels, project-domain references, script syntax, CSS structure, internal anchors, no-JavaScript fallbacks, system-language behavior, full Xalzeroph branding, sitemap coverage, and the project map host/renderer. The social-share visual is also aligned with the current pure-black/white Xalzeroph identity.
