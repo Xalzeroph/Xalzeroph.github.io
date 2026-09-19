@@ -43,6 +43,7 @@
 
   let activeFilter = 'all';
   let activeDomain = new URLSearchParams(location.search).get('domain') || '';
+  if (activeDomain && !researchDomains.some(domain => domain.slug === activeDomain)) activeDomain = '';
 
   function lang() { return root.dataset.lang === 'zh' ? 'zh' : 'en'; }
   function t(key) { return strings[lang()][key] || strings.en[key] || key; }
@@ -148,6 +149,17 @@
     const type = document.createElement('span');
     type.textContent = label;
     title.append(h3, type);
+
+    const domainList = document.createElement('div');
+    domainList.className = 'archive-project-domain-list';
+    (project.domains || []).forEach(slug => {
+      const domain = researchDomains.find(item => item.slug === slug);
+      if (!domain) return;
+      const chip = document.createElement('span');
+      chip.textContent = domain.title?.[lang()] || domain.title?.en || slug;
+      domainList.appendChild(chip);
+    });
+    if (domainList.childElementCount) title.appendChild(domainList);
 
     const p = document.createElement('p');
     p.textContent = description;
