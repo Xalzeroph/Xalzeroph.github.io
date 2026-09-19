@@ -18,16 +18,18 @@ The homepage must not collapse the overall identity into one current subfield su
 
 ## Research taxonomy
 
-The site separates durable capability axes from concrete research domains.
+The site uses a three-layer research model.
 
-Durable axes:
+### 1. Durable research axes
 
 - Systems
 - Modeling
 - Intelligence
 - Engineering
 
-Concrete domains currently include:
+These are long-lived capability axes and should change rarely.
+
+### 2. Concrete research domains
 
 - Agent Systems
 - Quantitative Systems
@@ -36,7 +38,15 @@ Concrete domains currently include:
 - Memory & Self-Evolution
 - Scientific Infrastructure
 
-The domain list may expand over time without redefining the overall identity. Concrete domains belong under the broader systems + modeling + intelligence + engineering frame.
+Domains live in `site-data.js` and are rendered automatically on both Home and Archive. They may expand over time without redefining the overall identity.
+
+### 3. Projects
+
+Projects declare their related domain slugs. This powers project coverage counts on Home and domain filtering in Archive. The current flagship projects remain deliberately small in number even when the archive grows.
+
+The relationship is therefore:
+
+`Research axes → Research domains → Projects`
 
 ## Product model
 
@@ -67,8 +77,10 @@ New work enters the archive first. Only unusually important milestones should be
 
 `site-data.js` is the long-term content registry.
 
-Current collections:
+Current structured collections:
 
+- `researchAxes`
+- `researchDomains`
 - `projects`
 - `experience`
 - `publications`
@@ -89,7 +101,10 @@ Append an object to `projects`:
   title: "Project Name",
   url: "https://github.com/...",
   category: "research", // any category registered in projectCategories
+  domains: ["agents", "science"], // researchDomains slugs
   featured: false,
+  code: "ABC",
+  state: { en: "Open source", zh: "开源" },
   label: { en: "Short type", zh: "简短类型" },
   description: { en: "One sentence.", zh: "一句话。" },
   tags: {
@@ -138,6 +153,18 @@ python -m http.server 8000
 
 Then open `http://localhost:8000`.
 
+## Rendering and degradation
+
+The site remains framework-free. Structured content is rendered with small vanilla-JavaScript renderers, while critical identity, navigation, flagship project shells, and explicit `<noscript>` fallbacks remain available without JavaScript.
+
+Archive filtering supports:
+
+- free-text search
+- project categories
+- research-domain filtering
+- shareable `?domain=<slug>` states
+- bilingual labels
+
 ## Design revision
 
-V12 replaces the visible X/Z monogram with the full Xalzeroph wordmark across the homepage, archive, 404 surface, and footer watermark. It also introduces a dedicated Research Domains matrix so concrete fields — Agent Systems, Quantitative Systems, Embodied Intelligence, Multimodal Intelligence, Memory & Self-Evolution, and Scientific Infrastructure — remain explicit without narrowing the broader identity.
+V15 consolidates the site into a scalable research identity system. The visible brand is Xalzeroph; the homepage uses editorial research axes instead of a 2×2 card wall; concrete research domains are data-driven and linked to projects; Archive exposes the same research map with domain filtering; flagship project copy synchronizes from structured data; Method is a continuous Compose → Measure → Verify flow; About includes a visual Xalzeroph letter anatomy; and no-JavaScript fallbacks preserve the core research structure.
