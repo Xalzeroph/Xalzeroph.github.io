@@ -44,6 +44,15 @@ const unique = (items, field, label) => {
   return seen;
 };
 
+const profileLinks = data.profile?.links || [];
+const profileLinkSlugs = unique(profileLinks, 'slug', 'profile link');
+for (const [i, link] of profileLinks.entries()) {
+  requireBi(link.label, `profile.links[${i}].label`);
+  if (!String(link.url || '').startsWith('https://')) {
+    fail(`profile.links[${i}].url must be an https URL`);
+  }
+}
+
 const axisSlugs = unique(data.researchAxes || [], 'slug', 'research axis');
 const domainSlugs = unique(data.researchDomains || [], 'slug', 'research domain');
 const projectSlugs = unique(data.projects || [], 'slug', 'project');
@@ -74,6 +83,28 @@ for (const [i, domain] of (data.researchDomains || []).entries()) {
 for (const axis of axisSlugs) {
   const used = (data.researchDomains || []).some(domain => (domain.axes || []).includes(axis));
   if (!used) fail(`research axis has no domains: ${axis}`);
+}
+
+const archiveCollections = ['experience','publications','writing','talks'];
+for (const name of archiveCollections) {
+  const items = Array.isArray(data[name]) ? data[name] : [];
+  const slugs = new Set();
+  for (const [i, item] of items.entries()) {
+    if (!item.slug) fail(`${name}[${i}].slug is required`);
+    else if (slugs.has(item.slug)) fail(`duplicate ${name} slug: ${item.slug}`);
+    else slugs.add(item.slug);
+
+    requireBi(item.title, `${name}[${i}].title`);
+    if (item.description && typeof item.description === 'object' && !Array.isArray(item.description)) {
+      requireBi(item.description, `${name}[${i}].description`);
+    }
+    if (item.url && !String(item.url).startsWith('https://')) {
+      fail(`${name}[${i}].url must be an https URL`);
+    }
+    if (item.tags && typeof item.tags === 'object' && !Array.isArray(item.tags)) {
+      requireBi(item.tags, `${name}[${i}].tags`);
+    }
+  }
 }
 
 for (const [i, project] of (data.projects || []).entries()) {
