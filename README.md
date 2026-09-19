@@ -147,7 +147,9 @@ When a collection becomes non-empty, its section and navigation entry appear aut
 - `robots.txt` / `sitemap.xml` — crawl metadata.
 - `.nojekyll` — plain static GitHub Pages deployment.
 - `scripts/validate-site.mjs` — zero-dependency structural/data integrity validator.
+- `scripts/visual-audit.mjs` — real-Chromium responsive rendering and overflow/console audit.
 - `.github/workflows/site-integrity.yml` — CI gate for the static site contract.
+- `.github/workflows/visual-audit.yml` — desktop/mobile/light/dark/Chinese visual capture and rendering gate.
 
 ## Local preview
 
@@ -156,6 +158,15 @@ python -m http.server 8000
 ```
 
 Then open `http://localhost:8000`.
+
+## Quality gates
+
+Every meaningful site change is expected to satisfy two complementary gates:
+
+1. **Site Integrity** — validates structured data, bilingual fields, taxonomy references, project-domain relationships, script syntax, CSS brace structure, DOM IDs, internal anchors, language fallback behavior, sitemap coverage, branding invariants, and no-JavaScript fallbacks.
+2. **Visual Audit** — opens the actual static site in Chromium at desktop and mobile sizes, captures English/Chinese and light/dark surfaces, checks for horizontal overflow, JavaScript console/page errors, and confirms that dynamic research/project surfaces render non-empty.
+
+The visual workflow uploads full-page screenshots plus `visual-audit.json` as a GitHub Actions artifact for inspection.
 
 ## Rendering and degradation
 
