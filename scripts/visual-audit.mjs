@@ -78,6 +78,17 @@ for (const test of cases) {
     assertions.domains = await page.locator('#researchDomains .domain').count();
     assertions.projectRows = await page.locator('#projectDomainMap .project-domain-map-row').count();
     assertions.wordmark = await page.locator('.hero-wordmark').textContent();
+    assertions.wordmarkVisual = await page.locator('.hero-wordmark').evaluate(el => {
+      const rect = el.getBoundingClientRect();
+      const style = getComputedStyle(el);
+      return {
+        width: Math.round(rect.width),
+        height: Math.round(rect.height),
+        opacity: Number(style.opacity),
+        visibility: style.visibility,
+        display: style.display
+      };
+    });
   } else {
     assertions.domains = await page.locator('#archiveDomains .domain').count();
     assertions.projects = await page.locator('#archiveProjects .archive-project').count();
@@ -87,7 +98,17 @@ for (const test of cases) {
     overflow > 1 ||
     consoleErrors.length > 0 ||
     pageErrors.length > 0 ||
-    (test.path === '/' && (assertions.axes < 1 || assertions.domains < 1 || assertions.projectRows < 1)) ||
+    (test.path === '/' && (
+      assertions.axes < 1 ||
+      assertions.domains < 1 ||
+      assertions.projectRows < 1 ||
+      !assertions.wordmarkVisual ||
+      assertions.wordmarkVisual.width < 180 ||
+      assertions.wordmarkVisual.height < 40 ||
+      assertions.wordmarkVisual.opacity < .95 ||
+      assertions.wordmarkVisual.visibility !== 'visible' ||
+      assertions.wordmarkVisual.display === 'none'
+    )) ||
     (test.path !== '/' && (assertions.domains < 1 || assertions.projects < 1));
 
   if (structuralFailure) failed = true;
