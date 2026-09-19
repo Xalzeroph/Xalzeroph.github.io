@@ -397,6 +397,7 @@ function renderResearchDomains(lang) {
   if (!rootEl) return;
 
   const key = lang === 'zh' ? 'zh' : 'en';
+  const axes = Array.isArray(siteData.researchAxes) ? siteData.researchAxes : [];
   rootEl.replaceChildren(...domains.map((domain, index) => {
     const linked = projects.filter(project => (project.domains || []).includes(domain.slug)).length;
     const item = document.createElement(linked ? 'a' : 'span');
@@ -418,12 +419,23 @@ function renderResearchDomains(lang) {
     const keywords = document.createElement('em');
     keywords.textContent = domain.keywords?.[key] || domain.keywords?.en || '';
 
+    const axisWrap = document.createElement('span');
+    axisWrap.className = 'domain-axes';
+    (domain.axes || []).forEach(slug => {
+      const axis = axes.find(item => item.slug === slug);
+      if (!axis) return;
+      const marker = document.createElement('span');
+      marker.textContent = (axis.slug || '').slice(0,1).toUpperCase();
+      marker.title = axis.label?.[key] || axis.label?.en || axis.slug || '';
+      axisWrap.appendChild(marker);
+    });
+
     const count = document.createElement('small');
     count.className = 'domain-project-count';
     count.textContent = String(linked).padStart(2, '0');
     count.setAttribute('aria-label', key === 'zh' ? `${linked} 个关联项目` : `${linked} linked projects`);
 
-    item.append(number, symbol, title, keywords, count);
+    item.append(number, symbol, title, keywords, axisWrap, count);
     return item;
   }));
 }
