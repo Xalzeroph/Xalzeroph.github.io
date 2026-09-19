@@ -1752,3 +1752,45 @@ html[data-theme="dark"] ::selection {
     --soft: #b0b0b0;
   }
 }
+
+
+/* V7.1 — monochrome contrast corrections */
+.project-state {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+
+.icon-button,
+.kbd-button,
+.lang-button {
+  background: transparent;
+}
+
+.icon-button:hover,
+.kbd-button:hover,
+.lang-button:hover {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+
+html[data-theme="dark"] .project-state {
+  background: #ffffff;
+  color: #000000;
+}
+
+html[data-theme="light"] .project-state {
+  background: #000000;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .project-wordmark,
+html[data-theme="light"] .project-wordmark {
+  color: color-mix(in srgb, var(--ink) 3.2%, transparent);
+}
+
+html[data-theme="dark"] .project:hover .project-wordmark,
+html[data-theme="light"] .project:hover .project-wordmark {
+  color: color-mix(in srgb, var(--ink) 5.2%, transparent);
+}
