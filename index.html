@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" class="no-js" data-theme="light">
+<html lang="en" class="no-js" data-theme="light" data-lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Zihan Xu (Xalzeroph) — research and open-source systems across AI agents, memory, multimodal intelligence, embodied intelligence, and scientific infrastructure." />
-  <meta name="theme-color" content="#f2f0ea" />
+  <meta name="theme-color" content="#ffffff" />
   <meta name="color-scheme" content="light dark" />
   <meta name="author" content="Zihan Xu" />
   <meta name="format-detection" content="telephone=no" />
@@ -37,9 +37,15 @@
   <script>
     document.documentElement.classList.replace('no-js', 'js');
     try {
-      const saved = localStorage.getItem('theme');
+      const savedTheme = localStorage.getItem('theme');
       const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      document.documentElement.dataset.theme = saved || (systemDark ? 'dark' : 'light');
+      document.documentElement.dataset.theme = savedTheme || (systemDark ? 'dark' : 'light');
+
+      const savedLang = localStorage.getItem('lang');
+      const systemZh = (navigator.language || '').toLowerCase().startsWith('zh');
+      const lang = savedLang || (systemZh ? 'zh' : 'en');
+      document.documentElement.dataset.lang = lang;
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     } catch (_) {}
   </script>
 
@@ -89,6 +95,9 @@
       <a href="#about" data-section-link="about">About</a>
     </nav>
     <div class="header-actions">
+      <button class="lang-button" id="langToggle" data-magnetic type="button" aria-label="切换到中文">
+        <span class="lang-zh">中</span><i aria-hidden="true">/</i><span class="lang-en">EN</span>
+      </button>
       <button class="icon-button" id="themeToggle" data-magnetic type="button" aria-label="Use dark theme" aria-pressed="false" title="Toggle theme"><span aria-hidden="true">◐</span></button>
       <button class="kbd-button" id="paletteOpen" data-magnetic type="button" aria-label="Open navigation menu">
         <span class="shortcut"><span aria-hidden="true">⌘</span>K</span>
