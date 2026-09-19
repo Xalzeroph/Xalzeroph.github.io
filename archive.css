@@ -535,3 +535,25 @@
     opacity: .36;
   }
 }
+
+
+/* V17.1 — compact mobile archive research map */
+@media (max-width: 620px) {
+  .archive-domains-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .archive-domains-grid .domain {
+    min-height: 158px;
+  }
+}
+
+@media (max-width: 340px) {
+  .archive-domains-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .archive-domains-grid .domain {
+    min-height: 126px;
+  }
+}
