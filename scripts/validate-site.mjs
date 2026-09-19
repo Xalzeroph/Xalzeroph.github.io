@@ -7,6 +7,7 @@ const fail = (message) => {
 };
 
 const read = (path) => fs.readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const readBinary = (path) => fs.readFileSync(new URL(`../${path}`, import.meta.url));
 
 const context = { window: {} };
 vm.createContext(context);
@@ -136,6 +137,36 @@ const styles = read('styles.css');
 const page404 = read('404.html');
 const manifestText = read('site.webmanifest');
 const sitemap = read('sitemap.xml');
+
+const pngDimensions = (path) => {
+  const buffer = readBinary(path);
+  const signature = '89504e470d0a1a0a';
+  if (buffer.subarray(0, 8).toString('hex') !== signature) {
+    fail(`${path} is not a valid PNG`);
+    return null;
+  }
+  return {
+    width: buffer.readUInt32BE(16),
+    height: buffer.readUInt32BE(20)
+  };
+};
+
+const expectPngSize = (path, width, height) => {
+  const size = pngDimensions(path);
+  if (!size) return;
+  if (size.width !== width || size.height !== height) {
+    fail(`${path} must be ${width}x${height}, got ${size.width}x${size.height}`);
+  }
+};
+
+expectPngSize('og.png', 1200, 630);
+expectPngSize('apple-touch-icon.png', 180, 180);
+
+const favicon = read('favicon.svg');
+if (/X\s*[\/-]\s*Z/i.test(favicon) || />\s*XZ\s*</i.test(favicon)) {
+  fail('favicon.svg contains a legacy XZ/X-Z brand mark');
+}
+
 
 const parseOnly = (source, label) => {
   try {
