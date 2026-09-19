@@ -1,0 +1,53 @@
+name: Visual audit
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "archive.html"
+      - "styles.css"
+      - "archive.css"
+      - "script.js"
+      - "archive.js"
+      - "site-data.js"
+      - "scripts/visual-audit.mjs"
+      - ".github/workflows/visual-audit.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Playwright
+        run: |
+          npm install --no-save playwright@1.55.0
+          npx playwright install --with-deps chromium
+
+      - name: Serve site
+        run: |
+          python3 -m http.server 8000 > /tmp/xalzeroph-site.log 2>&1 &
+          echo $! > /tmp/xalzeroph-site.pid
+          sleep 2
+
+      - name: Capture and validate responsive rendering
+        run: node scripts/visual-audit.mjs
+
+      - name: Upload visual audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-audit
+          path: artifacts/
+          if-no-files-found: error
+          retention-days: 14
