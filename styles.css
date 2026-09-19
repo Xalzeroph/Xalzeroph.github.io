@@ -1561,3 +1561,194 @@ html[data-theme="dark"] body {
     border: 1px solid CanvasText;
   }
 }
+
+
+/* V7 — absolute monochrome and bilingual typography */
+:root {
+  --bg: #ffffff;
+  --paper: #ffffff;
+  --ink: #000000;
+  --muted: #555555;
+  --soft: #8a8a8a;
+  --line: rgba(0,0,0,.12);
+  --line-strong: rgba(0,0,0,.32);
+  --ghost: rgba(0,0,0,.035);
+  --glass: rgba(255,255,255,.88);
+  --shadow: 0 26px 80px rgba(0,0,0,.08);
+  --serif-zh: "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  --sans-zh: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", ui-sans-serif, sans-serif;
+}
+
+html[data-theme="dark"] {
+  --bg: #000000;
+  --paper: #050505;
+  --ink: #ffffff;
+  --muted: #a6a6a6;
+  --soft: #777777;
+  --line: rgba(255,255,255,.14);
+  --line-strong: rgba(255,255,255,.34);
+  --ghost: rgba(255,255,255,.05);
+  --glass: rgba(0,0,0,.88);
+  --shadow: 0 30px 90px rgba(0,0,0,.56);
+}
+
+body {
+  background:
+    radial-gradient(860px 500px at var(--cursor-x) var(--cursor-y), color-mix(in srgb, var(--ink) 2.3%, transparent), transparent 72%),
+    var(--bg);
+}
+
+html[data-theme="dark"] body {
+  background:
+    radial-gradient(900px 540px at var(--cursor-x) var(--cursor-y), rgba(255,255,255,.035), transparent 72%),
+    #000000;
+}
+
+.grain {
+  opacity: .02;
+  mix-blend-mode: multiply;
+}
+html[data-theme="dark"] .grain {
+  opacity: .018;
+  mix-blend-mode: screen;
+}
+
+.site-header {
+  background: linear-gradient(to bottom, var(--bg), color-mix(in srgb, var(--bg) 96%, transparent));
+}
+.site-header.is-scrolled {
+  background: var(--glass);
+  box-shadow: 0 1px 0 var(--line), 0 10px 38px rgba(0,0,0,.035);
+}
+html[data-theme="dark"] .site-header.is-scrolled {
+  box-shadow: 0 1px 0 var(--line), 0 10px 40px rgba(0,0,0,.7);
+}
+
+.lang-button {
+  height: 34px;
+  min-width: 60px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--soft);
+  cursor: pointer;
+  font-size: .64rem;
+  line-height: 1;
+  letter-spacing: .04em;
+  transition: border-color .18s ease, color .18s ease, background .18s ease, transform .18s ease;
+}
+.lang-button:hover {
+  border-color: var(--line-strong);
+  color: var(--ink);
+  background: var(--ghost);
+}
+.lang-button i {
+  color: var(--soft);
+  font-style: normal;
+  opacity: .65;
+}
+html[data-lang="zh"] .lang-zh,
+html[data-lang="en"] .lang-en {
+  color: var(--ink);
+  font-weight: 760;
+}
+html[data-lang="zh"] .lang-en,
+html[data-lang="en"] .lang-zh {
+  opacity: .5;
+}
+
+html[data-lang="zh"] body {
+  font-family: var(--sans-zh);
+  letter-spacing: 0;
+}
+html[data-lang="zh"] h1,
+html[data-lang="zh"] h2,
+html[data-lang="zh"] h3,
+html[data-lang="zh"] .lede,
+html[data-lang="zh"] .thesis-copy,
+html[data-lang="zh"] .about-lead,
+html[data-lang="zh"] .hero-alias {
+  font-family: var(--serif-zh);
+}
+html[data-lang="zh"] h1 {
+  letter-spacing: -.055em;
+}
+html[data-lang="zh"] .hero-name {
+  font-family: var(--sans);
+  letter-spacing: -.07em;
+}
+html[data-lang="zh"] .hero-alias {
+  font-family: var(--serif);
+}
+html[data-lang="zh"] .lede {
+  line-height: 1.32;
+  letter-spacing: -.015em;
+}
+html[data-lang="zh"] .thesis-copy,
+html[data-lang="zh"] .section-deck,
+html[data-lang="zh"] .section-side,
+html[data-lang="zh"] .research-card > p,
+html[data-lang="zh"] .project-main > p,
+html[data-lang="zh"] .principle p,
+html[data-lang="zh"] .about-copy p {
+  line-height: 1.8;
+}
+html[data-lang="zh"] .section-head h2 {
+  letter-spacing: -.045em;
+}
+html[data-lang="zh"] .project-main h3 {
+  font-family: var(--serif);
+}
+html[data-lang="zh"] .research-question span {
+  letter-spacing: .08em;
+}
+html[data-lang="zh"] .eyebrow,
+html[data-lang="zh"] .kicker,
+html[data-lang="zh"] .card-tag,
+html[data-lang="zh"] .principle-key,
+html[data-lang="zh"] .project-meta,
+html[data-lang="zh"] .thesis-label,
+html[data-lang="zh"] .summary-hint {
+  letter-spacing: .08em;
+}
+
+.project-state,
+.project-sigil span,
+.status-dot,
+.scroll-progress span {
+  background-color: var(--ink);
+}
+.project-sigil span {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+::selection {
+  background: #000;
+  color: #fff;
+}
+html[data-theme="dark"] ::selection {
+  background: #fff;
+  color: #000;
+}
+
+@media (max-width: 560px) {
+  .header-actions { gap: 5px; }
+  .lang-button { min-width: 54px; padding-inline: 8px; }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --muted: #333333;
+    --soft: #555555;
+  }
+  html[data-theme="dark"] {
+    --muted: #d0d0d0;
+    --soft: #b0b0b0;
+  }
+}
