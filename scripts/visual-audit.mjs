@@ -16,7 +16,9 @@ const cases = [
   { name: 'home-mobile-light-en', path: '/', width: 390, height: 844, theme: 'light', lang: 'en', mobile: true },
   { name: 'home-mobile-light-zh', path: '/', width: 390, height: 844, theme: 'light', lang: 'zh', mobile: true },
   { name: 'archive-desktop-light-en', path: '/archive.html', width: 1440, height: 1000, theme: 'light', lang: 'en' },
-  { name: 'archive-mobile-light-en', path: '/archive.html', width: 390, height: 844, theme: 'light', lang: 'en', mobile: true }
+  { name: 'archive-mobile-light-en', path: '/archive.html', width: 390, height: 844, theme: 'light', lang: 'en', mobile: true },
+  { name: 'archive-domain-quant', path: '/archive.html?domain=quant', width: 1180, height: 900, theme: 'light', lang: 'en', expectDomain: 'quant', expectProjects: 1 },
+  { name: 'archive-search-noetrium', path: '/archive.html?q=Noetrium', width: 1180, height: 900, theme: 'light', lang: 'en', expectQuery: 'Noetrium', expectProjects: 1 }
 ];
 
 for (const test of cases) {
@@ -139,6 +141,8 @@ for (const test of cases) {
   } else {
     assertions.domains = await page.locator('#archiveDomains .domain').count();
     assertions.projects = await page.locator('#archiveProjects .archive-project').count();
+    assertions.activeDomain = await page.locator('#archiveDomains .archive-domain[aria-pressed="true"]').getAttribute('data-domain').catch(() => null);
+    assertions.searchValue = await page.locator('#archiveSearch').inputValue();
   }
 
   const structuralFailure =
@@ -157,7 +161,13 @@ for (const test of cases) {
       assertions.wordmarkVisual.display === 'none' ||
       (assertions.skipLink && assertions.skipLink.bottom > 0 && !assertions.skipLink.focused)
     )) ||
-    (test.path !== '/' && (assertions.domains < 1 || assertions.projects < 1));
+    (test.path !== '/' && (
+      assertions.domains < 1 ||
+      assertions.projects < 1 ||
+      (test.expectDomain && assertions.activeDomain !== test.expectDomain) ||
+      (test.expectQuery && assertions.searchValue !== test.expectQuery) ||
+      (Number.isFinite(test.expectProjects) && assertions.projects !== test.expectProjects)
+    ));
 
   if (structuralFailure) failed = true;
 
