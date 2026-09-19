@@ -325,3 +325,30 @@
     font-size: 2.7rem;
   }
 }
+
+
+/* V13 — research map integration */
+.archive-domains-section {
+  padding-bottom: clamp(72px,8vw,116px);
+}
+
+.archive-domains-grid {
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.archive-domains-grid .domain {
+  min-height: 156px;
+}
+
+@media (max-width: 900px) {
+  .archive-domains-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .archive-domains-grid {
+    grid-template-columns: 1fr;
+  }
+}
