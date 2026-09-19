@@ -1,6 +1,7 @@
 const root = document.documentElement;
 const body = document.body;
 const themeToggle = document.querySelector('#themeToggle');
+const langToggle = document.querySelector('#langToggle');
 const themeColor = document.querySelector('meta[name="theme-color"]');
 const year = document.querySelector('#year');
 const palette = document.querySelector('#palette');
@@ -14,10 +15,14 @@ const finePointer = window.matchMedia('(pointer: fine)');
 
 function applyTheme(theme) {
   const dark = theme === 'dark';
+  const zh = root.dataset.lang === 'zh';
   root.dataset.theme = dark ? 'dark' : 'light';
   themeToggle?.setAttribute('aria-pressed', String(dark));
-  themeToggle?.setAttribute('aria-label', dark ? 'Use light theme' : 'Use dark theme');
-  themeColor?.setAttribute('content', dark ? '#0b0c0d' : '#f2f0ea');
+  themeToggle?.setAttribute('aria-label', zh
+    ? (dark ? '切换到浅色模式' : '切换到深色模式')
+    : (dark ? 'Use light theme' : 'Use dark theme'));
+  themeToggle?.setAttribute('title', zh ? '切换主题' : 'Toggle theme');
+  themeColor?.setAttribute('content', dark ? '#000000' : '#ffffff');
 }
 
 applyTheme(root.dataset.theme || 'light');
@@ -243,3 +248,173 @@ window.addEventListener('resize', () => {
     siteHeader?.classList.remove('is-hidden');
   }
 }, { passive: true });
+
+
+// V7 — bilingual content state
+const originalContent = new Map();
+
+const zhContent = [
+  ['.skip-link', '跳至正文'],
+  ['.nav a[data-section-link="research"]', '研究'],
+  ['.nav a[data-section-link="work"]', '作品'],
+  ['.nav a[data-section-link="method"]', '方法'],
+  ['.nav a[data-section-link="about"]', '关于'],
+  ['.menu-label', '菜单'],
+
+  ['.eyebrow', '智能体系统 · 科研基础设施 · 开源'],
+  ['.availability', '<span class="status-dot" aria-hidden="true"></span>探索可持续进化的智能系统'],
+  ['.lede', '我研究能够<em>记忆</em>、<em>行动</em>、<em>适应</em>的智能系统，同时让它们在长时程与真实环境中仍然可以被严格检验。'],
+  ['.hero-focus', '智能体系统 <span>·</span> 记忆与自进化 <span>·</span> 多模态智能 <span>·</span> 具身智能'],
+  ['.manifesto', '问题成为模型。模型成为代码。<strong>现实检验一切。</strong>'],
+  ['.hero-links a[href="#work"]', '代表作品 <span>↓</span>'],
+  ['.axis-x', '未知 / x'],
+  ['.axis-a', '阿列夫'],
+  ['.visual-caption', '<span>未知</span><i></i><span>结构</span><i></i><span>证据</span>'],
+  ['.hero-scroll', '<span></span>向下探索'],
+
+  ['.thesis-label', '研究命题'],
+  ['.thesis-coordinate', '00 / 前提'],
+  ['.thesis-copy', '把智能构建成一个<em>系统</em>：它要足够可编程，以探索新方法；足够扎根现实，以与世界交互；也要被充分观测，让<strong>证据能够穿过整个实验过程。</strong>'],
+
+  ['#research .kicker', '研究'],
+  ['#research-title', '智能，远不止<br />一个模型。'],
+  ['#research .section-deck', '我关心的问题，往往存在于模型、记忆、环境、运行时、证据与适应机制之间的边界。'],
+
+  ['#research .research-card:nth-child(1) .card-tag', '系统'],
+  ['#research .research-card:nth-child(1) h3', '智能体架构'],
+  ['#research .research-card:nth-child(1) > p:not(.research-question)', '为智能体、工具、模型、环境、评估与多智能体交互构建可组合运行时，而不是把所有行为压进一个不可解释的黑盒循环。'],
+  ['#research .research-card:nth-child(1) .research-question', '<span>问题</span>在保持执行可归因、可复现的前提下，智能体究竟能有多大程度保持可编程？'],
+
+  ['#research .research-card:nth-child(2) .card-tag', '记忆'],
+  ['#research .research-card:nth-child(2) h3', '记忆与自进化'],
+  ['#research .research-card:nth-child(2) > p:not(.research-question)', '研究长程交互中经验知识的保留、检索、变换、验证与准入机制。'],
+  ['#research .research-card:nth-child(2) .research-question', '<span>问题</span>智能体何时应该相信自己从过去经验中学到的东西？'],
+
+  ['#research .research-card:nth-child(3) .card-tag', '世界'],
+  ['#research .research-card:nth-child(3) h3', '多模态与具身智能'],
+  ['#research .research-card:nth-child(3) > p:not(.research-question)', '把语言、视觉、记忆、行动、世界模型与控制结合起来，并让它们在时间约束与物理约束下共同工作。'],
+  ['#research .research-card:nth-child(3) .research-question', '<span>问题</span>当智能体必须在不断变化的世界中感知、决策并行动时，表征如何持续保持有效？'],
+
+  ['#research .research-card:nth-child(4) .card-tag', '科学'],
+  ['#research .research-card:nth-child(4) h3', '科研基础设施'],
+  ['#research .research-card:nth-child(4) > p:not(.research-question)', '把研究想法转化为可执行方法、受控实验、持久证据与快速迭代的科研系统。'],
+  ['#research .research-card:nth-child(4) .research-question', '<span>问题</span>科研基础设施能否在加速高强度实验的同时，不削弱科学结论的可信度？'],
+
+  ['#work .kicker', '代表作品'],
+  ['#work-title', '三个系统。<br />一个执念。'],
+  ['#work .section-side p', '构建这样的系统：即使面对真实用户、真实实验与真实运行约束，它的结构仍然成立。'],
+  ['#work .section-side a', 'GitHub 主页 <span>↗</span>'],
+
+  ['.project[data-project="noetrium"] .project-meta > span:last-child', '科研操作系统'],
+  ['.project[data-project="noetrium"] .project-state', '开源'],
+  ['.project[data-project="noetrium"] .project-main > p', '面向可复现 AI 智能体科研的证据保真基础设施：在可编程的方法与运行时之上，提供持久运行身份、恢复、回放、外部效应与验证能力。'],
+  ['.project[data-project="noetrium"] .project-tags', '<span>AI 智能体</span><span>科研系统</span><span>可复现性</span>'],
+
+  ['.project[data-project="anchorbell"] .project-meta > span:last-child', '量化系统'],
+  ['.project[data-project="anchorbell"] .project-state', '工程系统'],
+  ['.project[data-project="anchorbell"] .project-main > p', 'Rust 优先的量化研究引擎，围绕确定性回放、显式执行假设、订单生命周期、市场微观结构与自适应风险控制构建。'],
+  ['.project[data-project="anchorbell"] .project-tags', '<span>Rust</span><span>回放</span><span>执行与风险</span>'],
+
+  ['.project[data-project="charterion"] .project-meta > span:last-child', '智能体控制平面'],
+  ['.project[data-project="charterion"] .project-state', '开源'],
+  ['.project[data-project="charterion"] .project-main > p', '本地优先的工程控制平面，把多个 ChatGPT Web 对话组织成持久、基于角色的智能体工程组织，并提供隔离工作区、类型化完成权限、独立审查与恢复机制。'],
+  ['.project[data-project="charterion"] .project-tags', '<span>多智能体</span><span>工程控制</span><span>本地优先</span>'],
+
+  ['#method .kicker', '方法'],
+  ['#method-title', '把问题本身<br />写进系统。'],
+  ['#method .section-deck', '我的工作中反复出现一种模式：把假设显式化到足够程度，让软件、实验和证据能够彼此冲突，并从冲突中推进研究。'],
+  ['#method .principle:nth-child(1) .principle-key', '结构'],
+  ['#method .principle:nth-child(1) h3', '组合'],
+  ['#method .principle:nth-child(1) p', '把应该变化的部分——方法、模型、记忆、环境、策略——与应该稳定可靠的基础设施分离。'],
+  ['#method .principle:nth-child(2) .principle-key', '信号'],
+  ['#method .principle:nth-child(2) h3', '测量'],
+  ['#method .principle:nth-child(2) p', '把行为转化为可观测状态、显式假设、受控比较，以及真正对应研究主张的指标。'],
+  ['#method .principle:nth-child(3) .principle-key', '证据'],
+  ['#method .principle:nth-child(3) h3', '验证'],
+  ['#method .principle:nth-child(3) p', '保留来源、失败、外部效应与证据，使结果能够被检查、复现、质疑并继续改进。'],
+
+  ['#about .kicker', '关于'],
+  ['#about-title', '从未知出发，<br />走向结构。'],
+  ['.about-lead', '我是一名研究者与系统构建者，关注<em>智能的系统层</em>：智能体如何获得经验、组织知识、与环境交互，以及如何成为可以被严格实验研究的对象。'],
+  ['.about-copy > p:not(.about-lead)', '我更偏爱能够真正运行、检查并承受压力测试的科研产物，而不仅仅是被描述出来的想法。'],
+  ['.name-story summary span:first-child', '为什么叫 “Xalzeroph”？'],
+  ['.summary-hint', '名字注记'],
+  ['.name-story div p:nth-child(1)', '<strong>Xalzeroph</strong> 从代数中的未知数 <code>X</code> 开始；名字中完整保留了 <code>ZERO</code>，同时按顺序保留 <code>ALEPH</code>。两者重叠，让人联想到 ℵ₀——阿列夫零，第一个无限基数。'],
+  ['.name-story div p:nth-child(2)', '这个名字也是一种方法论的缩写：从未知开始，把问题压缩成结构，再不断推进那些可以被表示、被计算、被检验的边界。'],
+
+  ['.footer-line', '静态构建 · 无框架 · 无追踪'],
+  ['.back-top', '返回顶部 <span>↑</span>'],
+  ['#paletteTitle', '导航'],
+  ['#palette a[href="#research"] span', '研究'],
+  ['#palette a[href="#work"] span', '代表作品'],
+  ['#palette a[href="#method"] span', '方法'],
+  ['#palette a[href="#about"] span', '关于']
+];
+
+function captureOriginalContent() {
+  zhContent.forEach(([selector]) => {
+    const el = document.querySelector(selector);
+    if (el && !originalContent.has(selector)) originalContent.set(selector, el.innerHTML);
+  });
+}
+captureOriginalContent();
+
+function applyLanguage(lang) {
+  const zh = lang === 'zh';
+  root.dataset.lang = zh ? 'zh' : 'en';
+  root.lang = zh ? 'zh-CN' : 'en';
+
+  zhContent.forEach(([selector, translated]) => {
+    const el = document.querySelector(selector);
+    if (!el) return;
+    if (zh) el.innerHTML = translated;
+    else if (originalContent.has(selector)) el.innerHTML = originalContent.get(selector);
+  });
+
+  const railLabels = zh
+    ? { top: '首页', research: '研究', work: '作品', method: '方法', about: '关于' }
+    : { top: 'Index', research: 'Research', work: 'Work', method: 'Method', about: 'About' };
+
+  railSections.forEach(section => {
+    const key = section.id || 'top';
+    section.dataset.railLabel = railLabels[key] || railLabels.top;
+  });
+
+  const activeRailKey = railIndex?.textContent || '00';
+  const railByIndex = zh
+    ? { '00': '首页', '01': '研究', '02': '作品', '03': '方法', '04': '关于' }
+    : { '00': 'Index', '01': 'Research', '02': 'Work', '03': 'Method', '04': 'About' };
+  if (railLabel) railLabel.textContent = railByIndex[activeRailKey] || railByIndex['00'];
+
+  document.querySelector('.nav')?.setAttribute('aria-label', zh ? '主导航' : 'Primary navigation');
+  document.querySelector('.hero-links')?.setAttribute('aria-label', zh ? '个人链接' : 'Profile links');
+  document.querySelector('.thesis-band')?.setAttribute('aria-label', zh ? '研究命题' : 'Research thesis');
+  document.querySelector('.project-list')?.setAttribute('aria-label', zh ? '旗舰项目' : 'Flagship projects');
+  document.querySelector('.identity-links')?.setAttribute('aria-label', zh ? '身份链接' : 'Identity links');
+
+  document.querySelector('.project[data-project="noetrium"]')?.setAttribute('aria-label', zh ? '在 GitHub 查看 Noetrium' : 'Noetrium on GitHub');
+  document.querySelector('.project[data-project="anchorbell"]')?.setAttribute('aria-label', zh ? '在 GitHub 查看 AnchorBell' : 'AnchorBell on GitHub');
+  document.querySelector('.project[data-project="charterion"]')?.setAttribute('aria-label', zh ? '在 GitHub 查看 Charterion' : 'Charterion on GitHub');
+
+  paletteOpen?.setAttribute('aria-label', zh ? '打开导航菜单' : 'Open navigation menu');
+  paletteClose?.setAttribute('aria-label', zh ? '关闭导航' : 'Close navigation');
+  langToggle?.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  langToggle?.setAttribute('title', zh ? 'Switch to English' : '切换到中文');
+
+  applyTheme(root.dataset.theme || 'light');
+}
+
+langToggle?.addEventListener('click', () => {
+  const next = root.dataset.lang === 'zh' ? 'en' : 'zh';
+  const change = () => applyLanguage(next);
+
+  if (document.startViewTransition && !reduceMotion.matches) {
+    document.startViewTransition(change);
+  } else {
+    change();
+  }
+
+  try { localStorage.setItem('lang', next); } catch (_) {}
+});
+
+applyLanguage(root.dataset.lang || 'en');
