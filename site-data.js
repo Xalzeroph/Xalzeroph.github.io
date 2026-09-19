@@ -6,6 +6,11 @@ window.XALZEROPH_DATA = Object.freeze({
     github: "https://github.com/Xalzeroph",
     orcid: "https://orcid.org/0009-0000-1782-2981"
   },
+  projectCategories: {
+    research: { en: "Research", zh: "研究" },
+    systems: { en: "Systems", zh: "系统" },
+    quant: { en: "Quant", zh: "量化" }
+  },
   projects: [
     {
       slug: "noetrium",
