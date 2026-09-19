@@ -85,7 +85,7 @@
     <section class="archive-control shell" aria-label="Archive controls">
       <label class="archive-search">
         <span class="sr-only" data-i18n="searchLabel">Search archive</span>
-        <input id="archiveSearch" type="search" autocomplete="off" placeholder="Search archive…" />
+        <input id="archiveSearch" type="search" autocomplete="off" placeholder="Search archive…" aria-controls="archiveProjects archiveDomains" />
         <kbd>/</kbd>
       </label>
       <div class="archive-filters" id="archiveFilters" aria-label="Project filters">
@@ -114,6 +114,7 @@
       </div>
       <div class="archive-projects" id="archiveProjects"></div>
       <p class="archive-empty" id="archiveEmpty" hidden data-i18n="noResults">No matching items.</p>
+      <p class="sr-only" id="archiveStatus" role="status" aria-live="polite"></p>
     </section>
 
     <section class="archive-section shell" id="experience" data-collection="experience" hidden>
