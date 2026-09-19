@@ -2,6 +2,7 @@
   const root = document.documentElement;
   const data = window.XALZEROPH_DATA || {};
   const projects = Array.isArray(data.projects) ? data.projects : [];
+  const researchDomains = Array.isArray(data.researchDomains) ? data.researchDomains : [];
   const themeButton = document.querySelector('#archiveTheme');
   const langButton = document.querySelector('#archiveLang');
   const themeColor = document.querySelector('meta[name="theme-color"]');
@@ -17,22 +18,22 @@
 
   const strings = {
     en: {
-      home: 'Home', projects: 'Projects', experience: 'Experience', publications: 'Publications',
+      home: 'Home', domains: 'Domains', projects: 'Projects', experience: 'Experience', publications: 'Publications',
       writing: 'Writing', talks: 'Talks', archive: 'Archive', longView: 'The long view.',
       archiveDeck: 'Projects, research, writing, talks, and experience — one growing index.',
       searchLabel: 'Search archive', searchPlaceholder: 'Search archive…', all: 'All',
-      research: 'Research', systems: 'Systems', quant: 'Quant', builtSystems: 'Built systems.',
+      research: 'Research', systems: 'Systems', quant: 'Quant', researchMap: 'Research map.', builtSystems: 'Built systems.',
       trajectory: 'Trajectory.', publishedWork: 'Published work.', notesEssays: 'Notes & essays.',
       speaking: 'Speaking.', noResults: 'No matching items.',
       growthModel: 'Curated home · Growing archive · Structured data', backHome: 'Back home',
       useLight: 'Use light theme', useDark: 'Use dark theme', toChinese: '切换到中文'
     },
     zh: {
-      home: '首页', projects: '项目', experience: '经历', publications: '论文',
+      home: '首页', domains: '研究领域', projects: '项目', experience: '经历', publications: '论文',
       writing: '写作', talks: '演讲', archive: '档案', longView: '长期视野。',
       archiveDeck: '项目、研究、写作、演讲与经历——一个持续生长的个人索引。',
       searchLabel: '搜索档案', searchPlaceholder: '搜索档案…', all: '全部',
-      research: '研究', systems: '系统', quant: '量化', builtSystems: '构建的系统。',
+      research: '研究', systems: '系统', quant: '量化', researchMap: '研究版图。', builtSystems: '构建的系统。',
       trajectory: '轨迹。', publishedWork: '公开成果。', notesEssays: '笔记与文章。',
       speaking: '演讲。', noResults: '没有匹配内容。',
       growthModel: '精选首页 · 生长档案 · 结构化数据', backHome: '返回首页',
@@ -65,6 +66,41 @@
     applyTheme(root.dataset.theme || 'light');
     rebuildFilters();
     renderAll();
+  }
+
+  function createDomain(domain, index) {
+    const item = document.createElement('span');
+    item.className = `domain domain-${domain.slug || 'field'}`;
+    item.dataset.domain = domain.slug || 'field';
+
+    const number = document.createElement('i');
+    number.textContent = String(index + 1).padStart(2, '0');
+
+    const symbol = document.createElement('span');
+    symbol.className = 'domain-symbol';
+    symbol.setAttribute('aria-hidden', 'true');
+    symbol.appendChild(document.createElement('i'));
+
+    const title = document.createElement('b');
+    title.textContent = domain.title?.[lang()] || domain.title?.en || domain.slug || '';
+
+    const keywords = document.createElement('em');
+    keywords.textContent = domain.keywords?.[lang()] || domain.keywords?.en || '';
+
+    item.append(number, symbol, title, keywords);
+    return item;
+  }
+
+  function renderDomains() {
+    const rootEl = document.querySelector('#archiveDomains');
+    if (!rootEl) return 0;
+    const visible = researchDomains.filter(matchesQuery);
+    rootEl.replaceChildren(...visible.map((domain, index) => createDomain(domain, index)));
+    const count = document.querySelector('#domainCount');
+    if (count) count.textContent = String(researchDomains.length).padStart(2, '0');
+    const section = document.querySelector('#domains');
+    if (section) section.hidden = query() && visible.length === 0;
+    return visible.length;
   }
 
   function createProject(project, index) {
@@ -183,9 +219,10 @@
   }
 
   function renderAll() {
+    const domainMatches = renderDomains();
     const projectMatches = renderProjects();
     const collectionMatches = renderCollections();
-    if (empty) empty.hidden = projectMatches + collectionMatches !== 0;
+    if (empty) empty.hidden = domainMatches + projectMatches + collectionMatches !== 0;
   }
 
   function rebuildFilters() {
