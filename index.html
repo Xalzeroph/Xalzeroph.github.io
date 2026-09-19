@@ -42,8 +42,7 @@
       document.documentElement.dataset.theme = savedTheme || (systemDark ? 'dark' : 'light');
 
       const savedLang = localStorage.getItem('lang');
-      const systemZh = (navigator.language || '').toLowerCase().startsWith('zh');
-      const lang = savedLang || (systemZh ? 'zh' : 'en');
+      const lang = savedLang === 'zh' ? 'zh' : 'en';
       document.documentElement.dataset.lang = lang;
       document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     } catch (_) {}
@@ -123,7 +122,12 @@
 
         <div class="hero-lower reveal" data-delay="3">
           <p class="hero-focus">Agents <span>·</span> Memory <span>·</span> Multimodality <span>·</span> Embodiment</p>
-          <p class="manifesto">Questions become models. Models become code. <strong>Reality tests both.</strong></p>
+          <div class="idea-flow" aria-label="Questions become models, models become code, reality tests both">
+            <span><b>01</b>Question</span><i></i>
+            <span><b>02</b>Model</span><i></i>
+            <span><b>03</b>Code</span><i></i>
+            <span class="flow-final"><b>04</b>Reality</span>
+          </div>
           <div class="hero-links" aria-label="Profile links">
             <a class="text-link" data-magnetic href="https://github.com/Xalzeroph" rel="me">GitHub <span>↗</span></a>
             <a class="text-link" data-magnetic href="https://orcid.org/0009-0000-1782-2981" rel="me">ORCID <span>↗</span></a>
@@ -148,6 +152,9 @@
         <div class="visual-caption"><span>unknown</span><i></i><span>structure</span><i></i><span>evidence</span></div>
         <div class="visual-meta" aria-hidden="true">
           <span>SYS / 00</span><span>λ → evidence</span><span>2026</span>
+        </div>
+        <div class="visual-scale" aria-hidden="true">
+          <span>0</span><i></i><span>1</span><i></i><span>∞</span>
         </div>
       </div>
 
