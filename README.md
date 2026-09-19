@@ -77,6 +77,27 @@ New work enters the archive first. Only unusually important milestones should be
 
 ## Content architecture
 
+### Add public profile links
+
+Public identity links live in `profile.links`. GitHub and ORCID are the current entries. Future Google Scholar, DBLP, CV, institutional, or other verified public links should be added there rather than hard-coded into multiple pages.
+
+Each link supports:
+
+```js
+{
+  slug: "scholar",
+  label: { en: "Google Scholar", zh: "Google Scholar" },
+  url: "https://...",
+  rel: "me",
+  primary: false,
+  about: true
+}
+```
+
+The Hero remains curated; About can grow from the full verified link registry.
+
+
+
 `site-data.js` is the long-term content registry.
 
 Current structured collections:
@@ -124,14 +145,22 @@ The archive renderer accepts items with common fields such as:
 
 ```js
 {
+  slug: "stable-deep-link",
   period: "2028–2030",
+  sort: 2030, // optional explicit ordering; otherwise date/year/period is used
   title: { en: "Role or work", zh: "经历或成果" },
+  organization: { en: "Organization", zh: "机构" }, // venue / role / meta are also supported
   description: { en: "Short description.", zh: "简短描述。" },
-  url: "https://..." // optional
+  tags: {
+    en: ["Research", "Systems"],
+    zh: ["研究", "系统"]
+  },
+  url: "https://...", // optional
+  featured: false
 }
 ```
 
-When a collection becomes non-empty, its section and navigation entry appear automatically. Add `featured: true` only when an item deserves homepage prominence.
+When a collection becomes non-empty, its section and navigation entry appear automatically. Items sort newest-first from `sort`, `date`, `year`, or the first year in `period`. Stable `slug` values create deep-link targets such as `#publications-paper-name`. Add `featured: true` only when an item deserves homepage prominence.
 
 ## Files
 
