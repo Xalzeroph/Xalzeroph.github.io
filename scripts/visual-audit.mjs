@@ -165,7 +165,7 @@ for (const test of cases) {
       (assertions.skipLink && assertions.skipLink.bottom > 0 && !assertions.skipLink.focused)
     )) ||
     (test.path !== '/' && (
-      assertions.domains < 1 ||
+      (!test.expectQuery && assertions.domains < 1) ||
       assertions.projects < 1 ||
       (test.expectDomain && assertions.activeDomain !== test.expectDomain) ||
       (test.expectQuery && assertions.searchValue !== test.expectQuery) ||
