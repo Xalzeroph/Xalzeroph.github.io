@@ -348,8 +348,9 @@ const zhContent = [
   ['.about-copy > p:not(.about-lead)', '我更偏爱能够从问题走到模型、代码、实验，并最终经受真实约束检验的想法。'],
   ['.name-story summary span:first-child', '为什么叫 “Xalzeroph”？'],
   ['.summary-hint', '名字注记'],
-  ['.name-story div p:nth-child(1)', '<strong>Xalzeroph</strong> 从代数中的未知数 <code>X</code> 开始；名字中完整保留了 <code>ZERO</code>，同时按顺序保留 <code>ALEPH</code>。两者重叠，让人联想到 ℵ₀——阿列夫零，第一个无限基数。'],
-  ['.name-story div p:nth-child(2)', '这个名字也是一种方法论的缩写：从未知开始，把问题压缩成结构，再不断推进那些可以被表示、被计算、被检验的边界。'],
+  ['.name-story div p:nth-child(1)', '<strong>Xalzeroph</strong> 从代数中的未知数 <code>X</code> 开始。名字中完整保留了 <code>ZERO</code>，同时按顺序保留 <code>ALEPH</code>——<code>A–L–E–P–H</code>——两者共享同一个 <code>E</code>。这种重叠让人联想到 ℵ₀，也就是阿列夫零：第一个无限基数，自然数集合的基数。'],
+  ['.name-story div p:nth-child(2)', '这个名字也有一层文学回声。在 Borges 的作品中，Aleph 是一个包含所有其他点的单一点——无限被压缩进一个奇点。'],
+  ['.name-story div p:nth-child(3)', '<em>从未知出发，穿过零，走向无限。</em>'],
 
   ['#futureHighlights .kicker', '精选'],
   ['#future-highlights-title', '重要里程碑。'],
@@ -416,7 +417,7 @@ function applyLanguage(lang) {
   document.querySelector('.nav')?.setAttribute('aria-label', zh ? '主导航' : 'Primary navigation');
   document.querySelector('.hero-links')?.setAttribute('aria-label', zh ? '个人链接' : 'Profile links');
   document.querySelector('.idea-flow')?.setAttribute('aria-label', zh ? '问题成为模型，模型成为代码，现实检验二者' : 'Questions become models, models become code, reality tests both');
-  document.querySelector('.thesis-band')?.setAttribute('aria-label', zh ? '研究命题' : 'Research thesis');
+  document.querySelector('.thesis-band')?.setAttribute('aria-label', zh ? '当前关注' : 'Current focus');
   document.querySelector('.project-list')?.setAttribute('aria-label', zh ? '旗舰项目' : 'Flagship projects');
   document.querySelector('.identity-links')?.setAttribute('aria-label', zh ? '身份链接' : 'Identity links');
 
