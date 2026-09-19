@@ -352,3 +352,49 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* V13.1 — interactive research domain filtering */
+.archive-domain {
+  appearance: none;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+
+.archive-domain.is-active {
+  background: var(--ink);
+}
+
+.archive-domain.is-active > i,
+.archive-domain.is-active > b,
+.archive-domain.is-active > em,
+.archive-domain.is-active .domain-project-count {
+  color: var(--bg);
+}
+
+.archive-domain.is-active::before {
+  background: var(--bg);
+}
+
+.archive-domain.is-active::after {
+  border-color: color-mix(in srgb,var(--bg) 30%,transparent);
+}
+
+.archive-domain.is-active .domain-symbol::before,
+.archive-domain.is-active .domain-symbol::after,
+.archive-domain.is-active .domain-symbol i {
+  border-color: color-mix(in srgb,var(--bg) 55%,transparent);
+  background-color: color-mix(in srgb,var(--bg) 55%,transparent);
+}
+
+.archive-domain .domain-project-count {
+  right: 20px;
+  bottom: 18px;
+}
+
+.archive-domain .domain-project-count::after {
+  content: "";
+}
