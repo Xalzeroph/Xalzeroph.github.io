@@ -201,12 +201,17 @@
       filtersRoot.appendChild(button);
     });
     filters = [...filtersRoot.querySelectorAll('[data-filter]')];
-    filters.forEach(button => button.addEventListener('click', () => {
-      activeFilter = button.dataset.filter || 'all';
-      filters.forEach(btn => btn.classList.toggle('is-active', btn === button));
-      renderAll();
-    }));
+    if (!filters.some(button => button.dataset.filter === activeFilter)) activeFilter = 'all';
+    filters.forEach(button => button.classList.toggle('is-active', button.dataset.filter === activeFilter));
   }
+
+  filtersRoot?.addEventListener('click', event => {
+    const button = event.target.closest('[data-filter]');
+    if (!button || !filtersRoot.contains(button)) return;
+    activeFilter = button.dataset.filter || 'all';
+    filters.forEach(btn => btn.classList.toggle('is-active', btn === button));
+    renderAll();
+  });
 
   search?.addEventListener('input', renderAll);
   document.addEventListener('keydown', event => {
