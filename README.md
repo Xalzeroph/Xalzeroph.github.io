@@ -47,4 +47,4 @@ The repository should be named exactly `Xalzeroph.github.io` and published from 
 
 ## Design revision
 
-V6 deepens the same design system rather than replacing it: cursor-aware ambient depth, scroll-driven editorial motion, refined dark-mode material, project-specific sigil choreography, active navigation underlines, section-boundary animation, and compact mobile-header behavior. The site remains framework-free, accessible, and reduced-motion aware.
+V7 replaces the warm paper palette with an absolute monochrome system: pure white, pure black, and neutral gray only. It also adds persistent Chinese/English language switching across the full visible experience, Chinese-specific typography and rhythm, monochrome interaction states, and a bilingual 404 page while preserving the V6 motion and accessibility system.
