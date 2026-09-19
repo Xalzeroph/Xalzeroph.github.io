@@ -3,8 +3,8 @@
   "short_name": "Xalzeroph",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f2f0ea",
-  "theme_color": "#f2f0ea",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "/favicon.svg",
