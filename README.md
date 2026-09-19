@@ -9,7 +9,11 @@ The site is designed as two layers rather than one endlessly growing homepage:
 1. **Curated Home** — identity, research thesis, four research lanes, a deliberately small set of flagship projects, method, and about.
 2. **Growing Archive** — a searchable, filterable long-term index for projects, experience, publications, writing, and talks.
 
-The homepage should stay selective even as the body of work grows. New work enters the archive first; only unusually important work should be promoted to the homepage.
+The homepage should stay selective even as the body of work grows. The promotion rule is:
+
+`Archive first → prove importance → mark featured → surface on Home`
+
+New work enters the archive first. Only unusually important milestones should be promoted to the homepage.
 
 ## Visual system
 
@@ -35,7 +39,9 @@ Current collections:
 - `writing`
 - `talks`
 
-Empty collections are automatically hidden on the archive page. This means future career growth does not require publishing placeholder sections or redesigning the homepage.
+Empty collections are automatically hidden on the archive page. Project filter buttons are generated from data, and archive search spans projects plus every populated long-term collection. This means future career growth does not require publishing placeholder sections or redesigning the homepage.
+
+Items in `experience`, `publications`, `writing`, or `talks` can set `featured: true`. Featured items automatically appear in the homepage milestone surface; when there are none, that entire section remains hidden.
 
 ### Add a project
 
@@ -46,7 +52,7 @@ Append an object to `projects`:
   slug: "project-slug",
   title: "Project Name",
   url: "https://github.com/...",
-  category: "research", // research | systems | quant
+  category: "research", // any category registered in projectCategories
   featured: false,
   label: { en: "Short type", zh: "简短类型" },
   description: { en: "One sentence.", zh: "一句话。" },
@@ -72,7 +78,7 @@ The archive renderer accepts items with common fields such as:
 }
 ```
 
-When a collection becomes non-empty, its section and navigation entry appear automatically.
+When a collection becomes non-empty, its section and navigation entry appear automatically. Add `featured: true` only when an item deserves homepage prominence.
 
 ## Files
 
@@ -98,4 +104,4 @@ Then open `http://localhost:8000`.
 
 ## Design revision
 
-V10 turns the site from a static portfolio into a durable personal publishing architecture. The homepage remains a curated high-signal surface; `archive.html` becomes the growing index. Structured data makes future repositories, stronger career milestones, publications, writing, and talks additive rather than requiring a redesign.
+V10 turns the site from a static portfolio into a durable personal publishing architecture. The homepage remains a curated high-signal surface; `archive.html` becomes the growing index. V10.1 adds data-driven project categories, full-archive search, and automatic homepage promotion for featured milestones. Future repositories, stronger career milestones, publications, writing, and talks are additive rather than redesign triggers.
