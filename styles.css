@@ -56,7 +56,8 @@ section { scroll-margin-top: 104px; }
   transform: translateY(-150%);
   transition: transform .16s ease;
 }
-.skip-link:focus { transform: translateY(0); }
+.skip-link:focus { transform: translateY(-150%); }
+.skip-link:focus-visible { transform: translateY(0); }
 
 .scroll-progress {
   position: fixed;
@@ -4276,4 +4277,10 @@ html[data-lang="zh"] .map-project-label b {
 .hero-wordmark {
   opacity: 1;
   visibility: visible;
+}
+
+
+/* V16.3 — skip-link focus discipline */
+.skip-link:not(:focus-visible) {
+  transform: translateY(-150%);
 }
