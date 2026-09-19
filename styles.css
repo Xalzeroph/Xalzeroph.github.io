@@ -3651,3 +3651,32 @@ html[data-lang="zh"] .axis-question {
     background: transparent;
   }
 }
+
+
+/* V13.1 — domain coverage and linked research navigation */
+.domain-project-count {
+  position: absolute;
+  right: 22px;
+  bottom: 20px;
+  color: var(--soft);
+  font: 650 .62rem/1 var(--sans);
+  letter-spacing: .12em;
+}
+
+.domain[href] {
+  cursor: pointer;
+}
+
+.domain[href] .domain-project-count::after {
+  content: " ↗";
+}
+
+.domain:hover .domain-project-count {
+  color: var(--bg);
+}
+
+@media (hover: none) {
+  .domain:hover .domain-project-count {
+    color: var(--soft);
+  }
+}
