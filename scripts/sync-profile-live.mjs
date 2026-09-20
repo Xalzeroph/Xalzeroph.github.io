@@ -1,10 +1,17 @@
 import fs from 'node:fs/promises';
 
 const OUTPUT = new URL('../profile-live.js', import.meta.url);
-const owner = process.env.PROFILE_SOURCE_OWNER || 'Xalzeroph';
-const repo = process.env.PROFILE_SOURCE_REPO || 'Xalzeroph';
+const owner =
+  process.env.PROFILE_SOURCE_OWNER ||
+  process.env.GITHUB_REPOSITORY_OWNER ||
+  '';
+const repo = process.env.PROFILE_SOURCE_REPO || owner;
 const ref = process.env.PROFILE_SOURCE_REF || 'main';
 const token = process.env.GITHUB_TOKEN || '';
+
+if (!owner || !repo) {
+  throw new Error('PROFILE_SOURCE_OWNER/GITHUB_REPOSITORY_OWNER is required.');
+}
 const force = /^(?:1|true|yes)$/i.test(process.env.FORCE_PROFILE_LIVE_SYNC || '');
 
 const headers = {
@@ -21,7 +28,14 @@ const api =
   '/contents/profile-data.json?ref=' +
   encodeURIComponent(ref);
 
-const response = await fetch(api, { headers });
+let response = await fetch(api, { headers });
+
+if (!response.ok && token && (response.status === 403 || response.status === 404)) {
+  const publicHeaders = { ...headers };
+  delete publicHeaders.Authorization;
+  response = await fetch(api, { headers: publicHeaders });
+}
+
 if (!response.ok) {
   throw new Error('Profile authority fetch failed: ' + response.status + ' ' + await response.text());
 }
