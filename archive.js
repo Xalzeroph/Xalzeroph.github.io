@@ -52,6 +52,29 @@
   function lang() { return root.dataset.lang === 'zh' ? 'zh' : 'en'; }
   function t(key) { return strings[lang()][key] || strings.en[key] || key; }
 
+  function syncLocaleDocument() {
+    const zh = lang() === 'zh';
+    const description = zh
+      ? 'Zihan Xu / Xalzeroph 的持续生长档案——项目、研究、写作、演讲与经历。'
+      : 'The growing archive of Zihan Xu / Xalzeroph — projects, research, writing, talks, and experience.';
+
+    document.title = zh ? '档案 — Zihan Xu / Xalzeroph' : 'Archive — Zihan Xu / Xalzeroph';
+    document.querySelector('meta[name="description"]')?.setAttribute('content', description);
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', document.title);
+    document.querySelector('meta[property="og:description"]')?.setAttribute(
+      'content',
+      zh ? '项目、研究、写作、演讲与经历——一个持续生长的个人索引。' : 'Projects, research, writing, talks, and experience — one growing index.'
+    );
+
+    document.querySelectorAll('a[href]').forEach(anchor => {
+      const raw = anchor.getAttribute('href') || '';
+      if (!/^(?:\.\/)?(?:index\.html|archive\.html)(?:[?#]|$)/.test(raw)) return;
+      const url = new URL(raw, location.href);
+      url.searchParams.set('lang', zh ? 'zh' : 'en');
+      anchor.setAttribute('href', url.pathname.split('/').pop() + url.search + url.hash);
+    });
+  }
+
   function applyTheme(theme) {
     const dark = theme === 'dark';
     root.dataset.theme = dark ? 'dark' : 'light';
@@ -63,6 +86,7 @@
   function applyLanguage(next) {
     root.dataset.lang = next === 'zh' ? 'zh' : 'en';
     root.lang = next === 'zh' ? 'zh-CN' : 'en';
+    syncLocaleDocument();
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n;
       if (strings[lang()][key]) el.textContent = strings[lang()][key];
@@ -452,12 +476,24 @@
     try { localStorage.setItem('theme', next); } catch (_) {}
   });
 
+  window.addEventListener('xalzeroph:localechange', event => {
+    applyLanguage(event.detail?.lang || root.dataset.lang || 'en');
+  });
+
   langButton?.addEventListener('click', () => {
     const next = lang() === 'zh' ? 'en' : 'zh';
-    const change = () => applyLanguage(next);
+    const change = () => {
+      if (window.XALZEROPH_LOCALE) {
+        window.XALZEROPH_LOCALE.set(next);
+      } else {
+        root.dataset.lang = next;
+        root.lang = next === 'zh' ? 'zh-CN' : 'en';
+        try { localStorage.setItem('lang', next); } catch (_) {}
+        applyLanguage(next);
+      }
+    };
     if (document.startViewTransition && !reduceMotion.matches) document.startViewTransition(change);
     else change();
-    try { localStorage.setItem('lang', next); } catch (_) {}
   });
 
   let ticking = false;
