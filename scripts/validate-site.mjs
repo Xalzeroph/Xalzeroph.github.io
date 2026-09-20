@@ -317,9 +317,17 @@ if (!archiveScript.includes('XALZEROPH_LOCALE.set(next)')) {
   fail('archive language toggle must delegate to shared locale authority');
 }
 
-const languageRule404 = "systemLang.startsWith('zh') ? 'zh' : 'en'";
-if (!page404.includes(languageRule404)) {
-  fail('404 browser-language fallback rule changed unexpectedly');
+if (!page404.includes('<script src="/locale.js"></script>')) {
+  fail('404 must load shared locale.js');
+}
+if (page404.includes("systemLang.startsWith('zh')")) {
+  fail('404 page-local browser-language resolver returned');
+}
+if (!page404.includes('XALZEROPH_LOCALE.set(next)')) {
+  fail('404 language toggle must delegate to shared locale authority');
+}
+if (!localeScript.includes("localStorage.setItem(STORAGE_KEY, current)")) {
+  fail('explicit URL locale must become the persisted visitor preference');
 }
 
 if (index.includes('class="brand-x"') || archive.includes('class="brand-x"')) {
