@@ -598,6 +598,33 @@
   background: var(--ghost);
 }
 
+.archive-live-repository {
+  position: relative;
+  transition:
+    padding-inline .32s var(--ease-out),
+    background .24s ease,
+    border-color .24s ease;
+}
+
+.archive-live-repository:hover {
+  padding-inline: 12px;
+  background: var(--ghost);
+}
+
+.archive-live-repository .archive-row-meta {
+  font-family: var(--mono);
+  letter-spacing: .04em;
+}
+
+.archive-live-repository .archive-row-arrow {
+  transition: transform .28s var(--ease-out), color .28s ease;
+}
+
+.archive-live-repository:hover .archive-row-arrow {
+  color: var(--ink);
+  transform: translate(3px,-3px);
+}
+
 @media (max-width: 620px) {
   .archive-row-context {
     font-size: .64rem;
