@@ -27,6 +27,12 @@ if (!live || typeof live !== 'object') {
   if (!Array.isArray(live.repositories?.source)) {
     fail('profile-live.js repositories.source must be an array');
   }
+  for (const [i, repo] of (live.repositories?.source || []).entries()) {
+    if (!repo?.name) fail(`profile-live.js repositories.source[${i}].name is required`);
+    if (!String(repo?.url || '').startsWith('https://github.com/')) {
+      fail(`profile-live.js repositories.source[${i}].url must be a GitHub URL`);
+    }
+  }
   if (!Array.isArray(live.publications)) fail('profile-live.js publications must be an array');
 }
 
@@ -156,6 +162,9 @@ for (const project of (data.projects || []).filter(project => project.featured))
 if (!index.includes('id="researchAxes"')) fail('index.html missing #researchAxes host');
 if (!index.includes('id="researchDomains"')) fail('index.html missing #researchDomains host');
 if (!archive.includes('id="archiveDomains"')) fail('archive.html missing #archiveDomains host');
+if (!archive.includes('id="archiveRepositories"')) fail('archive.html missing #archiveRepositories host');
+if (!archive.includes('id="repositoryCount"')) fail('archive.html missing #repositoryCount');
+if (!archive.includes('href="#repositories"')) fail('archive navigation missing Repositories link');
 if (!index.includes('X / ZERO / ALEPH')) fail('identity phrase X / ZERO / ALEPH is missing');
 if (!index.includes('<span class="brand-word">Xalzeroph</span>')) fail('homepage Xalzeroph wordmark missing');
 if (!archive.includes('<span class="brand-word">Xalzeroph</span>')) fail('archive Xalzeroph wordmark missing');
@@ -174,6 +183,11 @@ for (const phrase of forbiddenIdentityPhrases) {
 if (!script.includes('renderResearchAxes')) fail('homepage research-axis renderer missing');
 if (!script.includes('renderResearchDomains')) fail('homepage research-domain renderer missing');
 if (!archiveScript.includes('renderDomains')) fail('archive research-domain renderer missing');
+if (!archiveScript.includes('renderLiveRepositories')) fail('archive live-repository renderer missing');
+if (!archiveScript.includes('liveRepositoryList')) fail('archive canonical repository list missing');
+if (!archiveScript.includes("data-live-section=\"repositories\"")) {
+  fail('archive live-repository visibility contract missing');
+}
 
 if ((data.researchAxes || []).length < 1) fail('at least one research axis is required');
 if ((data.researchDomains || []).length < 1) fail('at least one research domain is required');
@@ -295,6 +309,9 @@ if (!index.includes('id="projectDomainMap"')) fail('index.html missing #projectD
 if (!script.includes('renderProjectDomainMap')) fail('homepage project-domain-map renderer missing');
 if (!index.includes('<noscript>')) fail('homepage must include a no-JavaScript fallback');
 if (!archive.includes('<noscript>')) fail('archive must include a no-JavaScript fallback');
+if (!archive.includes('aria-controls="archiveProjects archiveRepositories archiveDomains"')) {
+  fail('archive search must include canonical repository index in aria-controls');
+}
 
 for (const [i, domain] of (data.researchDomains || []).entries()) {
   requireBi(domain.short, `researchDomains[${i}].short`);
