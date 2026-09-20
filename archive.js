@@ -60,9 +60,50 @@
     themeColor?.setAttribute('content', dark ? '#000000' : '#ffffff');
   }
 
+  const localeMeta = {
+    en: {
+      title: 'Archive — Zihan Xu / Xalzeroph',
+      description: 'The growing archive of Zihan Xu / Xalzeroph — projects, research, writing, talks, and experience.',
+      socialDescription: 'Projects, research, writing, talks, and experience — one growing index.',
+      ogLocale: 'en_US'
+    },
+    zh: {
+      title: '档案 — Zihan Xu / Xalzeroph',
+      description: 'Zihan Xu / Xalzeroph 的持续生长档案——项目、研究、写作、演讲与经历。',
+      socialDescription: '项目、研究、写作、演讲与经历——一个持续生长的个人索引。',
+      ogLocale: 'zh_CN'
+    }
+  };
+
+  function syncLocaleUrl(locale) {
+    const url = new URL(location.href);
+    url.searchParams.set('lang', locale === 'zh' ? 'zh' : 'en');
+    history.replaceState(history.state, '', url);
+  }
+
+  function syncInternalLocaleLinks(locale) {
+    document.querySelectorAll('a[href^="index.html"]').forEach(anchor => {
+      const raw = anchor.getAttribute('href');
+      if (!raw) return;
+      const url = new URL(raw, location.href);
+      url.searchParams.set('lang', locale === 'zh' ? 'zh' : 'en');
+      anchor.setAttribute('href', url.pathname.split('/').pop() + url.search + url.hash);
+    });
+  }
+
+  function applyLocalizedMetadata(locale) {
+    const key = locale === 'zh' ? 'zh' : 'en';
+    const meta = localeMeta[key];
+    document.title = meta.title;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description);
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', meta.socialDescription);
+    document.querySelector('meta[property="og:locale"]')?.setAttribute('content', meta.ogLocale);
+  }
+
   function applyLanguage(next) {
     root.dataset.lang = next === 'zh' ? 'zh' : 'en';
     root.lang = next === 'zh' ? 'zh-CN' : 'en';
+    applyLocalizedMetadata(next === 'zh' ? 'zh' : 'en');
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n;
       if (strings[lang()][key]) el.textContent = strings[lang()][key];
@@ -72,6 +113,7 @@
     applyTheme(root.dataset.theme || 'light');
     rebuildFilters();
     renderAll();
+    syncInternalLocaleLinks(next === 'zh' ? 'zh' : 'en');
   }
 
   function createDomain(domain, index) {
@@ -458,6 +500,7 @@
     if (document.startViewTransition && !reduceMotion.matches) document.startViewTransition(change);
     else change();
     try { localStorage.setItem('lang', next); } catch (_) {}
+    syncLocaleUrl(next);
   });
 
   let ticking = false;
