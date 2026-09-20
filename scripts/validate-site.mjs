@@ -144,6 +144,8 @@ const script = read('script.js');
 const archiveScript = read('archive.js');
 const localeScript = read('locale.js');
 const profileLiveScript = read('profile-live.js');
+const profileSyncWorkflow = read('.github/workflows/sync-profile-live.yml');
+const profileSyncScript = read('scripts/sync-profile-live.mjs');
 
 for (const project of (data.projects || []).filter(project => project.featured)) {
   if (!index.includes(`data-project="${project.slug}"`)) {
@@ -228,6 +230,8 @@ const parseOnly = (source, label) => {
 parseOnly(script, 'script.js');
 parseOnly(archiveScript, 'archive.js');
 parseOnly(localeScript, 'locale.js');
+parseOnly(profileLiveScript, 'profile-live.js');
+parseOnly(profileSyncScript, 'scripts/sync-profile-live.mjs');
 
 try {
   JSON.parse(manifestText);
@@ -324,6 +328,27 @@ if (!archiveScript.includes('window.XALZEROPH_LIVE')) {
 }
 if (!profileLiveScript.includes('Generated from ') || !profileLiveScript.includes(' profile-data.json')) {
   fail('profile-live.js must identify its canonical source');
+}
+
+for (const token of [
+  'cron: "37 * * * *"',
+  'PROFILE_SOURCE_OWNER: ${{ github.repository_owner }}',
+  'PROFILE_SOURCE_REPO: ${{ github.repository_owner }}',
+  'node scripts/sync-profile-live.mjs',
+  'profile-live.js'
+]) {
+  if (!profileSyncWorkflow.includes(token)) {
+    fail('profile live sync workflow contract missing token: ' + token);
+  }
+}
+if (/PROFILE_SOURCE_(?:OWNER|REPO):\s*Xalzeroph/.test(profileSyncWorkflow)) {
+  fail('profile live sync workflow must not hard-code the account owner');
+}
+if (!profileSyncScript.includes('currentHash === source.snapshotHash')) {
+  fail('profile live sync must retain snapshot-hash no-op behavior');
+}
+if (!profileSyncScript.includes('response.status === 403 || response.status === 404')) {
+  fail('profile live sync must retain public fallback for cross-repo token scope');
 }
 
 if (!index.includes('<script src="locale.js"></script>')) {
