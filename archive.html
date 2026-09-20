@@ -49,6 +49,7 @@
       <a href="index.html" data-i18n="home">Home</a>
       <a href="#domains" data-i18n="domains">Domains</a>
       <a href="#projects" data-i18n="projects">Projects</a>
+      <a href="#repositories" data-archive-nav="repositories" data-i18n="repositories">Repositories</a>
       <a href="#experience" data-archive-nav="experience" data-i18n="experience">Experience</a>
       <a href="#publications" data-archive-nav="publications" data-i18n="publications">Publications</a>
       <a href="#writing" data-archive-nav="writing" data-i18n="writing">Writing</a>
@@ -91,7 +92,7 @@
     <section class="archive-control shell" aria-label="Archive controls">
       <label class="archive-search">
         <span class="sr-only" data-i18n="searchLabel">Search archive</span>
-        <input id="archiveSearch" type="search" autocomplete="off" placeholder="Search archive…" aria-controls="archiveProjects archiveDomains" />
+        <input id="archiveSearch" type="search" autocomplete="off" placeholder="Search archive…" aria-controls="archiveProjects archiveRepositories archiveDomains" />
         <kbd>/</kbd>
       </label>
       <div class="archive-filters" id="archiveFilters" aria-label="Project filters">
@@ -121,6 +122,17 @@
       <div class="archive-projects" id="archiveProjects"></div>
       <p class="archive-empty" id="archiveEmpty" hidden data-i18n="noResults">No matching items.</p>
       <p class="sr-only" id="archiveStatus" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="archive-section shell" id="repositories" data-live-section="repositories">
+      <div class="archive-section-head">
+        <div>
+          <p class="kicker" data-i18n="repositories">Repositories</p>
+          <h2 data-i18n="repositoryIndex">Public source index.</h2>
+        </div>
+        <span class="archive-count" id="repositoryCount">00</span>
+      </div>
+      <div class="archive-rows archive-live-repositories" id="archiveRepositories"></div>
     </section>
 
     <section class="archive-section shell" id="experience" data-collection="experience" hidden>

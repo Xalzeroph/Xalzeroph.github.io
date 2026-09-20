@@ -93,12 +93,23 @@ The relationship is therefore:
 
 The homepage also renders a data-driven **Project × Domain Map** for featured projects. This is a visual coverage matrix rather than another prose section: research domains form columns, flagship projects form rows, and linked domain relationships are marked directly from `project.domains`.
 
+### Curated projects vs live repository index
+
+The Archive intentionally exposes two different layers:
+
+- **Projects** — curated editorial objects from `site-data.js`. They carry bilingual positioning, research-domain relationships, project type, state, and selected narrative.
+- **Repositories** — a zero-maintenance factual index from `profile-live.js`. Every public source repository from the canonical Profile model appears automatically with repository URL, description, language, Stars, Forks, topics, and recent-push date.
+
+A new GitHub repository therefore appears in Archive without a site edit, but it does **not** automatically become a curated Project and is not assigned invented research domains.
+
+Search spans both layers. Project category/domain filters intentionally hide the generic repository index so editorial taxonomy and raw repository facts never become conflated.
+
 ## Product model
 
 The site is designed as two layers rather than one endlessly growing homepage:
 
 1. **Curated Home** — identity, research thesis, four research lanes, a deliberately small set of flagship projects, method, and about.
-2. **Growing Archive** — a searchable, filterable long-term index for projects, experience, publications, writing, and talks.
+2. **Growing Archive** — a searchable, filterable long-term index for curated projects, the automatic public-repository index, experience, publications, writing, and talks.
 
 The homepage should stay selective even as the body of work grows. The promotion rule is:
 
