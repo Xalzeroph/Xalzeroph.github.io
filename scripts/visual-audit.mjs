@@ -15,6 +15,8 @@ const cases = [
   { name: 'home-desktop-dark-en', path: '/', width: 1440, height: 1000, theme: 'dark', lang: 'en' },
   { name: 'home-mobile-light-en', path: '/', width: 390, height: 844, theme: 'light', lang: 'en', mobile: true },
   { name: 'home-mobile-light-zh', path: '/', width: 390, height: 844, theme: 'light', lang: 'zh', mobile: true },
+  { name: 'home-auto-browser-zh', path: '/', width: 1180, height: 900, theme: 'light', browserLocale: 'zh-CN', expectedLang: 'zh', seedLang: false },
+  { name: 'home-auto-browser-fr-fallback-en', path: '/', width: 1180, height: 900, theme: 'light', browserLocale: 'fr-FR', expectedLang: 'en', seedLang: false },
   { name: 'archive-desktop-light-en', path: '/archive.html', width: 1440, height: 1000, theme: 'light', lang: 'en' },
   { name: 'archive-mobile-light-en', path: '/archive.html', width: 390, height: 844, theme: 'light', lang: 'en', mobile: true },
   { name: 'archive-domain-quant', path: '/archive.html?domain=quant', width: 1180, height: 900, theme: 'light', lang: 'en', expectDomain: 'quant', expectProjects: 1 },
@@ -26,13 +28,15 @@ for (const test of cases) {
     viewport: { width: test.width, height: test.height },
     deviceScaleFactor: 1,
     isMobile: Boolean(test.mobile),
-    hasTouch: Boolean(test.mobile)
+    hasTouch: Boolean(test.mobile),
+    locale: test.browserLocale || 'en-US'
   });
 
-  await context.addInitScript(({ theme, lang }) => {
+  await context.addInitScript(({ theme, lang, seedLang }) => {
     localStorage.setItem('theme', theme);
-    localStorage.setItem('lang', lang);
-  }, { theme: test.theme, lang: test.lang });
+    if (seedLang === false) localStorage.removeItem('lang');
+    else if (lang) localStorage.setItem('lang', lang);
+  }, { theme: test.theme, lang: test.lang, seedLang: test.seedLang });
 
   const page = await context.newPage();
   const consoleErrors = [];
@@ -148,7 +152,9 @@ for (const test of cases) {
     assertions.searchValue = await page.locator('#archiveSearch').inputValue();
   }
 
+  const expectedLang = test.expectedLang || test.lang || 'en';
   const structuralFailure =
+    metrics.lang !== expectedLang ||
     overflow > 1 ||
     consoleErrors.length > 0 ||
     pageErrors.length > 0 ||
