@@ -252,6 +252,31 @@ window.addEventListener('resize', () => {
 
 
 // V7 — bilingual content state
+
+function syncLocaleDocument(lang) {
+  const zh = lang === 'zh';
+  const description = zh
+    ? 'Zihan Xu / Xalzeroph — 开源系统研究、数学建模、可靠工程与智能系统研究。'
+    : 'Zihan Xu / Xalzeroph — open-source systems research, mathematical modeling, reliable engineering, and research across intelligent systems.';
+
+  document.title = 'Zihan Xu — Xalzeroph';
+  document.querySelector('meta[name="description"]')?.setAttribute('content', description);
+  document.querySelector('meta[property="og:description"]')?.setAttribute(
+    'content',
+    zh ? '问题成为模型。模型成为代码。现实检验二者。' : 'Questions become models. Models become code. Reality tests both.'
+  );
+  document.querySelector('meta[property="og:locale"]')?.setAttribute('content', zh ? 'zh_CN' : 'en_US');
+  document.querySelector('meta[name="twitter:description"]')?.setAttribute('content', description);
+
+  document.querySelectorAll('a[href]').forEach(anchor => {
+    const raw = anchor.getAttribute('href') || '';
+    if (!/^(?:\.\/)?(?:index\.html|archive\.html)(?:[?#]|$)/.test(raw)) return;
+    const url = new URL(raw, location.href);
+    url.searchParams.set('lang', zh ? 'zh' : 'en');
+    anchor.setAttribute('href', url.pathname.split('/').pop() + url.search + url.hash);
+  });
+}
+
 const originalContent = new Map();
 
 const zhContent = [
@@ -452,6 +477,7 @@ function applyLanguage(lang) {
   const zh = lang === 'zh';
   root.dataset.lang = zh ? 'zh' : 'en';
   root.lang = zh ? 'zh-CN' : 'en';
+  syncLocaleDocument(zh ? 'zh' : 'en');
   renderResearchAxes(zh ? 'zh' : 'en');
   renderResearchDomains(zh ? 'zh' : 'en');
   syncFeaturedProjects(zh ? 'zh' : 'en');
@@ -501,17 +527,28 @@ function applyLanguage(lang) {
   applyTheme(root.dataset.theme || 'light');
 }
 
+window.addEventListener('xalzeroph:localechange', event => {
+  applyLanguage(event.detail?.lang || root.dataset.lang || 'en');
+});
+
 langToggle?.addEventListener('click', () => {
   const next = root.dataset.lang === 'zh' ? 'en' : 'zh';
-  const change = () => applyLanguage(next);
+  const change = () => {
+    if (window.XALZEROPH_LOCALE) {
+      window.XALZEROPH_LOCALE.set(next);
+    } else {
+      root.dataset.lang = next;
+      root.lang = next === 'zh' ? 'zh-CN' : 'en';
+      try { localStorage.setItem('lang', next); } catch (_) {}
+      applyLanguage(next);
+    }
+  };
 
   if (document.startViewTransition && !reduceMotion.matches) {
     document.startViewTransition(change);
   } else {
     change();
   }
-
-  try { localStorage.setItem('lang', next); } catch (_) {}
 });
 
 function renderProjectDomainMap(lang) {
