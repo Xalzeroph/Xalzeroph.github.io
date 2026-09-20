@@ -8,12 +8,17 @@
   <meta name="color-scheme" content="light dark" />
   <meta name="author" content="Zihan Xu" />
   <link rel="canonical" href="https://xalzeroph.github.io/archive.html" />
+  <link rel="alternate" hreflang="en" href="https://xalzeroph.github.io/archive.html?lang=en" />
+  <link rel="alternate" hreflang="zh-CN" href="https://xalzeroph.github.io/archive.html?lang=zh" />
+  <link rel="alternate" hreflang="x-default" href="https://xalzeroph.github.io/archive.html?lang=en" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <meta property="og:title" content="Archive — Zihan Xu / Xalzeroph" />
   <meta property="og:description" content="Projects, research, writing, talks, and experience — one growing index." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xalzeroph.github.io/archive.html" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="zh_CN" />
   <meta property="og:image" content="https://xalzeroph.github.io/og.png" />
   <title>Archive — Zihan Xu / Xalzeroph</title>
   <script>
@@ -23,10 +28,17 @@
       const systemDark = matchMedia('(prefers-color-scheme: dark)').matches;
       document.documentElement.dataset.theme = savedTheme || (systemDark ? 'dark' : 'light');
 
+      const params = new URLSearchParams(location.search);
+      const requestedLang = params.get('lang');
       const savedLang = localStorage.getItem('lang');
-      const systemLang = (navigator.language || '').toLowerCase();
-      const systemDefault = systemLang.startsWith('zh') ? 'zh' : 'en';
-      const lang = savedLang === 'zh' || savedLang === 'en' ? savedLang : systemDefault;
+      const preferredLanguages = Array.isArray(navigator.languages) && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || ''];
+      const normalizeLanguage = value => /^zh(?:-|$)/i.test(value || '') ? 'zh' : 'en';
+      const explicitLang = requestedLang === 'zh' || requestedLang === 'en' ? requestedLang : '';
+      const storedLang = savedLang === 'zh' || savedLang === 'en' ? savedLang : '';
+      const lang = explicitLang || storedLang || normalizeLanguage(preferredLanguages[0]);
+      if (explicitLang) localStorage.setItem('lang', explicitLang);
       document.documentElement.dataset.lang = lang;
       document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     } catch (_) {}
