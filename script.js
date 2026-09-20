@@ -477,7 +477,6 @@ function applyLanguage(lang) {
   const zh = lang === 'zh';
   root.dataset.lang = zh ? 'zh' : 'en';
   root.lang = zh ? 'zh-CN' : 'en';
-  syncLocaleDocument(zh ? 'zh' : 'en');
   renderResearchAxes(zh ? 'zh' : 'en');
   renderResearchDomains(zh ? 'zh' : 'en');
   syncFeaturedProjects(zh ? 'zh' : 'en');
@@ -524,6 +523,7 @@ function applyLanguage(lang) {
   langToggle?.setAttribute('title', zh ? 'Switch to English' : '切换到中文');
 
   renderHomeHighlights();
+  syncLocaleDocument(zh ? 'zh' : 'en');
   applyTheme(root.dataset.theme || 'light');
 }
 
