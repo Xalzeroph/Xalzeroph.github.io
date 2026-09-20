@@ -31,8 +31,8 @@ jobs:
       - name: Sync canonical profile model
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PROFILE_SOURCE_OWNER: Xalzeroph
-          PROFILE_SOURCE_REPO: Xalzeroph
+          PROFILE_SOURCE_OWNER: ${{ github.repository_owner }}
+          PROFILE_SOURCE_REPO: ${{ github.repository_owner }}
           PROFILE_SOURCE_REF: main
           FORCE_PROFILE_LIVE_SYNC: ${{ github.event_name == 'push' }}
         run: node scripts/sync-profile-live.mjs
@@ -55,7 +55,7 @@ jobs:
 
           git pull --rebase origin main
 
-          GITHUB_TOKEN="${{ secrets.GITHUB_TOKEN }}"           PROFILE_SOURCE_OWNER="Xalzeroph"           PROFILE_SOURCE_REPO="Xalzeroph"           PROFILE_SOURCE_REF="main"           FORCE_PROFILE_LIVE_SYNC=true           node scripts/sync-profile-live.mjs
+          GITHUB_TOKEN="${{ secrets.GITHUB_TOKEN }}"           PROFILE_SOURCE_OWNER="${{ github.repository_owner }}"           PROFILE_SOURCE_REPO="${{ github.repository_owner }}"           PROFILE_SOURCE_REF="main"           FORCE_PROFILE_LIVE_SYNC=true           node scripts/sync-profile-live.mjs
 
           node scripts/validate-site.mjs
           git add profile-live.js
