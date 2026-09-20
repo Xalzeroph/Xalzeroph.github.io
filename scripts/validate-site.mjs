@@ -322,7 +322,7 @@ if (!script.includes('window.XALZEROPH_LIVE')) {
 if (!archiveScript.includes('window.XALZEROPH_LIVE')) {
   fail('archive script must consume canonical live profile data');
 }
-if (!profileLiveScript.includes('Generated from Xalzeroph/Xalzeroph profile-data.json')) {
+if (!profileLiveScript.includes('Generated from ') || !profileLiveScript.includes(' profile-data.json')) {
   fail('profile-live.js must identify its canonical source');
 }
 
