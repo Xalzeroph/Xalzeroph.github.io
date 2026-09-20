@@ -1,5 +1,68 @@
 const root = document.documentElement;
 const siteData = window.XALZEROPH_DATA || {};
+const liveData = window.XALZEROPH_LIVE || {};
+const liveIdentity = liveData.identity || {};
+const liveRepositories = new Map(
+  (Array.isArray(liveData.repositories?.source) ? liveData.repositories.source : [])
+    .map(repo => [String(repo.name || '').toLowerCase(), repo])
+);
+
+const resolvedProfileLinks = () => {
+  const links = new Map(
+    (Array.isArray(siteData.profile?.links) ? siteData.profile.links : [])
+      .map(link => [link.slug, { ...link }])
+  );
+
+  if (liveIdentity.profileUrl) {
+    links.set('github', {
+      ...(links.get('github') || {}),
+      slug: 'github',
+      label: { en: 'GitHub', zh: 'GitHub' },
+      url: liveIdentity.profileUrl,
+      rel: 'me',
+      primary: true,
+      about: true
+    });
+  }
+
+  if (liveIdentity.orcid?.url) {
+    links.set('orcid', {
+      ...(links.get('orcid') || {}),
+      slug: 'orcid',
+      label: { en: 'ORCID', zh: 'ORCID' },
+      url: liveIdentity.orcid.url,
+      rel: 'me',
+      primary: true,
+      about: true
+    });
+  }
+
+  const socialLabels = {
+    twitter: { en: 'X', zh: 'X' },
+    instagram: { en: 'Instagram', zh: 'Instagram' },
+    youtube: { en: 'YouTube', zh: 'YouTube' },
+    linkedin: { en: 'LinkedIn', zh: 'LinkedIn' },
+    mastodon: { en: 'Mastodon', zh: 'Mastodon' },
+    bluesky: { en: 'Bluesky', zh: 'Bluesky' },
+    generic: { en: 'Link', zh: '链接' }
+  };
+
+  (Array.isArray(liveIdentity.social) ? liveIdentity.social : []).forEach((item, index) => {
+    if (!item?.url) return;
+    const provider = String(item.provider || 'generic').toLowerCase();
+    const slug = provider === 'generic' ? 'link-' + index : provider;
+    links.set(slug, {
+      slug,
+      label: socialLabels[provider] || { en: provider, zh: provider },
+      url: item.url,
+      rel: 'me',
+      primary: false,
+      about: true
+    });
+  });
+
+  return [...links.values()];
+};
 const body = document.body;
 const themeToggle = document.querySelector('#themeToggle');
 const langToggle = document.querySelector('#langToggle');
@@ -487,6 +550,10 @@ function applyLocalizedMetadata(locale) {
 
 function applyLanguage(lang) {
   const zh = lang === 'zh';
+
+  const liveName = liveIdentity.name || siteData.profile?.name || '';
+  const heroName = document.querySelector('.hero-name');
+  if (heroName && liveName) heroName.textContent = liveName;
   root.dataset.lang = zh ? 'zh' : 'en';
   root.lang = zh ? 'zh-CN' : 'en';
   applyLocalizedMetadata(zh ? 'zh' : 'en');
@@ -652,7 +719,7 @@ function renderProjectDomainMap(lang) {
 
 function syncProfileLinks(lang) {
   const key = lang === 'zh' ? 'zh' : 'en';
-  const links = Array.isArray(siteData.profile?.links) ? siteData.profile.links : [];
+  const links = resolvedProfileLinks();
 
   document.querySelectorAll('[data-profile-link]').forEach(anchor => {
     const link = links.find(item => item.slug === anchor.dataset.profileLink);
@@ -691,7 +758,17 @@ function syncFeaturedProjects(lang) {
     const el = document.querySelector(`.project[data-project="${project.slug}"]`);
     if (!el) return;
 
-    if (project.url) el.href = project.url;
+    const liveRepo =
+      liveRepositories.get(String(project.title || '').toLowerCase()) ||
+      liveRepositories.get(String(project.slug || '').toLowerCase());
+    const resolvedUrl = liveRepo?.url || project.url;
+    if (resolvedUrl) el.href = resolvedUrl;
+    if (liveRepo) {
+      el.dataset.liveLanguage = liveRepo.language || '';
+      el.dataset.liveStars = String(liveRepo.stars || 0);
+      el.dataset.liveForks = String(liveRepo.forks || 0);
+      el.dataset.livePushedAt = liveRepo.pushedAt || '';
+    }
 
     const code = el.querySelector('.project-code');
     if (code) {

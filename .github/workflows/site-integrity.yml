@@ -17,6 +17,8 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
       - name: Validate structured site
-        run: node scripts/validate-site.mjs
+        run: |
+          node --check scripts/sync-profile-live.mjs
+          node scripts/validate-site.mjs

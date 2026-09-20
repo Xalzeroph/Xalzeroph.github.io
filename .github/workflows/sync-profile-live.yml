@@ -1,0 +1,67 @@
+name: Sync profile live data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/sync-profile-live.mjs"
+      - ".github/workflows/sync-profile-live.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-live-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync canonical profile model
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_SOURCE_OWNER: ${{ github.repository_owner }}
+          PROFILE_SOURCE_REPO: ${{ github.repository_owner }}
+          PROFILE_SOURCE_REF: main
+          FORCE_PROFILE_LIVE_SYNC: ${{ github.event_name == 'push' }}
+        run: node scripts/sync-profile-live.mjs
+
+      - name: Validate static site
+        run: node scripts/validate-site.mjs
+
+      - name: Commit live profile model when changed
+        run: |
+          if [ -z "$(git status --porcelain -- profile-live.js)" ]; then
+            echo "Canonical profile snapshot unchanged; nothing to commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add profile-live.js
+          git commit -m "Sync profile live data"
+
+          git pull --rebase origin main
+
+          GITHUB_TOKEN="${{ secrets.GITHUB_TOKEN }}"           PROFILE_SOURCE_OWNER="${{ github.repository_owner }}"           PROFILE_SOURCE_REPO="${{ github.repository_owner }}"           PROFILE_SOURCE_REF="main"           FORCE_PROFILE_LIVE_SYNC=true           node scripts/sync-profile-live.mjs
+
+          node scripts/validate-site.mjs
+          git add profile-live.js
+
+          if ! git diff --cached --quiet; then
+            git commit --amend --no-edit
+          fi
+
+          git push

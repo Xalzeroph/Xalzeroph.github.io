@@ -11,8 +11,24 @@ const readBinary = (path) => fs.readFileSync(new URL(`../${path}`, import.meta.u
 
 const context = { window: {} };
 vm.createContext(context);
+vm.runInContext(read('profile-live.js'), context, { filename: 'profile-live.js' });
 vm.runInContext(read('site-data.js'), context, { filename: 'site-data.js' });
+const live = context.window.XALZEROPH_LIVE;
 const data = context.window.XALZEROPH_DATA;
+
+if (!live || typeof live !== 'object') {
+  fail('profile-live.js did not expose window.XALZEROPH_LIVE');
+} else {
+  if (live.version !== 1) fail('profile-live.js version must be 1');
+  if (!/^[a-f0-9]{64}$/.test(String(live.snapshotHash || ''))) {
+    fail('profile-live.js snapshotHash must be SHA-256');
+  }
+  if (!live.identity?.login) fail('profile-live.js identity.login is required');
+  if (!Array.isArray(live.repositories?.source)) {
+    fail('profile-live.js repositories.source must be an array');
+  }
+  if (!Array.isArray(live.publications)) fail('profile-live.js publications must be an array');
+}
 
 if (!data || typeof data !== 'object') {
   fail('site-data.js did not expose window.XALZEROPH_DATA');
@@ -127,6 +143,9 @@ const archive = read('archive.html');
 const script = read('script.js');
 const archiveScript = read('archive.js');
 const localeScript = read('locale.js');
+const profileLiveScript = read('profile-live.js');
+const profileSyncWorkflow = read('.github/workflows/sync-profile-live.yml');
+const profileSyncScript = read('scripts/sync-profile-live.mjs');
 
 for (const project of (data.projects || []).filter(project => project.featured)) {
   if (!index.includes(`data-project="${project.slug}"`)) {
@@ -211,6 +230,7 @@ const parseOnly = (source, label) => {
 parseOnly(script, 'script.js');
 parseOnly(archiveScript, 'archive.js');
 parseOnly(localeScript, 'locale.js');
+parseOnly(profileLiveScript, 'profile-live.js');
 
 try {
   JSON.parse(manifestText);
@@ -284,6 +304,50 @@ for (const [i, project] of (data.projects || []).entries()) {
   if (!Array.isArray(project.domains) || project.domains.length < 1) {
     fail(`projects[${i}].domains must contain at least one research-domain slug`);
   }
+}
+
+const assertLiveLoadOrder = (source, label) => {
+  const liveIndex = source.indexOf('<script defer src="profile-live.js"></script>');
+  const editorialIndex = source.indexOf('<script defer src="site-data.js"></script>');
+  if (liveIndex < 0) fail(label + ' missing profile-live.js');
+  if (editorialIndex < 0) fail(label + ' missing site-data.js');
+  if (liveIndex >= 0 && editorialIndex >= 0 && liveIndex > editorialIndex) {
+    fail(label + ' must load profile-live.js before site-data.js');
+  }
+};
+
+assertLiveLoadOrder(index, 'homepage');
+assertLiveLoadOrder(archive, 'archive');
+
+if (!script.includes('window.XALZEROPH_LIVE')) {
+  fail('homepage script must consume canonical live profile data');
+}
+if (!archiveScript.includes('window.XALZEROPH_LIVE')) {
+  fail('archive script must consume canonical live profile data');
+}
+if (!profileLiveScript.includes('Generated from ') || !profileLiveScript.includes(' profile-data.json')) {
+  fail('profile-live.js must identify its canonical source');
+}
+
+for (const token of [
+  'cron: "37 * * * *"',
+  'PROFILE_SOURCE_OWNER: ${{ github.repository_owner }}',
+  'PROFILE_SOURCE_REPO: ${{ github.repository_owner }}',
+  'node scripts/sync-profile-live.mjs',
+  'profile-live.js'
+]) {
+  if (!profileSyncWorkflow.includes(token)) {
+    fail('profile live sync workflow contract missing token: ' + token);
+  }
+}
+if (/PROFILE_SOURCE_(?:OWNER|REPO):\s*Xalzeroph/.test(profileSyncWorkflow)) {
+  fail('profile live sync workflow must not hard-code the account owner');
+}
+if (!profileSyncScript.includes('currentHash === source.snapshotHash')) {
+  fail('profile live sync must retain snapshot-hash no-op behavior');
+}
+if (!profileSyncScript.includes('response.status === 403 || response.status === 404')) {
+  fail('profile live sync must retain public fallback for cross-repo token scope');
 }
 
 if (!index.includes('<script src="locale.js"></script>')) {

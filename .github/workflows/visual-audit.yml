@@ -12,6 +12,7 @@ on:
       - "archive.js"
       - "locale.js"
       - "site-data.js"
+      - "profile-live.js"
       - "scripts/visual-audit.mjs"
       - ".github/workflows/visual-audit.yml"
   push:
@@ -25,6 +26,7 @@ on:
       - "archive.js"
       - "locale.js"
       - "site-data.js"
+      - "profile-live.js"
       - "scripts/visual-audit.mjs"
       - ".github/workflows/visual-audit.yml"
 
