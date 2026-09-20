@@ -2,9 +2,18 @@
   const root = document.documentElement;
   const data = window.XALZEROPH_DATA || {};
   const liveData = window.XALZEROPH_LIVE || {};
+  const liveRepositoryList = (Array.isArray(liveData.repositories?.source)
+    ? liveData.repositories.source
+    : [])
+    .filter(repo => repo?.name && repo?.url)
+    .sort((a, b) =>
+      Date.parse(b.pushedAt || 0) - Date.parse(a.pushedAt || 0) ||
+      Number(b.stars || 0) - Number(a.stars || 0) ||
+      String(a.name).localeCompare(String(b.name))
+    );
+
   const liveRepositories = new Map(
-    (Array.isArray(liveData.repositories?.source) ? liveData.repositories.source : [])
-      .map(repo => [String(repo.name || '').toLowerCase(), repo])
+    liveRepositoryList.map(repo => [String(repo.name || '').toLowerCase(), repo])
   );
 
   const projects = (Array.isArray(data.projects) ? data.projects : []).map(project => {
@@ -78,6 +87,10 @@
   const themeColor = document.querySelector('meta[name="theme-color"]');
   const search = document.querySelector('#archiveSearch');
   const projectRoot = document.querySelector('#archiveProjects');
+  const repositoryRoot = document.querySelector('#archiveRepositories');
+  const repositorySection = document.querySelector('[data-live-section="repositories"]');
+  const repositoryCount = document.querySelector('#repositoryCount');
+  const repositoryNav = document.querySelector('[data-archive-nav="repositories"]');
   const empty = document.querySelector('#archiveEmpty');
   const status = document.querySelector('#archiveStatus');
   const filtersRoot = document.querySelector('#archiveFilters');
@@ -89,23 +102,23 @@
 
   const strings = {
     en: {
-      home: 'Home', domains: 'Domains', projects: 'Projects', experience: 'Experience', publications: 'Publications',
+      home: 'Home', domains: 'Domains', projects: 'Projects', repositories: 'Repositories', experience: 'Experience', publications: 'Publications',
       writing: 'Writing', talks: 'Talks', archive: 'Archive', longView: 'The long view.',
       archiveDeck: 'Projects, research, writing, talks, and experience — one growing index.',
       searchLabel: 'Search archive', searchPlaceholder: 'Search archive…', all: 'All',
       research: 'Research', systems: 'Systems', quant: 'Quant', researchMap: 'Research map.', builtSystems: 'Built systems.',
-      trajectory: 'Trajectory.', publishedWork: 'Published work.', notesEssays: 'Notes & essays.',
+      repositoryIndex: 'Public source index.', trajectory: 'Trajectory.', publishedWork: 'Published work.', notesEssays: 'Notes & essays.',
       speaking: 'Speaking.', noResults: 'No matching items.',
       growthModel: 'Curated home · Growing archive · Structured data', backHome: 'Back home',
       useLight: 'Use light theme', useDark: 'Use dark theme', toChinese: '切换到中文'
     },
     zh: {
-      home: '首页', domains: '研究领域', projects: '项目', experience: '经历', publications: '论文',
+      home: '首页', domains: '研究领域', projects: '项目', repositories: '源码仓库', experience: '经历', publications: '论文',
       writing: '写作', talks: '演讲', archive: '档案', longView: '长期视野。',
       archiveDeck: '项目、研究、写作、演讲与经历——一个持续生长的个人索引。',
       searchLabel: '搜索档案', searchPlaceholder: '搜索档案…', all: '全部',
       research: '研究', systems: '系统', quant: '量化', researchMap: '研究版图。', builtSystems: '构建的系统。',
-      trajectory: '轨迹。', publishedWork: '公开成果。', notesEssays: '笔记与文章。',
+      repositoryIndex: '公开源码索引。', trajectory: '轨迹。', publishedWork: '公开成果。', notesEssays: '笔记与文章。',
       speaking: '演讲。', noResults: '没有匹配内容。',
       growthModel: '精选首页 · 生长档案 · 结构化数据', backHome: '返回首页',
       useLight: '切换到浅色模式', useDark: '切换到深色模式', toEnglish: 'Switch to English'
