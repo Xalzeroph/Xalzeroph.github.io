@@ -1,7 +1,76 @@
 (() => {
   const root = document.documentElement;
   const data = window.XALZEROPH_DATA || {};
-  const projects = Array.isArray(data.projects) ? data.projects : [];
+  const liveData = window.XALZEROPH_LIVE || {};
+  const liveRepositories = new Map(
+    (Array.isArray(liveData.repositories?.source) ? liveData.repositories.source : [])
+      .map(repo => [String(repo.name || '').toLowerCase(), repo])
+  );
+
+  const projects = (Array.isArray(data.projects) ? data.projects : []).map(project => {
+    const liveRepo =
+      liveRepositories.get(String(project.title || '').toLowerCase()) ||
+      liveRepositories.get(String(project.slug || '').toLowerCase());
+    return liveRepo
+      ? {
+          ...project,
+          url: liveRepo.url || project.url,
+          live: {
+            language: liveRepo.language || '',
+            stars: Number(liveRepo.stars || 0),
+            forks: Number(liveRepo.forks || 0),
+            pushedAt: liveRepo.pushedAt || ''
+          }
+        }
+      : project;
+  });
+
+  const publicationSlug = work => {
+    const seed = work?.doi || work?.url || work?.title || '';
+    return String(seed)
+      .toLowerCase()
+      .replace(/^https?:\/\//, '')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '')
+      .slice(0, 80) || 'orcid-work';
+  };
+
+  const livePublications = (Array.isArray(liveData.publications) ? liveData.publications : [])
+    .filter(work => work?.title)
+    .map(work => ({
+      slug: publicationSlug(work),
+      date: work.date || '',
+      year: work.year || '',
+      title: { en: work.title, zh: work.title },
+      venue: work.journal
+        ? { en: work.journal, zh: work.journal }
+        : undefined,
+      meta: work.type
+        ? { en: work.type, zh: work.type }
+        : undefined,
+      tags: {
+        en: [work.type, work.doi ? 'DOI' : 'ORCID'].filter(Boolean),
+        zh: [work.type, work.doi ? 'DOI' : 'ORCID'].filter(Boolean)
+      },
+      url: work.url || (work.doi ? 'https://doi.org/' + work.doi : '')
+    }));
+
+  const collectionItems = name => {
+    const curated = Array.isArray(data[name]) ? data[name] : [];
+    if (name !== 'publications') return curated;
+
+    const seen = new Set(
+      curated.map(item => String(item.doi || item.url || item.slug || item.title?.en || item.title || '').toLowerCase())
+    );
+    const extra = livePublications.filter(item => {
+      const key = String(item.url || item.slug || item.title?.en || '').toLowerCase();
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+    return [...curated, ...extra];
+  };
+
   const researchDomains = Array.isArray(data.researchDomains) ? data.researchDomains : [];
   const researchAxes = Array.isArray(data.researchAxes) ? data.researchAxes : [];
   const themeButton = document.querySelector('#archiveTheme');
@@ -316,7 +385,7 @@
   function renderCollections() {
     let visibleTotal = 0;
     ['experience','publications','writing','talks'].forEach(name => {
-      const items = Array.isArray(data[name]) ? data[name] : [];
+      const items = collectionItems(name);
       const section = document.querySelector(`[data-collection="${name}"]`);
       const nav = document.querySelector(`[data-archive-nav="${name}"]`);
       if (!section) return;
