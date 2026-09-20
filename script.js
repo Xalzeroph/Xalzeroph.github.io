@@ -448,10 +448,54 @@ function captureOriginalContent() {
 }
 captureOriginalContent();
 
+const localeMeta = {
+  en: {
+    title: 'Zihan Xu — Xalzeroph',
+    description: 'Zihan Xu / Xalzeroph — open-source systems research, mathematical modeling, reliable engineering, and research across intelligent systems.',
+    socialDescription: 'Questions become models. Models become code. Reality tests both.',
+    twitterDescription: 'Open-source systems research, mathematical modeling, reliable engineering, and work across intelligent systems.',
+    ogLocale: 'en_US'
+  },
+  zh: {
+    title: 'Zihan Xu — Xalzeroph',
+    description: 'Zihan Xu / Xalzeroph — 开源系统研究、数学建模、可靠工程与智能系统研究。',
+    socialDescription: '问题成为模型。模型成为代码。现实检验二者。',
+    twitterDescription: '开源系统研究、数学建模、可靠工程，以及跨智能系统的研究与实践。',
+    ogLocale: 'zh_CN'
+  }
+};
+
+function syncLocaleUrl(locale) {
+  const url = new URL(location.href);
+  url.searchParams.set('lang', locale === 'zh' ? 'zh' : 'en');
+  history.replaceState(history.state, '', url);
+}
+
+function syncInternalLocaleLinks(locale) {
+  document.querySelectorAll('a[href^="archive.html"]').forEach(anchor => {
+    const raw = anchor.getAttribute('href');
+    if (!raw) return;
+    const url = new URL(raw, location.href);
+    url.searchParams.set('lang', locale === 'zh' ? 'zh' : 'en');
+    anchor.setAttribute('href', url.pathname.split('/').pop() + url.search + url.hash);
+  });
+}
+
+function applyLocalizedMetadata(locale) {
+  const key = locale === 'zh' ? 'zh' : 'en';
+  const meta = localeMeta[key];
+  document.title = meta.title;
+  document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description);
+  document.querySelector('meta[property="og:description"]')?.setAttribute('content', meta.socialDescription);
+  document.querySelector('meta[property="og:locale"]')?.setAttribute('content', meta.ogLocale);
+  document.querySelector('meta[name="twitter:description"]')?.setAttribute('content', meta.twitterDescription);
+}
+
 function applyLanguage(lang) {
   const zh = lang === 'zh';
   root.dataset.lang = zh ? 'zh' : 'en';
   root.lang = zh ? 'zh-CN' : 'en';
+  applyLocalizedMetadata(zh ? 'zh' : 'en');
   renderResearchAxes(zh ? 'zh' : 'en');
   renderResearchDomains(zh ? 'zh' : 'en');
   syncFeaturedProjects(zh ? 'zh' : 'en');
@@ -498,6 +542,7 @@ function applyLanguage(lang) {
   langToggle?.setAttribute('title', zh ? 'Switch to English' : '切换到中文');
 
   renderHomeHighlights();
+  syncInternalLocaleLinks(zh ? 'zh' : 'en');
   applyTheme(root.dataset.theme || 'light');
 }
 
@@ -512,6 +557,7 @@ langToggle?.addEventListener('click', () => {
   }
 
   try { localStorage.setItem('lang', next); } catch (_) {}
+  syncLocaleUrl(next);
 });
 
 function renderProjectDomainMap(lang) {
