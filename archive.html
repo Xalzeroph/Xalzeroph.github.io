@@ -27,22 +27,9 @@
       const savedTheme = localStorage.getItem('theme');
       const systemDark = matchMedia('(prefers-color-scheme: dark)').matches;
       document.documentElement.dataset.theme = savedTheme || (systemDark ? 'dark' : 'light');
-
-      const params = new URLSearchParams(location.search);
-      const requestedLang = params.get('lang');
-      const savedLang = localStorage.getItem('lang');
-      const preferredLanguages = Array.isArray(navigator.languages) && navigator.languages.length
-        ? navigator.languages
-        : [navigator.language || ''];
-      const normalizeLanguage = value => /^zh(?:-|$)/i.test(value || '') ? 'zh' : 'en';
-      const explicitLang = requestedLang === 'zh' || requestedLang === 'en' ? requestedLang : '';
-      const storedLang = savedLang === 'zh' || savedLang === 'en' ? savedLang : '';
-      const lang = explicitLang || storedLang || normalizeLanguage(preferredLanguages[0]);
-      if (explicitLang) localStorage.setItem('lang', explicitLang);
-      document.documentElement.dataset.lang = lang;
-      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     } catch (_) {}
   </script>
+  <script src="locale.js"></script>
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="archive.css" />
   <script defer src="site-data.js"></script>
