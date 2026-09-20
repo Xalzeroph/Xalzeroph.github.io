@@ -34,6 +34,7 @@
   if (urlLanguageSupported) {
     current = normalize(rawUrlLanguage);
     source = 'url';
+    try { localStorage.setItem(STORAGE_KEY, current); } catch (_) {}
   } else {
     const stored = readStored();
     if (stored) {
