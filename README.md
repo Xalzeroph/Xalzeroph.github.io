@@ -2,6 +2,49 @@
 
 Personal research and engineering site for **Zihan Xu / Xalzeroph**.
 
+## Shared live profile model
+
+The site now separates **live facts** from **curated editorial meaning**.
+
+Live authority:
+
+`Xalzeroph/Xalzeroph/profile-data.json`
+→ hourly hash-based GitHub Actions sync
+→ local `profile-live.js`
+→ Home / Archive renderers.
+
+`profile-live.js` is generated. Do not edit it by hand.
+
+It currently carries:
+
+- GitHub identity and public social links;
+- repository URLs and live repository facts;
+- current / previous contribution summaries;
+- public collaboration evidence;
+- language mix;
+- research signals from the canonical profile model;
+- ORCID publications;
+- releases and tracked star history.
+
+The sync runs at minute 37 each hour, after the Profile README authority checks at minute 17. If `snapshotHash` is unchanged, the workflow performs no commit.
+
+The website keeps a separate editorial layer in `site-data.js` for information that should not oscillate with repository metadata:
+
+- durable research axes;
+- research domains;
+- bilingual research questions and summaries;
+- curated flagship-project positioning;
+- long-form experience / writing / talks that are not supplied by a canonical public authority.
+
+Runtime merge rules:
+
+- live GitHub / ORCID facts override stale URLs and public identity facts;
+- curated bilingual descriptions and taxonomy remain authoritative for narrative meaning;
+- ORCID works automatically populate Archive Publications;
+- no runtime cross-origin request is needed because the canonical snapshot is copied into the site repository ahead of deployment.
+
+This gives both the Profile README and GitHub Pages one factual data authority while preserving separate renderers and editorial composition.
+
 ## Identity authority
 
 The GitHub profile README is the semantic authority for the public identity layer.
@@ -166,7 +209,9 @@ When a collection becomes non-empty, its section and navigation entry appear aut
 
 - `index.html` — curated homepage.
 - `archive.html` — scalable archive shell.
-- `site-data.js` — structured content registry.
+- `profile-live.js` — generated canonical live-profile snapshot from the Profile repository.
+- `site-data.js` — curated bilingual editorial/taxonomy registry.
+- `scripts/sync-profile-live.mjs` — hash-based GitHub-native canonical data synchronizer.
 - `locale.js` — shared locale authority for URL, persisted preference, browser detection, and English fallback.
 - `archive.js` — archive rendering, filtering, search, language, and theme state.
 - `archive.css` — archive-specific visual system.
