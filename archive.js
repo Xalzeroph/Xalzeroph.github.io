@@ -364,6 +364,88 @@
     return visible.length;
   }
 
+  function createLiveRepository(repo, index) {
+    const row = document.createElement('a');
+    row.className = 'archive-row archive-live-repository';
+    row.href = repo.url;
+
+    const pushed = String(repo.pushedAt || '').slice(0, 10);
+    const meta = document.createElement('span');
+    meta.className = 'archive-row-meta';
+    meta.textContent = pushed || String(index + 1).padStart(2, '0');
+
+    const main = document.createElement('div');
+    const h3 = document.createElement('h3');
+    h3.textContent = repo.name || '';
+
+    const context = document.createElement('span');
+    context.className = 'archive-row-context';
+    context.textContent = [
+      repo.language || '',
+      Number(repo.stars || 0) > 0 ? Number(repo.stars || 0) + ' ★' : '',
+      Number(repo.forks || 0) > 0 ? Number(repo.forks || 0) + ' F' : ''
+    ].filter(Boolean).join(' · ');
+    main.append(h3, context);
+
+    if (repo.description) {
+      const p = document.createElement('p');
+      p.textContent = repo.description;
+      main.appendChild(p);
+    }
+
+    const topics = Array.isArray(repo.topics) ? repo.topics.slice(0, 8) : [];
+    if (topics.length) {
+      const tags = document.createElement('div');
+      tags.className = 'archive-row-tags';
+      tags.replaceChildren(...topics.map(value => {
+        const span = document.createElement('span');
+        span.textContent = value;
+        return span;
+      }));
+      main.appendChild(tags);
+    }
+
+    const arrow = document.createElement('span');
+    arrow.className = 'archive-row-arrow';
+    arrow.textContent = '↗';
+
+    row.append(meta, main, arrow);
+    return row;
+  }
+
+  function renderLiveRepositories() {
+    if (!repositoryRoot || !repositorySection) return 0;
+
+    const projectNarrowing = Boolean(activeDomain) || activeFilter !== 'all';
+    if (projectNarrowing || !liveRepositoryList.length) {
+      repositorySection.hidden = true;
+      if (repositoryNav) repositoryNav.hidden = true;
+      repositoryRoot.replaceChildren();
+      if (repositoryCount) repositoryCount.textContent = String(liveRepositoryList.length).padStart(2, '0');
+      return 0;
+    }
+
+    const q = query();
+    const visible = liveRepositoryList.filter(repo => {
+      if (!q) return true;
+      const haystack = [
+        repo.name,
+        repo.fullName,
+        repo.description,
+        repo.language,
+        repo.license,
+        ...(repo.topics || [])
+      ].filter(Boolean).join(' ').toLowerCase();
+      return haystack.includes(q);
+    });
+
+    repositorySection.hidden = visible.length === 0;
+    if (repositoryNav) repositoryNav.hidden = visible.length === 0;
+    if (repositoryCount) repositoryCount.textContent = String(liveRepositoryList.length).padStart(2, '0');
+    repositoryRoot.replaceChildren(...visible.map((repo, index) => createLiveRepository(repo, index)));
+    return visible.length;
+  }
+
   function localizedValue(value) {
     if (value == null) return '';
     if (typeof value === 'object' && !Array.isArray(value)) {
@@ -471,20 +553,24 @@
   function renderAll() {
     const domainMatches = renderDomains();
     const projectMatches = renderProjects();
+    const repositoryMatches = renderLiveRepositories();
     const collectionMatches = renderCollections();
 
     if (status) {
-      const total = projectMatches + collectionMatches;
       status.textContent = lang() === 'zh'
-        ? `当前显示 ${projectMatches} 个项目，${collectionMatches} 条其他内容。`
-        : `Showing ${projectMatches} projects and ${collectionMatches} other items.`;
+        ? `当前显示 ${projectMatches} 个策划项目、${repositoryMatches} 个公开仓库、${collectionMatches} 条其他内容。`
+        : `Showing ${projectMatches} curated projects, ${repositoryMatches} public repositories, and ${collectionMatches} other items.`;
     }
 
     if (empty) {
       const projectNarrowing = Boolean(activeDomain) || activeFilter !== 'all';
       if (projectNarrowing) empty.hidden = projectMatches !== 0;
-      else if (query()) empty.hidden = domainMatches + projectMatches + collectionMatches !== 0;
-      else empty.hidden = true;
+      else if (query()) {
+        empty.hidden =
+          domainMatches + projectMatches + repositoryMatches + collectionMatches !== 0;
+      } else {
+        empty.hidden = true;
+      }
     }
   }
 
