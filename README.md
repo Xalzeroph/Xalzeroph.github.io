@@ -225,3 +225,20 @@ Key changes:
 - Obsolete Research Card / Principle Card / Hero Alias CSS has been removed; CI prevents those retired component selectors from returning.
 - The editorial readability floor is slightly higher for supporting prose while index/coordinate typography remains intentionally small.
 - Two automated gates protect the site: zero-dependency **Site Integrity** plus real-Chromium **Visual Audit** across desktop/mobile, light/dark, English/Chinese, and shareable Archive states.
+
+
+## Locale routing
+
+`locale.js` is the single locale authority for the homepage and archive.
+
+Resolution order:
+
+1. a supported `?lang=en` or `?lang=zh` URL override;
+2. a previously selected language stored in `localStorage`;
+3. the visitor's primary browser language.
+
+Only English and Simplified Chinese are supported. `zh-*` resolves to Chinese, `en-*` resolves to English, and every other browser language falls back to English.
+
+The resolver runs before the stylesheets to avoid a language flash. Manual switching updates `<html lang>`, the URL, persisted preference, page metadata, internal homepage/archive links, and all data-driven renderers. Automatic `languagechange` events are honored only while the session is still using browser-derived language rather than an explicit visitor choice.
+
+The site also publishes `hreflang="en"`, `hreflang="zh-CN"`, and `hreflang="x-default"` alternates. Locale behavior is covered by the Playwright visual audit, including Chinese auto-detection and non-English/non-Chinese fallback to English.
