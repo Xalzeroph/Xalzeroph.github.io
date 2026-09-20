@@ -167,6 +167,7 @@ When a collection becomes non-empty, its section and navigation entry appear aut
 - `index.html` — curated homepage.
 - `archive.html` — scalable archive shell.
 - `site-data.js` — structured content registry.
+- `locale.js` — shared locale authority for URL, persisted preference, browser detection, and English fallback.
 - `archive.js` — archive rendering, filtering, search, language, and theme state.
 - `archive.css` — archive-specific visual system.
 - `styles.css` — shared homepage and design system.
@@ -225,3 +226,20 @@ Key changes:
 - Obsolete Research Card / Principle Card / Hero Alias CSS has been removed; CI prevents those retired component selectors from returning.
 - The editorial readability floor is slightly higher for supporting prose while index/coordinate typography remains intentionally small.
 - Two automated gates protect the site: zero-dependency **Site Integrity** plus real-Chromium **Visual Audit** across desktop/mobile, light/dark, English/Chinese, and shareable Archive states.
+
+
+## Locale routing
+
+`locale.js` is the single locale authority for both the curated homepage and the archive.
+
+Resolution order:
+
+1. a supported URL override such as `?lang=en` or `?lang=zh`;
+2. a previously selected language stored in `localStorage`;
+3. the visitor's primary browser language.
+
+Only English and Simplified Chinese are supported. `zh-*` resolves to Chinese, `en-*` resolves to English, and every other browser language falls back to English.
+
+The resolver runs before the stylesheets so the initial document language is stable before first paint. A manual language switch updates the root language state, persists the visitor preference, writes the shareable `?lang=` URL state, and emits a single locale-change event consumed by the homepage/archive renderers. Browser `languagechange` is honored only while the current language still comes from automatic browser detection; an explicit URL or visitor choice has precedence.
+
+The site publishes `hreflang="en"`, `hreflang="zh-CN"`, and `hreflang="x-default"` alternates. Chromium visual regression coverage includes both `zh-CN → zh` automatic detection and a non-supported locale such as `fr-FR → en` fallback.

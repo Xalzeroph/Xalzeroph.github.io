@@ -126,6 +126,7 @@ const index = read('index.html');
 const archive = read('archive.html');
 const script = read('script.js');
 const archiveScript = read('archive.js');
+const localeScript = read('locale.js');
 
 for (const project of (data.projects || []).filter(project => project.featured)) {
   if (!index.includes(`data-project="${project.slug}"`)) {
@@ -209,6 +210,7 @@ const parseOnly = (source, label) => {
 
 parseOnly(script, 'script.js');
 parseOnly(archiveScript, 'archive.js');
+parseOnly(localeScript, 'locale.js');
 
 try {
   JSON.parse(manifestText);
@@ -284,10 +286,41 @@ for (const [i, project] of (data.projects || []).entries()) {
   }
 }
 
-const languageRule = "systemLang.startsWith('zh') ? 'zh' : 'en'";
-if (!index.includes(languageRule)) fail('homepage browser-language rule changed unexpectedly');
-if (!archive.includes(languageRule)) fail('archive browser-language rule changed unexpectedly');
-if (!page404.includes(languageRule)) fail('404 browser-language rule changed unexpectedly');
+if (!index.includes('<script src="locale.js"></script>')) {
+  fail('homepage must load shared locale.js before rendering');
+}
+if (!archive.includes('<script src="locale.js"></script>')) {
+  fail('archive must load shared locale.js before rendering');
+}
+if (index.includes('navigator.languages') || archive.includes('navigator.languages')) {
+  fail('page-local browser-language resolver returned; locale.js must remain the single locale authority');
+}
+
+for (const token of [
+  "tag === 'zh' || tag.startsWith('zh-')",
+  "tag === 'en' || tag.startsWith('en-')",
+  "return 'en';",
+  "new URLSearchParams(location.search)",
+  "localStorage.getItem(STORAGE_KEY)",
+  "navigator.languages",
+  "XALZEROPH_LOCALE"
+]) {
+  if (!localeScript.includes(token)) {
+    fail('shared locale resolver contract missing token: ' + token);
+  }
+}
+
+if (!script.includes('XALZEROPH_LOCALE.set(next)')) {
+  fail('homepage language toggle must delegate to shared locale authority');
+}
+if (!archiveScript.includes('XALZEROPH_LOCALE.set(next)')) {
+  fail('archive language toggle must delegate to shared locale authority');
+}
+
+const languageRule404 = "systemLang.startsWith('zh') ? 'zh' : 'en'";
+if (!page404.includes(languageRule404)) {
+  fail('404 browser-language fallback rule changed unexpectedly');
+}
 
 if (index.includes('class="brand-x"') || archive.includes('class="brand-x"')) {
   fail('legacy visible X/Z monogram returned');
