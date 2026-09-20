@@ -17,10 +17,10 @@ const cases = [
   { name: 'home-mobile-light-zh', path: '/', width: 390, height: 844, theme: 'light', lang: 'zh', mobile: true },
   { name: 'home-auto-browser-zh', path: '/', width: 1180, height: 900, theme: 'light', browserLocale: 'zh-CN', expectedLang: 'zh', seedLang: false },
   { name: 'home-auto-browser-fr-fallback-en', path: '/', width: 1180, height: 900, theme: 'light', browserLocale: 'fr-FR', expectedLang: 'en', seedLang: false },
-  { name: 'archive-desktop-light-en', path: '/archive.html', width: 1440, height: 1000, theme: 'light', lang: 'en' },
-  { name: 'archive-mobile-light-en', path: '/archive.html', width: 390, height: 844, theme: 'light', lang: 'en', mobile: true },
-  { name: 'archive-domain-quant', path: '/archive.html?domain=quant', width: 1180, height: 900, theme: 'light', lang: 'en', expectDomain: 'quant', expectProjects: 1 },
-  { name: 'archive-search-noetrium', path: '/archive.html?q=Noetrium', width: 1180, height: 900, theme: 'light', lang: 'en', expectQuery: 'Noetrium', expectProjects: 1 }
+  { name: 'archive-desktop-light-en', path: '/archive.html', width: 1440, height: 1000, theme: 'light', lang: 'en', expectLiveRepositories: true },
+  { name: 'archive-mobile-light-en', path: '/archive.html', width: 390, height: 844, theme: 'light', lang: 'en', mobile: true, expectLiveRepositories: true },
+  { name: 'archive-domain-quant', path: '/archive.html?domain=quant', width: 1180, height: 900, theme: 'light', lang: 'en', expectDomain: 'quant', expectProjects: 1, expectRepositories: 0 },
+  { name: 'archive-search-noetrium', path: '/archive.html?q=Noetrium', width: 1180, height: 900, theme: 'light', lang: 'en', expectQuery: 'Noetrium', expectProjects: 1, expectRepositories: 1 }
 ];
 
 for (const test of cases) {
@@ -154,6 +154,7 @@ for (const test of cases) {
   } else {
     assertions.domains = await page.locator('#archiveDomains .domain').count();
     assertions.projects = await page.locator('#archiveProjects .archive-project').count();
+    assertions.repositories = await page.locator('#archiveRepositories .archive-live-repository').count();
     const activeDomainLocator = page.locator('#archiveDomains .archive-domain[aria-pressed="true"]');
     assertions.activeDomain = await activeDomainLocator.count()
       ? await activeDomainLocator.first().getAttribute('data-domain')
@@ -186,7 +187,9 @@ for (const test of cases) {
       assertions.projects < 1 ||
       (test.expectDomain && assertions.activeDomain !== test.expectDomain) ||
       (test.expectQuery && assertions.searchValue !== test.expectQuery) ||
-      (Number.isFinite(test.expectProjects) && assertions.projects !== test.expectProjects)
+      (Number.isFinite(test.expectProjects) && assertions.projects !== test.expectProjects) ||
+      (Number.isFinite(test.expectRepositories) && assertions.repositories !== test.expectRepositories) ||
+      (test.expectLiveRepositories && assertions.repositories !== metrics.liveRepositoryCount)
     ));
 
   if (structuralFailure) failed = true;
