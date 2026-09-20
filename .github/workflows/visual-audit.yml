@@ -2,6 +2,18 @@ name: Visual audit
 
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - "index.html"
+      - "archive.html"
+      - "styles.css"
+      - "archive.css"
+      - "script.js"
+      - "archive.js"
+      - "locale.js"
+      - "site-data.js"
+      - "scripts/visual-audit.mjs"
+      - ".github/workflows/visual-audit.yml"
   push:
     branches: [main]
     paths:
@@ -11,6 +23,7 @@ on:
       - "archive.css"
       - "script.js"
       - "archive.js"
+      - "locale.js"
       - "site-data.js"
       - "scripts/visual-audit.mjs"
       - ".github/workflows/visual-audit.yml"
