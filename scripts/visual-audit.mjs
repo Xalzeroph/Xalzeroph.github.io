@@ -86,7 +86,16 @@ for (const test of cases) {
     scrollHeight: document.documentElement.scrollHeight,
     clientHeight: document.documentElement.clientHeight,
     lang: document.documentElement.dataset.lang,
-    theme: document.documentElement.dataset.theme
+    theme: document.documentElement.dataset.theme,
+    liveDataLoaded: Boolean(
+      window.XALZEROPH_LIVE &&
+      /^[a-f0-9]{64}$/.test(String(window.XALZEROPH_LIVE.snapshotHash || '')) &&
+      Array.isArray(window.XALZEROPH_LIVE.repositories?.source)
+    ),
+    liveSnapshotHash: String(window.XALZEROPH_LIVE?.snapshotHash || ''),
+    liveRepositoryCount: Array.isArray(window.XALZEROPH_LIVE?.repositories?.source)
+      ? window.XALZEROPH_LIVE.repositories.source.length
+      : -1
   }));
 
   const overflow = metrics.scrollWidth - metrics.clientWidth;
@@ -155,6 +164,8 @@ for (const test of cases) {
   const expectedLang = test.expectedLang || test.lang || 'en';
   const structuralFailure =
     metrics.lang !== expectedLang ||
+    !metrics.liveDataLoaded ||
+    metrics.liveRepositoryCount < 0 ||
     overflow > 1 ||
     consoleErrors.length > 0 ||
     pageErrors.length > 0 ||
