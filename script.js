@@ -465,12 +465,6 @@ const localeMeta = {
   }
 };
 
-function syncLocaleUrl(locale) {
-  const url = new URL(location.href);
-  url.searchParams.set('lang', locale === 'zh' ? 'zh' : 'en');
-  history.replaceState(history.state, '', url);
-}
-
 function syncInternalLocaleLinks(locale) {
   document.querySelectorAll('a[href^="archive.html"]').forEach(anchor => {
     const raw = anchor.getAttribute('href');
@@ -546,18 +540,29 @@ function applyLanguage(lang) {
   applyTheme(root.dataset.theme || 'light');
 }
 
+window.addEventListener('xalzeroph:localechange', event => {
+  applyLanguage(event.detail?.lang || root.dataset.lang || 'en');
+});
+
 langToggle?.addEventListener('click', () => {
   const next = root.dataset.lang === 'zh' ? 'en' : 'zh';
-  const change = () => applyLanguage(next);
+  const change = () => {
+    if (window.XALZEROPH_LOCALE) {
+      window.XALZEROPH_LOCALE.set(next);
+      return;
+    }
+
+    root.dataset.lang = next;
+    root.lang = next === 'zh' ? 'zh-CN' : 'en';
+    try { localStorage.setItem('lang', next); } catch (_) {}
+    applyLanguage(next);
+  };
 
   if (document.startViewTransition && !reduceMotion.matches) {
     document.startViewTransition(change);
   } else {
     change();
   }
-
-  try { localStorage.setItem('lang', next); } catch (_) {}
-  syncLocaleUrl(next);
 });
 
 function renderProjectDomainMap(lang) {
