@@ -8,6 +8,9 @@
   <meta name="color-scheme" content="light dark" />
   <meta name="author" content="Zihan Xu" />
   <link rel="canonical" href="https://xalzeroph.github.io/archive.html" />
+  <link rel="alternate" hreflang="en" href="https://xalzeroph.github.io/archive.html?lang=en" />
+  <link rel="alternate" hreflang="zh-CN" href="https://xalzeroph.github.io/archive.html?lang=zh" />
+  <link rel="alternate" hreflang="x-default" href="https://xalzeroph.github.io/archive.html?lang=en" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <meta property="og:title" content="Archive — Zihan Xu / Xalzeroph" />
@@ -22,15 +25,9 @@
       const savedTheme = localStorage.getItem('theme');
       const systemDark = matchMedia('(prefers-color-scheme: dark)').matches;
       document.documentElement.dataset.theme = savedTheme || (systemDark ? 'dark' : 'light');
-
-      const savedLang = localStorage.getItem('lang');
-      const systemLang = (navigator.language || '').toLowerCase();
-      const systemDefault = systemLang.startsWith('zh') ? 'zh' : 'en';
-      const lang = savedLang === 'zh' || savedLang === 'en' ? savedLang : systemDefault;
-      document.documentElement.dataset.lang = lang;
-      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
     } catch (_) {}
   </script>
+  <script src="locale.js"></script>
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="archive.css" />
   <script defer src="site-data.js"></script>
