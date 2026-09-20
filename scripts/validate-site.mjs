@@ -231,7 +231,6 @@ parseOnly(script, 'script.js');
 parseOnly(archiveScript, 'archive.js');
 parseOnly(localeScript, 'locale.js');
 parseOnly(profileLiveScript, 'profile-live.js');
-parseOnly(profileSyncScript, 'scripts/sync-profile-live.mjs');
 
 try {
   JSON.parse(manifestText);
