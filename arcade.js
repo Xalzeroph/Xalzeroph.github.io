@@ -23,6 +23,9 @@
   const liveSignals = Array.isArray(live.researchSignals) ? live.researchSignals : [];
   const liveLanguages = Array.isArray(live.languages) ? live.languages : [];
   const liveContribution = live.contributions?.current?.summary || {};
+  const liveContributionDays = Array.isArray(live.contributions?.current?.days)
+    ? live.contributions.current.days
+    : [];
   const snapshotHash = String(live.snapshotHash || 'xalzeroph-arcade');
   const liveSourceEl = document.getElementById('liveSource');
 
@@ -143,23 +146,61 @@
 
   class Snake {
     constructor() { this.reset(); }
+
+    buildCalendar() {
+      const rows = liveContributionDays
+        .map(item => [String(item?.[0] || ''), Math.max(0, Number(item?.[1] || 0))])
+        .filter(item => /^\d{4}-\d{2}-\d{2}$/.test(item[0]));
+      if (!rows.length) return [];
+
+      const first = new Date(rows[0][0] + 'T00:00:00Z');
+      const offset = Number.isFinite(first.getTime()) ? first.getUTCDay() : 0;
+
+      return rows.map(([date,count],index) => {
+        const linear = index + offset;
+        return { date, count, x: Math.floor(linear / 7), y: linear % 7 };
+      });
+    }
+
     reset() {
-      this.cols = 36; this.rows = 22; this.cell = 25;
-      this.snake = [{x:18,y:11},{x:17,y:11},{x:16,y:11},{x:15,y:11}];
-      this.dir = {x:1,y:0}; this.next = {x:1,y:0};
-      this.random = makeRng('snake');
-      this.foodIndex = 0;
+      this.calendar = this.buildCalendar();
+      this.cols = Math.max(53, 1 + Math.max(0, ...this.calendar.map(cell => cell.x)));
+      this.rows = 7;
+      this.cell = Math.max(12, Math.floor(Math.min(16, (W - 48) / this.cols)));
+      this.boardWidth = this.cols * this.cell;
+      this.boardHeight = this.rows * this.cell;
+      this.offsetX = Math.round((W - this.boardWidth) / 2);
+      this.offsetY = Math.round((H - this.boardHeight) / 2) + 12;
+      this.activeCells = this.calendar.filter(cell => cell.count > 0);
+      this.maxCount = Math.max(1, ...this.activeCells.map(cell => cell.count));
+      this.eaten = new Set();
+      this.random = makeRng('snake-real-calendar');
+      this.snake = [{x:4,y:3},{x:3,y:3},{x:2,y:3},{x:1,y:3}];
+      this.dir = {x:1,y:0};
+      this.next = {x:1,y:0};
+      this.acc = 0;
       const streak = Number(liveContribution.longestStreak || 0);
-      this.food = this.spawn(); this.acc = 0; this.interval = Math.max(72, 118 - Math.min(42, streak * 2)); this.score = 0; this.dead = false;
-      setScore(0); hideOverlay();
+      this.interval = Math.max(82, 142 - Math.min(48, streak * 2));
+      this.score = 0;
+      this.dead = false;
+      this.food = this.spawn();
+      setScore(0);
+      hideOverlay();
     }
+
+    keyFor(point) { return point.x + ':' + point.y; }
+
     spawn() {
-      let point;
-      do {
-        point = {x:Math.floor(this.random()*this.cols), y:Math.floor(this.random()*this.rows)};
-      } while (this.snake && this.snake.some(s => s.x === point.x && s.y === point.y));
-      return point;
+      const remaining = this.activeCells.filter(cell => !this.eaten.has(this.keyFor(cell)));
+      if (!remaining.length) return null;
+
+      const available = remaining.filter(cell =>
+        !this.snake?.some(segment => segment.x === cell.x && segment.y === cell.y)
+      );
+      const candidates = available.length ? available : remaining;
+      return {...candidates[Math.floor(this.random() * candidates.length)]};
     }
+
     direction(x,y) {
       if (Math.abs(x) > Math.abs(y)) y = 0;
       else x = 0;
@@ -168,63 +209,131 @@
       if (this.dir.x + x === 0 && this.dir.y + y === 0) return;
       this.next = {x,y};
     }
+
     key(k) {
       if (k === 'arrowup' || k === 'w') this.direction(0,-1);
       if (k === 'arrowdown' || k === 's') this.direction(0,1);
       if (k === 'arrowleft' || k === 'a') this.direction(-1,0);
       if (k === 'arrowright' || k === 'd') this.direction(1,0);
     }
+
     update(dt) {
       if (this.dead) return;
+      if (!this.food && this.activeCells.length) {
+        this.dead = true;
+        showOverlay(true);
+        return;
+      }
+
       this.acc += dt;
       while (this.acc >= this.interval) {
         this.acc -= this.interval;
         this.dir = this.next;
-        const head = {x:this.snake[0].x + this.dir.x, y:this.snake[0].y + this.dir.y};
-        const wall = head.x < 0 || head.x >= this.cols || head.y < 0 || head.y >= this.rows;
-        const self = this.snake.some(s => s.x === head.x && s.y === head.y);
-        if (wall || self) { this.dead = true; showOverlay(false); return; }
+
+        const head = {
+          x: (this.snake[0].x + this.dir.x + this.cols) % this.cols,
+          y: (this.snake[0].y + this.dir.y + this.rows) % this.rows
+        };
+
+        if (this.snake.some(segment => segment.x === head.x && segment.y === head.y)) {
+          this.dead = true;
+          showOverlay(false);
+          return;
+        }
+
         this.snake.unshift(head);
-        if (head.x === this.food.x && head.y === this.food.y) {
-          this.score += 1; setScore(this.score);
-          this.foodIndex += 1;
+
+        if (this.food && head.x === this.food.x && head.y === this.food.y) {
+          this.eaten.add(this.keyFor(this.food));
+          const bonus = 1 + Math.floor(Math.log2(Number(this.food.count || 0) + 1));
+          this.score += bonus;
+          setScore(this.score);
           this.food = this.spawn();
-          this.interval = Math.max(58, this.interval - 1.7);
+          this.interval = Math.max(62, this.interval - 1.35);
+
+          if (!this.food && this.eaten.size >= this.activeCells.length) {
+            this.dead = true;
+            showOverlay(true);
+            return;
+          }
         } else {
           this.snake.pop();
         }
       }
     }
-    draw() {
-      clear(); drawGrid(this.cell, .1);
-      const p = colors();
-      for (let x=0; x<this.cols; x++) {
-        for (let y=0; y<this.rows; y++) {
-          const density = Math.min(.34, Math.max(.045, Number(liveContribution.activeDays || 1) / 365));
-          const signal = stableNoise(x,y,'contrib');
-          if (signal < density) {
-            const active = signal < density * .24;
-            ctx.globalAlpha = active ? .2 : .48;
-            ctx.fillStyle = active ? p.green : p.ghost;
-            ctx.fillRect(x*this.cell+7, y*this.cell+7, 11, 11);
-          }
-        }
+
+    drawCell(cell,p) {
+      const px=this.offsetX+cell.x*this.cell;
+      const py=this.offsetY+cell.y*this.cell;
+      const eaten=this.eaten.has(this.keyFor(cell));
+      const ratio=cell.count>0 ? Math.log1p(cell.count)/Math.log1p(this.maxCount) : 0;
+
+      if (cell.count <= 0) {
+        ctx.globalAlpha=.48;
+        ctx.fillStyle=p.ghost;
+      } else if (eaten) {
+        ctx.globalAlpha=.12;
+        ctx.fillStyle=p.green;
+      } else {
+        ctx.globalAlpha=.2 + ratio*.76;
+        ctx.fillStyle=p.green;
       }
-      ctx.globalAlpha = 1;
-      ctx.fillStyle = p.gold;
-      ctx.beginPath();
-      ctx.arc(this.food.x*this.cell+12.5, this.food.y*this.cell+12.5, 7, 0, Math.PI*2);
-      ctx.fill();
-      this.snake.forEach((segment,index) => {
-        ctx.fillStyle = index === 0 ? p.cyan : p.green;
-        ctx.globalAlpha = Math.max(.28, 1-index*.055);
-        const inset = index === 0 ? 3 : 4;
-        ctx.fillRect(segment.x*this.cell+inset, segment.y*this.cell+inset, this.cell-inset*2, this.cell-inset*2);
+
+      const inset=Math.max(1,Math.floor(this.cell*.18));
+      ctx.fillRect(px+inset,py+inset,this.cell-inset*2,this.cell-inset*2);
+    }
+
+    draw() {
+      clear();
+      const p=colors();
+
+      label('LIVE GITHUB CONTRIBUTION BOARD · 53 WEEKS × 7 DAYS',this.offsetX,82);
+      label(
+        'ACTIVE '+this.activeCells.length+' · EATEN '+this.eaten.size+' · TOTAL '+String(liveContribution.total || 0),
+        W-this.offsetX,
+        82,
+        'right'
+      );
+
+      this.calendar.forEach(cell => this.drawCell(cell,p));
+      ctx.globalAlpha=1;
+      ctx.strokeStyle=p.line;
+      ctx.lineWidth=1;
+      ctx.strokeRect(this.offsetX-.5,this.offsetY-.5,this.boardWidth+1,this.boardHeight+1);
+
+      const weekdays=['S','M','T','W','T','F','S'];
+      ctx.fillStyle=p.soft;
+      ctx.font='600 8px ui-monospace, monospace';
+      ctx.textAlign='right';
+      weekdays.forEach((day,row)=>{
+        ctx.fillText(day,this.offsetX-7,this.offsetY+row*this.cell+this.cell*.72);
       });
-      ctx.globalAlpha = 1;
-      const foodRepo = liveRepos.length ? liveRepos[this.foodIndex % liveRepos.length].name : 'GITHUB';
-      label('CONTRIBUTION GRID · ' + String(liveContribution.total || 0) + ' / 365D',14,H-14);
-      label('FOOD · ' + foodRepo,W-14,H-14,'right');
+
+      if (this.food) {
+        const fx=this.offsetX+this.food.x*this.cell+this.cell/2;
+        const fy=this.offsetY+this.food.y*this.cell+this.cell/2;
+        ctx.fillStyle=p.gold;
+        ctx.beginPath();
+        ctx.arc(fx,fy,Math.max(4,this.cell*.34),0,Math.PI*2);
+        ctx.fill();
+      }
+
+      this.snake.forEach((segment,index)=>{
+        const px=this.offsetX+segment.x*this.cell;
+        const py=this.offsetY+segment.y*this.cell;
+        const inset=index===0?2:3;
+        ctx.fillStyle=index===0?p.cyan:p.ink;
+        ctx.globalAlpha=Math.max(.28,1-index*.06);
+        ctx.fillRect(px+inset,py+inset,this.cell-inset*2,this.cell-inset*2);
+      });
+      ctx.globalAlpha=1;
+
+      const foodText=this.food
+        ? this.food.date+' · '+this.food.count+' contributions'
+        : 'ALL ACTIVE DAYS CLEARED';
+      label('WRAP BOARD · SELF COLLISION',this.offsetX,H-58);
+      label('FOOD · '+foodText,W-this.offsetX,H-58,'right');
+      label('SCORE WEIGHT = 1 + floor(log₂(contributions + 1))',this.offsetX,H-34);
     }
   }
 
@@ -452,7 +561,8 @@
     if(liveSourceEl){
       const repos=Number(live.repositories?.totals?.repos || liveRepos.length || 0);
       const total=Number(liveContribution.total || 0);
-      liveSourceEl.textContent=(language()==='zh'?'实时数据':'LIVE DATA')+' · '+repos+' repos · '+total+' contributions · '+snapshotHash.slice(0,8);
+      const cells=liveContributionDays.length;
+      liveSourceEl.textContent=(language()==='zh'?'实时数据':'LIVE DATA')+' · '+repos+' repos · '+total+' contributions · '+cells+' daily cells · '+snapshotHash.slice(0,8);
     }
     const [,titleKey,hintKey]=meta[gameName];
     titleEl.textContent=text()[titleKey];

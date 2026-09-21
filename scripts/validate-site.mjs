@@ -34,6 +34,23 @@ if (!live || typeof live !== 'object') {
       fail(`profile-live.js repositories.source[${i}].url must be a GitHub URL`);
     }
   }
+  const contributionDays = live.contributions?.current?.days;
+  if (!Array.isArray(contributionDays) || contributionDays.length < 300) {
+    fail('profile-live.js contributions.current.days must contain the rolling daily contribution cells');
+  } else {
+    for (const [i,item] of contributionDays.entries()) {
+      if (!Array.isArray(item) || item.length !== 2) {
+        fail('profile-live.js contributions.current.days[' + i + '] must be [date,count]');
+        continue;
+      }
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(String(item[0] || ''))) {
+        fail('profile-live.js contributions.current.days[' + i + '] date is invalid');
+      }
+      if (!Number.isFinite(Number(item[1])) || Number(item[1]) < 0) {
+        fail('profile-live.js contributions.current.days[' + i + '] count is invalid');
+      }
+    }
+  }
   if (!Array.isArray(live.publications)) fail('profile-live.js publications must be an array');
   if (!live.now || typeof live.now !== 'object') {
     fail('profile-live.js now object is required');
@@ -409,6 +426,12 @@ if (!arcadeScript.includes('window.XALZEROPH_LIVE')) {
 if (!arcadeScript.includes('XALZEROPH_LOCALE.set')) {
   fail('arcade language toggle must delegate to shared locale authority');
 }
+if (!arcadeScript.includes('liveContributionDays')) {
+  fail('arcade contribution snake must consume canonical daily contribution cells');
+}
+if (!arcadeScript.includes('53 WEEKS × 7 DAYS')) {
+  fail('arcade contribution snake must retain GitHub contribution-board geometry');
+}
 if (!profileLiveScript.includes('Generated from ') || !profileLiveScript.includes(' profile-data.json')) {
   fail('profile-live.js must identify its canonical source');
 }
@@ -438,6 +461,9 @@ if (!profileSyncScript.includes('currentSourceSchemaVersion === Number(source.sc
 }
 if (!profileSyncScript.includes('now: {')) {
   fail('profile live sync must project canonical NOW state');
+}
+if (!profileSyncScript.includes('source.contributions?.current?.days')) {
+  fail('profile live sync must preserve canonical rolling daily contribution cells');
 }
 if (!profileSyncScript.includes('response.status === 403 || response.status === 404')) {
   fail('profile live sync must retain public fallback for cross-repo token scope');

@@ -128,7 +128,10 @@ const live = {
     current: {
       from: source.contributions?.current?.from || '',
       to: source.contributions?.current?.to || '',
-      summary: source.contributions?.current?.summary || {}
+      summary: source.contributions?.current?.summary || {},
+      days: Array.isArray(source.contributions?.current?.days)
+        ? source.contributions.current.days
+        : []
     },
     previous: {
       from: source.contributions?.previous?.from || '',

@@ -102,7 +102,10 @@ for (const test of cases) {
       .filter(lane => window.XALZEROPH_LIVE?.now?.[lane]?.url).length,
     liveNowUrls: ['building','shipping','contributing']
       .map(lane => window.XALZEROPH_LIVE?.now?.[lane]?.url || '')
-      .filter(Boolean)
+      .filter(Boolean),
+    liveContributionDays: Array.isArray(window.XALZEROPH_LIVE?.contributions?.current?.days)
+      ? window.XALZEROPH_LIVE.contributions.current.days.length
+      : 0
   }));
 
   const overflow = metrics.scrollWidth - metrics.clientWidth;
@@ -217,6 +220,7 @@ for (const test of cases) {
       (assertions.skipLink && assertions.skipLink.bottom > 0 && !assertions.skipLink.focused)
     )) ||
     (test.arcade && (
+      metrics.liveContributionDays < 300 ||
       assertions.gameTabs !== 4 ||
       !assertions.canvas ||
       assertions.canvas.width < 300 ||
