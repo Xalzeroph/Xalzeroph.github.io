@@ -93,6 +93,22 @@ The relationship is therefore:
 
 The homepage also renders a data-driven **Project × Domain Map** for featured projects. This is a visual coverage matrix rather than another prose section: research domains form columns, flagship projects form rows, and linked domain relationships are marked directly from `project.domains`.
 
+### Canonical NOW workbench
+
+The shared live model now carries Profile schema v2 `now` semantics directly into GitHub Pages:
+
+- `now.building` — latest public source-repository work;
+- `now.shipping` — latest GitHub Release;
+- `now.contributing` — latest public external pull request.
+
+The homepage does not infer these lanes again. A compact workbench inside the existing Current Focus band renders the canonical state, and featured project cards expose live language / Star / Fork / update facts from the same `profile-live.js`.
+
+This keeps the information architecture layered:
+
+`stable editorial thesis → canonical current state → curated projects → factual repository archive`.
+
+The workbench is not a new top-level section. It is responsive, bilingual, and reduced-motion aware.
+
 ### Curated projects vs live repository index
 
 The Archive intentionally exposes two different layers:
@@ -220,7 +236,7 @@ When a collection becomes non-empty, its section and navigation entry appear aut
 
 - `index.html` — curated homepage.
 - `archive.html` — scalable archive shell.
-- `profile-live.js` — generated canonical live-profile snapshot from the Profile repository.
+- `profile-live.js` — generated canonical live-profile snapshot from the Profile repository, including schema-v2 NOW state.
 - `site-data.js` — curated bilingual editorial/taxonomy registry.
 - `scripts/sync-profile-live.mjs` — hash-based GitHub-native canonical data synchronizer.
 - `locale.js` — shared locale authority for URL, persisted preference, browser detection, and English fallback.
