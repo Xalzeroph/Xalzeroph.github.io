@@ -4981,3 +4981,91 @@ html[data-lang="zh"] .map-project-label b {
     animation: none !important;
   }
 }
+
+
+/* V13.1 — complete readable-caption pass and physically coherent orbit motion */
+.project-state,
+.footer,
+.palette-top,
+kbd,
+.visual-meta,
+.lang-button,
+.axis-title > span,
+.axis-question > span,
+.method-loop,
+.trace,
+.map-corner span,
+.map-domain-head span,
+.map-project-label span,
+.map-corner b,
+.domain-axes > span,
+.domain-project-count,
+.archive-stack span::before,
+.archive-metrics i,
+.project-code b {
+  font-size: .75rem;
+}
+
+@media (max-width: 760px) {
+  .hero-name,
+  .visual-caption,
+  .project-meta,
+  .footer {
+    font-size: .75rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .domain > em,
+  .domain-axes > span,
+  .domain-project-count {
+    font-size: .75rem;
+  }
+}
+
+.orbit-inner {
+  animation: cosmos-orbit-inner 8.8s linear infinite;
+}
+.orbit-mid {
+  animation: cosmos-orbit-mid 12.6s linear infinite reverse;
+}
+.orbit-outer {
+  animation: cosmos-orbit-outer 17.4s linear infinite;
+}
+.orbit-far {
+  animation: cosmos-orbit-far 23.8s linear infinite reverse;
+}
+
+.orbit-inner .planet,
+.orbit-mid .planet,
+.orbit-outer .planet,
+.orbit-far .planet {
+  animation: planet-pulse 3.8s ease-in-out infinite;
+}
+
+@keyframes cosmos-orbit-inner {
+  from { transform: translate(-50%, -50%) rotate(-12deg); }
+  to { transform: translate(-50%, -50%) rotate(348deg); }
+}
+@keyframes cosmos-orbit-mid {
+  from { transform: translate(-50%, -50%) rotate(18deg); }
+  to { transform: translate(-50%, -50%) rotate(378deg); }
+}
+@keyframes cosmos-orbit-outer {
+  from { transform: translate(-50%, -50%) rotate(-28deg); }
+  to { transform: translate(-50%, -50%) rotate(332deg); }
+}
+@keyframes cosmos-orbit-far {
+  from { transform: translate(-50%, -50%) rotate(9deg); }
+  to { transform: translate(-50%, -50%) rotate(369deg); }
+}
+@keyframes planet-pulse {
+  0%, 100% { scale: .9; opacity: .76; }
+  50% { scale: 1.18; opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cosmos-orbit {
+    animation: none !important;
+  }
+}
