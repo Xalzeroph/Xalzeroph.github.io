@@ -530,7 +530,7 @@ const localeMeta = {
 };
 
 function syncInternalLocaleLinks(locale) {
-  document.querySelectorAll('a[href^="archive.html"]').forEach(anchor => {
+  document.querySelectorAll('a[href^="archive.html"], a[href^="arcade.html"]').forEach(anchor => {
     const raw = anchor.getAttribute('href');
     if (!raw) return;
     const url = new URL(raw, location.href);
