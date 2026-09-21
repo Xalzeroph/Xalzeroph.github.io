@@ -232,25 +232,29 @@ h1 {
 .hero-focus span { color: var(--soft); padding: 0 .25em; }
 
 .hero-now {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  justify-items: start;
+  gap: 7px;
   margin-top: 24px;
+  width: min(100%, 660px);
 }
 .hero-now[hidden] { display: none; }
 .hero-now-index {
-  margin-right: 2px;
+  margin: 0 0 2px 1px;
   color: var(--soft);
   font: 750 .62rem/1 var(--sans);
   letter-spacing: .12em;
 }
 .hero-now-chip {
-  display: inline-flex;
+  width: min(100%, 620px);
+  min-height: 34px;
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr) auto;
   align-items: center;
-  gap: 7px;
-  min-height: 32px;
-  padding: 6px 9px;
+  gap: 10px;
+  padding: 7px 10px;
   border: 1px solid var(--line);
   border-bottom-color: var(--line-strong);
   border-radius: 7px;
@@ -279,6 +283,19 @@ h1 {
 .hero-now-chip time {
   color: var(--soft);
   font: 600 .58rem/1 var(--mono);
+  white-space: nowrap;
+}
+
+@media (max-width: 620px) {
+  .hero-now-chip {
+    width: 100%;
+    grid-template-columns: 82px minmax(0, 1fr);
+    row-gap: 5px;
+  }
+
+  .hero-now-chip time {
+    grid-column: 2;
+  }
 }
 
 .hero-links { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 32px; }
