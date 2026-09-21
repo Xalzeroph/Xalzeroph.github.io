@@ -2,7 +2,7 @@
 window.XALZEROPH_LIVE = Object.freeze({
   "version": 2,
   "sourceSchemaVersion": 2,
-  "snapshotHash": "62927eb87de0a7873556e5d10e5c3663165d6b3a93a75864df82c0a5d1df17b9",
+  "snapshotHash": "f19b7efcce77d46ddce0d722fba2317c31c665610d2590d44d275e9e348fda87",
   "source": {
     "repository": "Xalzeroph/Xalzeroph",
     "ref": "main",
@@ -21,7 +21,7 @@ window.XALZEROPH_LIVE = Object.freeze({
     "followers": 7,
     "following": 4,
     "publicRepos": 12,
-    "updatedAt": "2026-09-19T17:38:35Z",
+    "updatedAt": "2026-09-21T03:33:11Z",
     "social": [
       {
         "provider": "generic",
@@ -47,11 +47,11 @@ window.XALZEROPH_LIVE = Object.freeze({
   },
   "now": {
     "building": {
-      "repository": "Charterion",
-      "url": "https://github.com/Xalzeroph/Charterion",
-      "pushedAt": "2026-09-21T01:12:57Z",
-      "language": "TypeScript",
-      "stars": 3
+      "repository": "Noetrium",
+      "url": "https://github.com/Xalzeroph/Noetrium",
+      "pushedAt": "2026-09-21T04:19:52Z",
+      "language": "Python",
+      "stars": 2
     },
     "shipping": {
       "repository": "Charterion",
@@ -74,13 +74,13 @@ window.XALZEROPH_LIVE = Object.freeze({
     "checked": 10,
     "selected": [
       "Noetrium",
-      "Charterion",
-      "AnchorBell"
+      "AnchorBell",
+      "Charterion"
     ],
     "recent": [
-      "Charterion",
       "Noetrium",
       "AnchorBell",
+      "Charterion",
       "vehicle-window-restoration",
       "C-ACT",
       "math_modeling-agent"
@@ -92,31 +92,6 @@ window.XALZEROPH_LIVE = Object.freeze({
       "active30": 4
     },
     "source": [
-      {
-        "name": "Charterion",
-        "fullName": "Xalzeroph/Charterion",
-        "url": "https://github.com/Xalzeroph/Charterion",
-        "description": "Charterion: Multi-Agent Engineering Control Plane for ChatGPT Web Agents - orchestration, task dispatch, browser control, durable state, worktrees, evidence, review, recovery, and self-hosting.",
-        "topics": [
-          "agent-orchestration",
-          "ai-agents",
-          "browser-automation",
-          "chatgpt",
-          "chatgpt-web",
-          "control-plane",
-          "engineering",
-          "llm-agents",
-          "multi-agent",
-          "open-source"
-        ],
-        "language": "TypeScript",
-        "stars": 3,
-        "forks": 0,
-        "pushedAt": "2026-09-21T01:12:57Z",
-        "updatedAt": "2026-09-08T04:44:11Z",
-        "homepage": "",
-        "license": "Apache-2.0"
-      },
       {
         "name": "Noetrium",
         "fullName": "Xalzeroph/Noetrium",
@@ -143,8 +118,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "language": "Python",
         "stars": 2,
         "forks": 1,
-        "pushedAt": "2026-09-21T01:10:27Z",
-        "updatedAt": "2026-09-21T01:10:31Z",
+        "pushedAt": "2026-09-21T04:19:52Z",
+        "updatedAt": "2026-09-21T04:19:56Z",
         "homepage": "",
         "license": "Apache-2.0"
       },
@@ -174,8 +149,33 @@ window.XALZEROPH_LIVE = Object.freeze({
         "language": "Rust",
         "stars": 3,
         "forks": 0,
-        "pushedAt": "2026-09-20T21:50:16Z",
-        "updatedAt": "2026-09-20T21:39:46Z",
+        "pushedAt": "2026-09-21T03:05:43Z",
+        "updatedAt": "2026-09-21T03:05:47Z",
+        "homepage": "",
+        "license": "Apache-2.0"
+      },
+      {
+        "name": "Charterion",
+        "fullName": "Xalzeroph/Charterion",
+        "url": "https://github.com/Xalzeroph/Charterion",
+        "description": "Charterion: Multi-Agent Engineering Control Plane for ChatGPT Web Agents - orchestration, task dispatch, browser control, durable state, worktrees, evidence, review, recovery, and self-hosting.",
+        "topics": [
+          "agent-orchestration",
+          "ai-agents",
+          "browser-automation",
+          "chatgpt",
+          "chatgpt-web",
+          "control-plane",
+          "engineering",
+          "llm-agents",
+          "multi-agent",
+          "open-source"
+        ],
+        "language": "TypeScript",
+        "stars": 3,
+        "forks": 0,
+        "pushedAt": "2026-09-21T03:03:11Z",
+        "updatedAt": "2026-09-21T03:00:54Z",
         "homepage": "",
         "license": "Apache-2.0"
       },
@@ -228,7 +228,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "from": "2025-09-22T00:00:00.000Z",
       "to": "2026-09-21T23:59:59.000Z",
       "summary": {
-        "total": 4491,
+        "total": 4703,
         "activeDays": 48,
         "maxDay": 1225,
         "longestStreak": 16
@@ -251,7 +251,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/isaac-sim/IsaacLab",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 8177,
+          "stars": 8180,
           "commits": 0,
           "pullRequests": 5,
           "reviews": 0,
@@ -262,7 +262,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/huggingface/lerobot",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 27661,
+          "stars": 27665,
           "commits": 0,
           "pullRequests": 4,
           "reviews": 0,
@@ -273,7 +273,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/OpenHands/OpenHands",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 88655,
+          "stars": 88670,
           "commits": 0,
           "pullRequests": 2,
           "reviews": 0,
@@ -284,7 +284,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/PrismarineJS/mineflayer",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 7472,
+          "stars": 7474,
           "commits": 0,
           "pullRequests": 1,
           "reviews": 0,
@@ -314,42 +314,6 @@ window.XALZEROPH_LIVE = Object.freeze({
           "repository": "huggingface/lerobot",
           "repositoryUrl": "https://github.com/huggingface/lerobot",
           "owner": "huggingface"
-        },
-        {
-          "occurredAt": "2026-09-20T18:50:33Z",
-          "createdAt": "2026-09-19T11:24:24Z",
-          "url": "https://github.com/isaac-sim/IsaacLab/pull/7902",
-          "title": "fix(frame-transformer): keep duplicate implicit offsets distinct",
-          "number": 7902,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "isaac-sim/IsaacLab",
-          "repositoryUrl": "https://github.com/isaac-sim/IsaacLab",
-          "owner": "isaac-sim"
-        },
-        {
-          "occurredAt": "2026-09-20T18:33:16Z",
-          "createdAt": "2026-09-19T10:47:58Z",
-          "url": "https://github.com/isaac-sim/IsaacLab/pull/7898",
-          "title": "fix(camera): reject intrinsic matrix batch mismatches",
-          "number": 7898,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "isaac-sim/IsaacLab",
-          "repositoryUrl": "https://github.com/isaac-sim/IsaacLab",
-          "owner": "isaac-sim"
-        },
-        {
-          "occurredAt": "2026-09-20T18:27:15Z",
-          "createdAt": "2026-09-19T11:08:50Z",
-          "url": "https://github.com/isaac-sim/IsaacLab/pull/7900",
-          "title": "fix(newton): rebind gravity after hard reset",
-          "number": 7900,
-          "state": "CLOSED",
-          "mergedAt": "",
-          "repository": "isaac-sim/IsaacLab",
-          "repositoryUrl": "https://github.com/isaac-sim/IsaacLab",
-          "owner": "isaac-sim"
         }
       ]
     }
@@ -357,33 +321,33 @@ window.XALZEROPH_LIVE = Object.freeze({
   "languages": [
     {
       "name": "Python",
-      "bytes": 17514073,
-      "percent": 73.750393
+      "bytes": 17517530,
+      "percent": 73.677488
     },
     {
       "name": "Rust",
-      "bytes": 1815095,
-      "percent": 7.643223
+      "bytes": 1838956,
+      "percent": 7.734518
     },
     {
       "name": "HTML",
       "bytes": 1394987,
-      "percent": 5.874181
+      "percent": 5.867216
     },
     {
       "name": "Java",
       "bytes": 1372616,
-      "percent": 5.779979
+      "percent": 5.773125
     },
     {
       "name": "TypeScript",
       "bytes": 1210396,
-      "percent": 5.096883
+      "percent": 5.09084
     },
     {
       "name": "JavaScript",
       "bytes": 224889,
-      "percent": 0.94699
+      "percent": 0.945867
     }
   ],
   "researchSignals": [
@@ -392,7 +356,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 3.75,
       "repositoryCount": 3,
       "stars": 8,
-      "latest": 1789953177000,
+      "latest": 1789964392000,
       "repositories": [
         "AnchorBell",
         "Charterion",
@@ -418,7 +382,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 20.643856,
       "repositoryCount": 2,
       "stars": 6,
-      "latest": 1789953177000,
+      "latest": 1789959943000,
       "repositories": [
         "AnchorBell",
         "Charterion"
@@ -439,7 +403,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 20.321928,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789953177000,
+      "latest": 1789964392000,
       "repositories": [
         "Charterion",
         "Noetrium"
@@ -460,7 +424,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 20.321928,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789953177000,
+      "latest": 1789964392000,
       "repositories": [
         "Charterion",
         "Noetrium"
@@ -481,7 +445,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 20.321928,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789953177000,
+      "latest": 1789964392000,
       "repositories": [
         "Charterion",
         "Noetrium"
@@ -502,7 +466,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 20.321928,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789953027000,
+      "latest": 1789964392000,
       "repositories": [
         "AnchorBell",
         "Noetrium"
@@ -523,7 +487,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 11.25,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789953027000,
+      "latest": 1789964392000,
       "repositories": [
         "AnchorBell",
         "Noetrium"
@@ -544,7 +508,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 2.5,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789953177000,
+      "latest": 1789964392000,
       "repositories": [
         "Charterion",
         "Noetrium"
@@ -565,7 +529,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 2.5,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789953177000,
+      "latest": 1789964392000,
       "repositories": [
         "Charterion",
         "Noetrium"
