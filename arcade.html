@@ -13,7 +13,7 @@
       const savedTheme = localStorage.getItem('theme');
       const dark = matchMedia('(prefers-color-scheme: dark)').matches;
       document.documentElement.dataset.theme = savedTheme || (dark ? 'dark' : 'light');
-      document.documentElement.dataset.lang = localStorage.getItem('lang') || 'en';
+      const requested = new URLSearchParams(location.search).get('lang');\n      document.documentElement.dataset.lang = requested === 'zh' || requested === 'en' ? requested : (localStorage.getItem('lang') || 'en');
     } catch (_) {}
   </script>
   <link rel="stylesheet" href="arcade.css">
