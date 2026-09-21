@@ -19,7 +19,10 @@ const data = context.window.XALZEROPH_DATA;
 if (!live || typeof live !== 'object') {
   fail('profile-live.js did not expose window.XALZEROPH_LIVE');
 } else {
-  if (live.version !== 1) fail('profile-live.js version must be 1');
+  if (live.version !== 2) fail('profile-live.js version must be 2');
+  if (live.canonicalSchemaVersion !== 2) {
+    fail('profile-live.js canonicalSchemaVersion must be 2');
+  }
   if (!/^[a-f0-9]{64}$/.test(String(live.snapshotHash || ''))) {
     fail('profile-live.js snapshotHash must be SHA-256');
   }
@@ -34,6 +37,19 @@ if (!live || typeof live !== 'object') {
     }
   }
   if (!Array.isArray(live.publications)) fail('profile-live.js publications must be an array');
+  if (!live.now || typeof live.now !== 'object') {
+    fail('profile-live.js canonical now state is required');
+  } else {
+    for (const [lane, item] of Object.entries(live.now)) {
+      if (item == null) continue;
+      if (!String(item.repository || '').trim()) {
+        fail('profile-live.js now.' + lane + '.repository is required');
+      }
+      if (!String(item.url || '').startsWith('https://github.com/')) {
+        fail('profile-live.js now.' + lane + '.url must be a GitHub URL');
+      }
+    }
+  }
 }
 
 if (!data || typeof data !== 'object') {
@@ -160,6 +176,7 @@ for (const project of (data.projects || []).filter(project => project.featured))
 }
 
 if (!index.includes('id="researchAxes"')) fail('index.html missing #researchAxes host');
+if (!index.includes('id="liveNow"')) fail('index.html missing #liveNow canonical workbench host');
 if (!index.includes('id="researchDomains"')) fail('index.html missing #researchDomains host');
 if (!archive.includes('id="archiveDomains"')) fail('archive.html missing #archiveDomains host');
 if (!archive.includes('id="archiveRepositories"')) fail('archive.html missing #archiveRepositories host');
@@ -181,6 +198,11 @@ for (const phrase of forbiddenIdentityPhrases) {
 }
 
 if (!script.includes('renderResearchAxes')) fail('homepage research-axis renderer missing');
+if (!script.includes('function renderLiveNow')) fail('homepage canonical NOW renderer missing');
+if (!script.includes('liveData.now || {}')) fail('homepage NOW renderer must consume canonical liveData.now');
+if (!script.includes("className = 'project-live-meta'")) {
+  fail('homepage featured-project live metadata renderer missing');
+}
 if (!script.includes('renderResearchDomains')) fail('homepage research-domain renderer missing');
 if (!archiveScript.includes('renderDomains')) fail('archive research-domain renderer missing');
 if (!archiveScript.includes('renderLiveRepositories')) fail('archive live-repository renderer missing');
@@ -362,6 +384,15 @@ if (/PROFILE_SOURCE_(?:OWNER|REPO):\s*Xalzeroph/.test(profileSyncWorkflow)) {
 }
 if (!profileSyncScript.includes('currentHash === source.snapshotHash')) {
   fail('profile live sync must retain snapshot-hash no-op behavior');
+}
+if (!profileSyncScript.includes('SOURCE_SCHEMA_VERSION = 2')) {
+  fail('profile live sync must require canonical source schema v2');
+}
+if (!profileSyncScript.includes('LIVE_SCHEMA_VERSION = 2')) {
+  fail('profile live sync must emit live schema v2');
+}
+if (!profileSyncScript.includes('now: source.now')) {
+  fail('profile live sync must carry canonical NOW state');
 }
 if (!profileSyncScript.includes('response.status === 403 || response.status === 404')) {
   fail('profile live sync must retain public fallback for cross-repo token scope');
