@@ -1,7 +1,8 @@
 // Generated from Xalzeroph/Xalzeroph profile-data.json. Do not edit by hand.
 window.XALZEROPH_LIVE = Object.freeze({
-  "version": 1,
-  "snapshotHash": "0dbbc6301e8d824d1f56d67ca93da884b38efba9b6c52bcad230a307034a5c2a",
+  "version": 2,
+  "canonicalSchemaVersion": 2,
+  "snapshotHash": "8b8e9a5b05fe392048330c3020343d5e4d7c714cf83f00a0c71d095d464656ff",
   "source": {
     "repository": "Xalzeroph/Xalzeroph",
     "ref": "main",
@@ -42,6 +43,31 @@ window.XALZEROPH_LIVE = Object.freeze({
     "orcid": {
       "id": "0009-0000-1782-2981",
       "url": "https://orcid.org/0009-0000-1782-2981"
+    }
+  },
+  "now": {
+    "building": {
+      "repository": "Noetrium",
+      "url": "https://github.com/Xalzeroph/Noetrium",
+      "pushedAt": "2026-09-21T00:08:36Z",
+      "language": "Python",
+      "stars": 2
+    },
+    "shipping": {
+      "repository": "Charterion",
+      "tag": "v0.5.0",
+      "name": "Charterion v0.5.0",
+      "url": "https://github.com/Xalzeroph/Charterion/releases/tag/v0.5.0",
+      "publishedAt": "2026-08-31T12:07:20Z",
+      "prerelease": false
+    },
+    "contributing": {
+      "repository": "huggingface/lerobot",
+      "number": 4683,
+      "title": "fix(record): persist action returned by robot",
+      "url": "https://github.com/huggingface/lerobot/pull/4683",
+      "occurredAt": "2026-09-20T23:38:48Z",
+      "state": "OPEN"
     }
   },
   "repositories": {
@@ -92,8 +118,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "language": "Python",
         "stars": 2,
         "forks": 1,
-        "pushedAt": "2026-09-20T22:15:50Z",
-        "updatedAt": "2026-09-20T22:15:54Z",
+        "pushedAt": "2026-09-21T00:08:36Z",
+        "updatedAt": "2026-09-21T00:08:40Z",
         "homepage": "",
         "license": "Apache-2.0"
       },
@@ -199,18 +225,18 @@ window.XALZEROPH_LIVE = Object.freeze({
   },
   "contributions": {
     "current": {
-      "from": "2025-09-21T00:00:00.000Z",
-      "to": "2026-09-20T23:59:59.000Z",
+      "from": "2025-09-22T00:00:00.000Z",
+      "to": "2026-09-21T23:59:59.000Z",
       "summary": {
-        "total": 4148,
-        "activeDays": 47,
+        "total": 4485,
+        "activeDays": 48,
         "maxDay": 1225,
         "longestStreak": 16
       }
     },
     "previous": {
-      "from": "2024-09-21T00:00:00.000Z",
-      "to": "2025-09-20T23:59:59.999Z",
+      "from": "2024-09-22T00:00:00.000Z",
+      "to": "2025-09-21T23:59:59.999Z",
       "summary": {
         "total": 1,
         "activeDays": 1,
@@ -225,7 +251,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/isaac-sim/IsaacLab",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 8176,
+          "stars": 8177,
           "commits": 0,
           "pullRequests": 5,
           "reviews": 0,
@@ -236,7 +262,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/huggingface/lerobot",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 27659,
+          "stars": 27660,
           "commits": 0,
           "pullRequests": 4,
           "reviews": 0,
@@ -247,7 +273,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/OpenHands/OpenHands",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 88645,
+          "stars": 88654,
           "commits": 0,
           "pullRequests": 2,
           "reviews": 0,
@@ -277,6 +303,18 @@ window.XALZEROPH_LIVE = Object.freeze({
         }
       ],
       "recentPullRequests": [
+        {
+          "occurredAt": "2026-09-20T23:38:48Z",
+          "createdAt": "2026-09-19T10:48:45Z",
+          "url": "https://github.com/huggingface/lerobot/pull/4683",
+          "title": "fix(record): persist action returned by robot",
+          "number": 4683,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "huggingface/lerobot",
+          "repositoryUrl": "https://github.com/huggingface/lerobot",
+          "owner": "huggingface"
+        },
         {
           "occurredAt": "2026-09-20T18:50:33Z",
           "createdAt": "2026-09-19T11:24:24Z",
@@ -312,18 +350,6 @@ window.XALZEROPH_LIVE = Object.freeze({
           "repository": "isaac-sim/IsaacLab",
           "repositoryUrl": "https://github.com/isaac-sim/IsaacLab",
           "owner": "isaac-sim"
-        },
-        {
-          "occurredAt": "2026-09-20T14:50:49Z",
-          "createdAt": "2026-09-19T10:48:45Z",
-          "url": "https://github.com/huggingface/lerobot/pull/4683",
-          "title": "fix(record): persist action returned by robot",
-          "number": 4683,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "huggingface/lerobot",
-          "repositoryUrl": "https://github.com/huggingface/lerobot",
-          "owner": "huggingface"
         }
       ]
     }
@@ -332,32 +358,32 @@ window.XALZEROPH_LIVE = Object.freeze({
     {
       "name": "Python",
       "bytes": 17512156,
-      "percent": 73.749131
+      "percent": 73.748274
     },
     {
       "name": "Rust",
       "bytes": 1815095,
-      "percent": 7.643929
+      "percent": 7.64384
     },
     {
       "name": "HTML",
       "bytes": 1394987,
-      "percent": 5.874724
+      "percent": 5.874655
     },
     {
       "name": "Java",
       "bytes": 1372616,
-      "percent": 5.780513
+      "percent": 5.780445
     },
     {
       "name": "TypeScript",
       "bytes": 1210396,
-      "percent": 5.097354
+      "percent": 5.097294
     },
     {
       "name": "JavaScript",
       "bytes": 224889,
-      "percent": 0.947077
+      "percent": 0.947066
     }
   ],
   "researchSignals": [
@@ -366,7 +392,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 3.75,
       "repositoryCount": 3,
       "stars": 8,
-      "latest": 1789942550000,
+      "latest": 1789949316000,
       "repositories": [
         "AnchorBell",
         "Charterion",
@@ -413,7 +439,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 20.321928,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789942550000,
+      "latest": 1789949316000,
       "repositories": [
         "Charterion",
         "Noetrium"
@@ -434,7 +460,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 20.321928,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789942550000,
+      "latest": 1789949316000,
       "repositories": [
         "Charterion",
         "Noetrium"
@@ -455,7 +481,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 20.321928,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789942550000,
+      "latest": 1789949316000,
       "repositories": [
         "Charterion",
         "Noetrium"
@@ -476,7 +502,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 20.321928,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789942550000,
+      "latest": 1789949316000,
       "repositories": [
         "AnchorBell",
         "Noetrium"
@@ -497,7 +523,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 11.25,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789942550000,
+      "latest": 1789949316000,
       "repositories": [
         "AnchorBell",
         "Noetrium"
@@ -518,7 +544,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 2.5,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789942550000,
+      "latest": 1789949316000,
       "repositories": [
         "Charterion",
         "Noetrium"
@@ -539,7 +565,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 2.5,
       "repositoryCount": 2,
       "stars": 5,
-      "latest": 1789942550000,
+      "latest": 1789949316000,
       "repositories": [
         "Charterion",
         "Noetrium"
