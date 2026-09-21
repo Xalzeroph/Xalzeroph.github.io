@@ -1,6 +1,8 @@
 import fs from 'node:fs/promises';
 
 const OUTPUT = new URL('../profile-live.js', import.meta.url);
+const LIVE_SCHEMA_VERSION = 2;
+const SOURCE_SCHEMA_VERSION = 2;
 const owner =
   process.env.PROFILE_SOURCE_OWNER ||
   process.env.GITHUB_REPOSITORY_OWNER ||
@@ -49,8 +51,19 @@ const source = JSON.parse(
   Buffer.from(String(payload.content).replace(/\s+/g, ''), 'base64').toString('utf8')
 );
 
+if (Number(source.schemaVersion || 0) !== SOURCE_SCHEMA_VERSION) {
+  throw new Error(
+    'Profile authority schemaVersion must be ' +
+    SOURCE_SCHEMA_VERSION +
+    ', got ' +
+    String(source.schemaVersion || 0)
+  );
+}
 if (!/^[a-f0-9]{64}$/.test(String(source.snapshotHash || ''))) {
   throw new Error('Profile authority snapshotHash is missing or invalid.');
+}
+if (!source.now || typeof source.now !== 'object') {
+  throw new Error('Profile authority now state is missing.');
 }
 if (!source.identity?.login) throw new Error('Profile authority identity.login is missing.');
 if (!Array.isArray(source.repositories?.source)) {
@@ -58,12 +71,23 @@ if (!Array.isArray(source.repositories?.source)) {
 }
 
 let currentHash = '';
+let currentVersion = 0;
+let currentCanonicalSchema = 0;
 try {
   const current = await fs.readFile(OUTPUT, 'utf8');
   currentHash = current.match(/"snapshotHash":\s*"([a-f0-9]{64})"/)?.[1] || '';
+  currentVersion = Number(current.match(/"version":\s*(\d+)/)?.[1] || 0);
+  currentCanonicalSchema = Number(
+    current.match(/"canonicalSchemaVersion":\s*(\d+)/)?.[1] || 0
+  );
 } catch {}
 
-if (!force && currentHash === source.snapshotHash) {
+if (
+  !force &&
+  currentHash === source.snapshotHash &&
+  currentVersion === LIVE_SCHEMA_VERSION &&
+  currentCanonicalSchema === SOURCE_SCHEMA_VERSION
+) {
   console.log(JSON.stringify({
     changed: false,
     snapshotHash: source.snapshotHash,
@@ -73,7 +97,8 @@ if (!force && currentHash === source.snapshotHash) {
 }
 
 const live = {
-  version: 1,
+  version: LIVE_SCHEMA_VERSION,
+  canonicalSchemaVersion: source.schemaVersion,
   snapshotHash: source.snapshotHash,
   source: {
     repository: owner + '/' + repo,
@@ -81,6 +106,7 @@ const live = {
     path: 'profile-data.json'
   },
   identity: source.identity,
+  now: source.now,
   repositories: {
     checked: Number(source.repositories?.checked || 0),
     selected: Array.isArray(source.repositories?.selected) ? source.repositories.selected : [],
