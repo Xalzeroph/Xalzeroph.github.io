@@ -18,6 +18,33 @@
   const touchButtons = [...document.querySelectorAll('[data-dir]')];
   const W = canvas.width;
   const H = canvas.height;
+  const live = window.XALZEROPH_LIVE || {};
+  const liveRepos = Array.isArray(live.repositories?.source) ? live.repositories.source : [];
+  const liveSignals = Array.isArray(live.researchSignals) ? live.researchSignals : [];
+  const liveLanguages = Array.isArray(live.languages) ? live.languages : [];
+  const liveContribution = live.contributions?.current?.summary || {};
+  const snapshotHash = String(live.snapshotHash || 'xalzeroph-arcade');
+  const liveSourceEl = document.getElementById('liveSource');
+
+  const hashNumber = value => {
+    let h = 2166136261;
+    for (const ch of String(value)) {
+      h ^= ch.charCodeAt(0);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  };
+  const makeRng = salt => {
+    let state = hashNumber(snapshotHash + ':' + salt) || 1;
+    return () => {
+      state += 0x6D2B79F5;
+      let t = state;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  };
+  const stableNoise = (x, y, salt = '') => hashNumber(snapshotHash + ':' + salt + ':' + x + ':' + y) / 4294967295;
 
   let gameName = 'snake';
   let game = null;
@@ -117,13 +144,16 @@
       this.cols = 36; this.rows = 22; this.cell = 25;
       this.snake = [{x:18,y:11},{x:17,y:11},{x:16,y:11},{x:15,y:11}];
       this.dir = {x:1,y:0}; this.next = {x:1,y:0};
-      this.food = this.spawn(); this.acc = 0; this.interval = 105; this.score = 0; this.dead = false;
+      this.random = makeRng('snake');
+      this.foodIndex = 0;
+      const streak = Number(liveContribution.longestStreak || 0);
+      this.food = this.spawn(); this.acc = 0; this.interval = Math.max(72, 118 - Math.min(42, streak * 2)); this.score = 0; this.dead = false;
       setScore(0); hideOverlay();
     }
     spawn() {
       let point;
       do {
-        point = {x:Math.floor(Math.random()*this.cols), y:Math.floor(Math.random()*this.rows)};
+        point = {x:Math.floor(this.random()*this.cols), y:Math.floor(this.random()*this.rows)};
       } while (this.snake && this.snake.some(s => s.x === point.x && s.y === point.y));
       return point;
     }
@@ -154,6 +184,7 @@
         this.snake.unshift(head);
         if (head.x === this.food.x && head.y === this.food.y) {
           this.score += 1; setScore(this.score);
+          this.foodIndex += 1;
           this.food = this.spawn();
           this.interval = Math.max(58, this.interval - 1.7);
         } else {
@@ -166,10 +197,12 @@
       const p = colors();
       for (let x=0; x<this.cols; x++) {
         for (let y=0; y<this.rows; y++) {
-          const seed = (x*11 + y*17) % 29;
-          if (seed < 4) {
-            ctx.globalAlpha = seed === 0 ? .16 : .48;
-            ctx.fillStyle = seed === 0 ? p.green : p.ghost;
+          const density = Math.min(.34, Math.max(.045, Number(liveContribution.activeDays || 1) / 365));
+          const signal = stableNoise(x,y,'contrib');
+          if (signal < density) {
+            const active = signal < density * .24;
+            ctx.globalAlpha = active ? .2 : .48;
+            ctx.fillStyle = active ? p.green : p.ghost;
             ctx.fillRect(x*this.cell+7, y*this.cell+7, 11, 11);
           }
         }
@@ -186,8 +219,9 @@
         ctx.fillRect(segment.x*this.cell+inset, segment.y*this.cell+inset, this.cell-inset*2, this.cell-inset*2);
       });
       ctx.globalAlpha = 1;
-      label('CONTRIBUTION GRID / PLAY MODE',14,H-14);
-      label('CONTRIBUTIONS = FOOD',W-14,H-14,'right');
+      const foodRepo = liveRepos.length ? liveRepos[this.foodIndex % liveRepos.length].name : 'GITHUB';
+      label('CONTRIBUTION GRID · ' + String(liveContribution.total || 0) + ' / 365D',14,H-14);
+      label('FOOD · ' + foodRepo,W-14,H-14,'right');
     }
   }
 
@@ -198,11 +232,14 @@
       this.ball={x:W/2,y:H-72,r:7,vx:240,vy:-260};
       this.bricks=[]; this.score=0; this.dead=false;
       const palette=['blue','violet','teal','gold','cyan'];
-      for(let row=0;row<5;row++) {
-        for(let col=0;col<10;col++) {
-          this.bricks.push({x:34+col*84,y:64+row*36,w:72,h:20,alive:true,color:palette[row]});
+      const rows=(liveSignals.length ? liveSignals.slice(0,5) : [{slug:'model'},{slug:'signal'},{slug:'system'},{slug:'evidence'},{slug:'reality'}]);
+      this.rowLabels=rows.map(item=>String(item.slug || 'signal').toUpperCase());
+      rows.forEach((signal,row)=>{
+        const strength=Math.max(4,Math.min(10,Math.round(Number(signal.repositoryCount || 1) * 2 + Number(signal.score || 0) / 8)));
+        for(let col=0;col<strength;col++) {
+          this.bricks.push({x:34+col*84,y:64+row*36,w:72,h:20,alive:true,color:palette[row%palette.length],signal:signal.slug||''});
         }
-      }
+      });
       setScore(0); hideOverlay();
     }
     key() {}
@@ -241,6 +278,8 @@
         if(!brick.alive)return;
         ctx.fillStyle=p[brick.color];ctx.globalAlpha=.74;ctx.fillRect(brick.x,brick.y,brick.w,brick.h);
       });
+      ctx.globalAlpha=.72;ctx.fillStyle=p.soft;ctx.font='600 8px ui-monospace, monospace';ctx.textAlign='right';
+      (this.rowLabels||[]).forEach((name,row)=>ctx.fillText(name,W-12,78+row*36));
       ctx.globalAlpha=1;
       ctx.fillStyle=p.ink;ctx.fillRect(this.paddle.x,this.paddle.y,this.paddle.w,this.paddle.h);
       ctx.fillStyle=p.cyan;ctx.beginPath();ctx.arc(this.ball.x,this.ball.y,this.ball.r,0,Math.PI*2);ctx.fill();
@@ -266,7 +305,10 @@
       if(this.spawnAcc>.48){
         this.spawnAcc=0;
         const names=['blue','violet','teal','gold','cyan'];
-        this.objects.push({a:Math.random()*Math.PI*2,r:420,s:90+Math.random()*75,size:5+Math.random()*7,c:names[Math.floor(Math.random()*names.length)]});
+        this.random=this.random||makeRng('orbit');
+        const language=liveLanguages.length ? liveLanguages[this.objects.length % liveLanguages.length] : {name:'signal',percent:10};
+        const weight=Math.max(0,Number(language.percent || 0));
+        this.objects.push({a:this.random()*Math.PI*2,r:420,s:90+this.random()*75,size:5+Math.min(10,Math.sqrt(weight)*1.4),c:names[this.objects.length%names.length],label:String(language.name||'signal').slice(0,10)});
       }
       const cx=W/2,cy=H/2;
       const px=cx+Math.cos(this.angle)*this.radius,py=cy+Math.sin(this.angle)*this.radius;
@@ -293,7 +335,9 @@
       ctx.beginPath();ctx.moveTo(0,-250);ctx.lineTo(0,250);ctx.stroke();
       ctx.restore();
       this.objects.forEach(o=>{
-        ctx.fillStyle=p[o.c];ctx.beginPath();ctx.arc(cx+Math.cos(o.a)*o.r,cy+Math.sin(o.a)*o.r,o.size,0,Math.PI*2);ctx.fill();
+        const ox=cx+Math.cos(o.a)*o.r,oy=cy+Math.sin(o.a)*o.r;
+        ctx.fillStyle=p[o.c];ctx.beginPath();ctx.arc(ox,oy,o.size,0,Math.PI*2);ctx.fill();
+        ctx.fillStyle=p.soft;ctx.font='600 8px ui-monospace, monospace';ctx.textAlign='left';ctx.fillText(o.label||'',ox+o.size+4,oy+3);
       });
       const px=cx+Math.cos(this.angle)*this.radius,py=cy+Math.sin(this.angle)*this.radius;
       ctx.fillStyle=p.ink;ctx.beginPath();ctx.arc(px,py,9,0,Math.PI*2);ctx.fill();
@@ -306,8 +350,14 @@
   class Memory {
     constructor() { this.reset(); }
     reset() {
-      const values=['X','0','ℵ₀','∞','λ','∑','∇','π'];
-      this.cards=[...values,...values].sort(()=>Math.random()-.5).map((v,i)=>({v,open:false,done:false,i}));
+      const repoTokens=liveRepos.slice(0,4).map(repo=>String(repo.name||'').slice(0,3).toUpperCase());
+      const languageTokens=liveLanguages.slice(0,2).map(item=>String(item.name||'').slice(0,3).toUpperCase());
+      const signalTokens=liveSignals.slice(0,2).map(item=>String(item.slug||'').slice(0,3).toUpperCase());
+      const values=[...repoTokens,...languageTokens,...signalTokens,'X','∞'].filter(Boolean).slice(0,8);
+      while(values.length<8) values.push(['0','ℵ₀','λ','∑','∇','π','μ','Δ'][values.length]);
+      const rng=makeRng('memory');
+      const deck=[...values,...values].map((v,i)=>({v,i,sort:rng()})).sort((a,b)=>a.sort-b.sort);
+      this.cards=deck.map(({v},i)=>({v,open:false,done:false,i}));
       this.first=null;this.second=null;this.lock=0;this.score=0;this.moves=0;this.selected=0;this.dead=false;
       setScore(0);hideOverlay();
     }
@@ -499,6 +549,11 @@
     requestAnimationFrame(loop);
   };
 
+  if(liveSourceEl){
+    const repos=Number(live.repositories?.totals?.repos || liveRepos.length || 0);
+    const total=Number(liveContribution.total || 0);
+    liveSourceEl.textContent=(language()==='zh'?'实时数据':'LIVE DATA')+' · '+repos+' repos · '+total+' contributions · '+snapshotHash.slice(0,8);
+  }
   updateLanguage();
   selectGame('snake');
   requestAnimationFrame(loop);
