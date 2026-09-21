@@ -165,6 +165,9 @@ for (const [i, project] of (data.projects || []).entries()) {
 
 const index = read('index.html');
 const archive = read('archive.html');
+const arcade = read('arcade.html');
+const arcadeCss = read('arcade.css');
+const arcadeScript = read('arcade.js');
 const script = read('script.js');
 const archiveScript = read('archive.js');
 const localeScript = read('locale.js');
@@ -267,6 +270,7 @@ const parseOnly = (source, label) => {
 
 parseOnly(script, 'script.js');
 parseOnly(archiveScript, 'archive.js');
+parseOnly(arcadeScript, 'arcade.js');
 parseOnly(localeScript, 'locale.js');
 parseOnly(profileLiveScript, 'profile-live.js');
 
@@ -291,6 +295,7 @@ const checkBalancedBraces = (source, label) => {
 
 checkBalancedBraces(styles, 'styles.css');
 checkBalancedBraces(archiveCss, 'archive.css');
+checkBalancedBraces(arcadeCss, 'arcade.css');
 
 const forbiddenLegacyCss = [
   '.research-card',
@@ -328,6 +333,22 @@ const checkHtmlStructure = (source, label) => {
 
 checkHtmlStructure(index, 'index.html');
 checkHtmlStructure(archive, 'archive.html');
+checkHtmlStructure(arcade, 'arcade.html');
+
+for (const token of [
+  'id="gameCanvas"',
+  'data-game="snake"',
+  'data-game="breakout"',
+  'data-game="orbit"',
+  'data-game="memory"',
+  'src="arcade.js"',
+  'href="arcade.css"'
+]) {
+  if (!arcade.includes(token)) fail('arcade.html missing required token: ' + token);
+}
+if (!index.includes('href="arcade.html"')) fail('homepage navigation missing Profile Arcade link');
+if (!sitemap.includes('https://xalzeroph.github.io/arcade.html')) fail('sitemap missing Profile Arcade');
+
 
 if (!index.includes('id="projectDomainMap"')) fail('index.html missing #projectDomainMap host');
 if (!script.includes('renderProjectDomainMap')) fail('homepage project-domain-map renderer missing');
