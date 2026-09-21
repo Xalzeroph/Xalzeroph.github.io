@@ -2,6 +2,7 @@ const root = document.documentElement;
 const siteData = window.XALZEROPH_DATA || {};
 const liveData = window.XALZEROPH_LIVE || {};
 const liveIdentity = liveData.identity || {};
+const liveNow = liveData.now || {};
 const liveRepositories = new Map(
   (Array.isArray(liveData.repositories?.source) ? liveData.repositories.source : [])
     .map(repo => [String(repo.name || '').toLowerCase(), repo])
@@ -570,6 +571,7 @@ function applyLanguage(lang) {
   });
 
   syncProfileLinks(zh ? 'zh' : 'en');
+  renderLiveNow(zh ? 'zh' : 'en');
 
   const railLabels = zh
     ? { top: '首页', research: '研究', work: '作品', method: '方法', about: '关于' }
@@ -715,6 +717,80 @@ function renderProjectDomainMap(lang) {
 
   viewport.appendChild(body);
   rootEl.appendChild(viewport);
+}
+
+function renderLiveNow(lang) {
+  const rootEl = document.querySelector('#heroNow');
+  if (!rootEl) return;
+
+  const zh = lang === 'zh';
+  const lanes = [
+    {
+      key: 'building',
+      label: zh ? '构建' : 'BUILDING',
+      item: liveNow.building,
+      value: item => item.repository || '',
+      date: item => item.pushedAt || ''
+    },
+    {
+      key: 'shipping',
+      label: zh ? '发布' : 'SHIPPING',
+      item: liveNow.shipping,
+      value: item => [item.repository, item.tag || item.name].filter(Boolean).join(' · '),
+      date: item => item.publishedAt || ''
+    },
+    {
+      key: 'contributing',
+      label: zh ? '协作' : 'CONTRIBUTING',
+      item: liveNow.contributing,
+      value: item => item.repository + (item.number ? ' #' + item.number : ''),
+      date: item => item.occurredAt || ''
+    }
+  ].filter(lane => lane.item?.url && lane.value(lane.item));
+
+  if (!lanes.length) {
+    rootEl.hidden = true;
+    rootEl.replaceChildren();
+    return;
+  }
+
+  const index = document.createElement('span');
+  index.className = 'hero-now-index';
+  index.textContent = zh ? 'NOW / 当前' : 'NOW';
+
+  const nodes = lanes.map(lane => {
+    const item = lane.item;
+    const anchor = document.createElement('a');
+    anchor.className = 'hero-now-chip';
+    anchor.href = item.url;
+    anchor.dataset.nowLane = lane.key;
+
+    const kicker = document.createElement('span');
+    kicker.className = 'hero-now-kicker';
+    kicker.textContent = lane.label;
+
+    const value = document.createElement('b');
+    value.textContent = lane.value(item);
+
+    anchor.append(kicker, value);
+
+    const rawDate = lane.date(item);
+    if (rawDate) {
+      const time = document.createElement('time');
+      time.dateTime = rawDate;
+      time.textContent = String(rawDate).slice(0, 10);
+      anchor.appendChild(time);
+    }
+
+    return anchor;
+  });
+
+  rootEl.replaceChildren(index, ...nodes);
+  rootEl.hidden = false;
+  rootEl.setAttribute(
+    'aria-label',
+    zh ? '当前工作台：构建、发布与开源协作' : 'Live workbench: building, shipping, and open-source contribution'
+  );
 }
 
 function syncProfileLinks(lang) {

@@ -95,7 +95,12 @@ for (const test of cases) {
     liveSnapshotHash: String(window.XALZEROPH_LIVE?.snapshotHash || ''),
     liveRepositoryCount: Array.isArray(window.XALZEROPH_LIVE?.repositories?.source)
       ? window.XALZEROPH_LIVE.repositories.source.length
-      : -1
+      : -1,
+    liveNowCount: ['building','shipping','contributing']
+      .filter(lane => window.XALZEROPH_LIVE?.now?.[lane]?.url).length,
+    liveNowUrls: ['building','shipping','contributing']
+      .map(lane => window.XALZEROPH_LIVE?.now?.[lane]?.url || '')
+      .filter(Boolean)
   }));
 
   const overflow = metrics.scrollWidth - metrics.clientWidth;
@@ -119,6 +124,11 @@ for (const test of cases) {
     assertions.axes = await page.locator('#researchAxes .research-axis').count();
     assertions.domains = await page.locator('#researchDomains .domain').count();
     assertions.projectRows = await page.locator('#projectDomainMap .project-domain-map-row').count();
+    assertions.nowChips = await page.locator('#heroNow .hero-now-chip').count();
+    assertions.nowUrls = await page.locator('#heroNow .hero-now-chip').evaluateAll(nodes =>
+      nodes.map(node => node.href)
+    );
+    assertions.nowText = await page.locator('#heroNow').textContent();
     assertions.skipLink = await page.locator('.skip-link').evaluate(el => {
       const rect = el.getBoundingClientRect();
       return {
@@ -174,6 +184,10 @@ for (const test of cases) {
       assertions.axes < 1 ||
       assertions.domains < 1 ||
       assertions.projectRows < 1 ||
+      assertions.nowChips !== metrics.liveNowCount ||
+      metrics.liveNowUrls.some(url => !assertions.nowUrls.includes(url)) ||
+      (metrics.liveNowCount > 0 && expectedLang === 'en' && !assertions.nowText.includes('BUILDING')) ||
+      (metrics.liveNowCount > 0 && expectedLang === 'zh' && !assertions.nowText.includes('构建')) ||
       !assertions.wordmarkVisual ||
       assertions.wordmarkVisual.width < 180 ||
       assertions.wordmarkVisual.height < 40 ||
