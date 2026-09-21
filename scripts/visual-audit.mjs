@@ -95,7 +95,10 @@ for (const test of cases) {
     liveSnapshotHash: String(window.XALZEROPH_LIVE?.snapshotHash || ''),
     liveRepositoryCount: Array.isArray(window.XALZEROPH_LIVE?.repositories?.source)
       ? window.XALZEROPH_LIVE.repositories.source.length
-      : -1
+      : -1,
+    liveVersion: Number(window.XALZEROPH_LIVE?.version || 0),
+    canonicalSchemaVersion: Number(window.XALZEROPH_LIVE?.canonicalSchemaVersion || 0),
+    canonicalNowCount: Object.values(window.XALZEROPH_LIVE?.now || {}).filter(Boolean).length
   }));
 
   const overflow = metrics.scrollWidth - metrics.clientWidth;
@@ -119,6 +122,8 @@ for (const test of cases) {
     assertions.axes = await page.locator('#researchAxes .research-axis').count();
     assertions.domains = await page.locator('#researchDomains .domain').count();
     assertions.projectRows = await page.locator('#projectDomainMap .project-domain-map-row').count();
+    assertions.liveNowItems = await page.locator('#liveNow .live-now-item').count();
+    assertions.projectLiveMeta = await page.locator('.project .project-live-meta:not([hidden])').count();
     assertions.skipLink = await page.locator('.skip-link').evaluate(el => {
       const rect = el.getBoundingClientRect();
       return {
@@ -166,6 +171,8 @@ for (const test of cases) {
   const structuralFailure =
     metrics.lang !== expectedLang ||
     !metrics.liveDataLoaded ||
+    metrics.liveVersion !== 2 ||
+    metrics.canonicalSchemaVersion !== 2 ||
     metrics.liveRepositoryCount < 0 ||
     overflow > 1 ||
     consoleErrors.length > 0 ||
@@ -174,6 +181,8 @@ for (const test of cases) {
       assertions.axes < 1 ||
       assertions.domains < 1 ||
       assertions.projectRows < 1 ||
+      assertions.liveNowItems !== metrics.canonicalNowCount ||
+      assertions.projectLiveMeta < 3 ||
       !assertions.wordmarkVisual ||
       assertions.wordmarkVisual.width < 180 ||
       assertions.wordmarkVisual.height < 40 ||
