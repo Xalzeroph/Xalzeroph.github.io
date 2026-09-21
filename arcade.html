@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Xalzeroph Profile Arcade — interactive profile experiments.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://xalzeroph.github.io/arcade.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>Profile Arcade — Xalzeroph</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('theme');
+      const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = savedTheme || (dark ? 'dark' : 'light');
+      document.documentElement.dataset.lang = localStorage.getItem('lang') || 'en';
+    } catch (_) {}
+  </script>
+  <link rel="stylesheet" href="arcade.css">
+  <script defer src="arcade.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#arcadeMain">Skip to games</a>
+  <header class="arcade-header">
+    <a class="wordmark" href="./">Xalzeroph</a>
+    <nav aria-label="Arcade navigation">
+      <a href="./" data-en="Home" data-zh="主页">Home</a>
+      <a href="archive.html" data-en="Archive" data-zh="档案">Archive</a>
+      <a class="active" href="arcade.html" aria-current="page" data-en="Arcade" data-zh="游乐场">Arcade</a>
+    </nav>
+    <div class="header-actions">
+      <button id="langToggle" type="button" aria-label="Switch language">中 / EN</button>
+      <button id="themeToggle" type="button" aria-label="Toggle theme">◐</button>
+    </div>
+  </header>
+
+  <main id="arcadeMain">
+    <section class="arcade-hero">
+      <div>
+        <p class="eyebrow" data-en="PROFILE / PLAYGROUND" data-zh="档案 / 游乐场">PROFILE / PLAYGROUND</p>
+        <h1 data-en="Profile Arcade" data-zh="互动游乐场">Profile Arcade</h1>
+        <p class="lede"
+          data-en="Four small interactive systems behind the profile. Each one uses a different motion grammar instead of another particle field."
+          data-zh="藏在个人主页背后的四个小型交互系统。每个游戏使用不同的运动语法，而不是继续堆粒子效果。">
+          Four small interactive systems behind the profile. Each one uses a different motion grammar instead of another particle field.
+        </p>
+      </div>
+      <div class="hero-mark" aria-hidden="true"><span>X</span><i></i><b>0 · ℵ₀ · ∞</b></div>
+    </section>
+
+    <section class="game-shell" aria-labelledby="gameTitle">
+      <div class="game-tabs" role="tablist" aria-label="Choose a game">
+        <button class="game-tab active" data-game="snake" role="tab" aria-selected="true">
+          <span>01</span><b data-en="Contribution Snake" data-zh="贡献贪吃蛇">Contribution Snake</b><small data-en="eat the graph" data-zh="吃掉贡献格">eat the graph</small>
+        </button>
+        <button class="game-tab" data-game="breakout" role="tab" aria-selected="false">
+          <span>02</span><b data-en="Signal Breakout" data-zh="信号打砖块">Signal Breakout</b><small data-en="break the layers" data-zh="击穿信号层">break the layers</small>
+        </button>
+        <button class="game-tab" data-game="orbit" role="tab" aria-selected="false">
+          <span>03</span><b data-en="Orbit Dodger" data-zh="轨道闪避">Orbit Dodger</b><small data-en="survive the topology" data-zh="穿越拓扑">survive the topology</small>
+        </button>
+        <button class="game-tab" data-game="memory" role="tab" aria-selected="false">
+          <span>04</span><b data-en="Signal Memory" data-zh="信号记忆">Signal Memory</b><small data-en="match the symbols" data-zh="匹配符号">match the symbols</small>
+        </button>
+      </div>
+
+      <div class="game-stage">
+        <div class="stage-head">
+          <div><p class="stage-index" id="stageIndex">01 / SNAKE</p><h2 id="gameTitle">Contribution Snake</h2></div>
+          <div class="scoreboard" aria-live="polite">
+            <span><small data-en="SCORE" data-zh="得分">SCORE</small><b id="score">0</b></span>
+            <span><small data-en="BEST" data-zh="最佳">BEST</small><b id="best">0</b></span>
+          </div>
+        </div>
+        <div class="canvas-frame">
+          <canvas id="gameCanvas" width="900" height="560" tabindex="0" aria-label="Interactive arcade game"></canvas>
+          <div class="canvas-overlay" id="gameOverlay" hidden>
+            <strong id="overlayTitle">Game over</strong><span id="overlayText">Press restart to play again.</span>
+          </div>
+        </div>
+        <div class="stage-controls">
+          <div class="control-copy">
+            <p id="controlHint">Arrow keys / WASD · swipe or use the touch pad</p>
+            <p class="muted" data-en="P pauses · R restarts · scores stay only in this browser."
+               data-zh="P 暂停 · R 重开 · 分数只保存在当前浏览器。">P pauses · R restarts · scores stay only in this browser.</p>
+          </div>
+          <div class="action-row">
+            <button id="pauseButton" type="button" data-en="Pause" data-zh="暂停">Pause</button>
+            <button id="restartButton" type="button" data-en="Restart" data-zh="重开">Restart</button>
+          </div>
+        </div>
+        <div class="touch-pad" aria-label="Touch direction controls">
+          <button data-dir="up" aria-label="Up">↑</button>
+          <button data-dir="left" aria-label="Left">←</button>
+          <button data-dir="down" aria-label="Down">↓</button>
+          <button data-dir="right" aria-label="Right">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="arcade-notes">
+      <article>
+        <span>01</span><h3 data-en="Data-inspired, not decorative" data-zh="受数据启发，而非纯装饰">Data-inspired, not decorative</h3>
+        <p data-en="The snake reuses the contribution-wall geometry. The README preview is driven by live GitHub data; this page makes the same visual language playable."
+           data-zh="贪吃蛇复用贡献墙的几何结构。README 预览由实时 GitHub 数据驱动，这里则把同一视觉语言变成真正可玩的游戏。">
+           The snake reuses the contribution-wall geometry. The README preview is driven by live GitHub data; this page makes the same visual language playable.</p>
+      </article>
+      <article>
+        <span>02</span><h3 data-en="No external game engine" data-zh="不依赖外部游戏引擎">No external game engine</h3>
+        <p data-en="Canvas, DOM, CSS and JavaScript only. No game service, analytics or embedded advertising."
+           data-zh="仅使用 Canvas、DOM、CSS 与 JavaScript，不接游戏平台、分析服务或广告。">
+           Canvas, DOM, CSS and JavaScript only. No game service, analytics or embedded advertising.</p>
+      </article>
+      <article>
+        <span>03</span><h3 data-en="Keyboard + touch" data-zh="键盘 + 触屏">Keyboard + touch</h3>
+        <p data-en="Keyboard, pointer, swipe and on-screen controls keep the games usable on desktop and mobile."
+           data-zh="键盘、指针、滑动与屏幕方向键让这些游戏在桌面端和移动端都能使用。">
+           Keyboard, pointer, swipe and on-screen controls keep the games usable on desktop and mobile.</p>
+      </article>
+    </section>
+  </main>
+  <footer><span>© 2026 Xalzeroph</span><a href="https://github.com/Xalzeroph" rel="me">GitHub ↗</a></footer>
+</body>
+</html>
