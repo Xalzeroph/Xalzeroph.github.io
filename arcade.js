@@ -446,6 +446,11 @@
   const updateLanguage = () => {
     document.documentElement.lang=language()==='zh'?'zh-CN':'en';
     document.querySelectorAll('[data-en][data-zh]').forEach(el=>{el.textContent=el.dataset[language()];});
+    if(liveSourceEl){
+      const repos=Number(live.repositories?.totals?.repos || liveRepos.length || 0);
+      const total=Number(liveContribution.total || 0);
+      liveSourceEl.textContent=(language()==='zh'?'实时数据':'LIVE DATA')+' · '+repos+' repos · '+total+' contributions · '+snapshotHash.slice(0,8);
+    }
     const [,titleKey,hintKey]=meta[gameName];
     titleEl.textContent=text()[titleKey];
     hintEl.textContent=text()[hintKey];
@@ -549,11 +554,6 @@
     requestAnimationFrame(loop);
   };
 
-  if(liveSourceEl){
-    const repos=Number(live.repositories?.totals?.repos || liveRepos.length || 0);
-    const total=Number(liveContribution.total || 0);
-    liveSourceEl.textContent=(language()==='zh'?'实时数据':'LIVE DATA')+' · '+repos+' repos · '+total+' contributions · '+snapshotHash.slice(0,8);
-  }
   updateLanguage();
   selectGame('snake');
   requestAnimationFrame(loop);
