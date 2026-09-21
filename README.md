@@ -45,6 +45,29 @@ Runtime merge rules:
 
 This gives both the Profile README and GitHub Pages one factual data authority while preserving separate renderers and editorial composition.
 
+
+### Canonical NOW projection
+
+`profile-live.js` is now live-model **version 2** and records the upstream `profile-data.json` schema version.
+
+It projects `now` directly from the Profile repository:
+
+- `now.building` — canonical latest source-repository work;
+- `now.shipping` — canonical latest release;
+- `now.contributing` — canonical latest external public PR activity.
+
+The GitHub Pages Hero renders those exact objects as a compact live workbench. It does not infer its own "latest" state from repository, release, or collaboration arrays.
+
+The sync fast path requires all three conditions before it can no-op:
+
+1. snapshot hash unchanged;
+2. local live-model version is 2;
+3. local source-schema version matches the upstream canonical schema.
+
+This prevents a schema upgrade from being silently skipped when the underlying repository facts happen to have the same snapshot hash.
+
+Real Chromium visual audit checks that Hero NOW chips match canonical NOW count and URLs in desktop/mobile and English/Chinese cases.
+
 ## Identity authority
 
 The GitHub profile README is the semantic authority for the public identity layer.
