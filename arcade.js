@@ -61,7 +61,10 @@
     try { localStorage.setItem(key, value); } catch (_) {}
   };
 
-  const language = () => root.dataset.lang === 'zh' ? 'zh' : 'en';
+  const language = () => {
+    const current = window.XALZEROPH_LOCALE?.get?.() || root.dataset.lang;
+    return current === 'zh' ? 'zh' : 'en';
+  };
   const copy = {
     en: {
       snakeTitle:'Contribution Snake', snakeHint:'Arrow keys / WASD · swipe or use the touch pad',
@@ -536,10 +539,16 @@
     safeSet('theme',root.dataset.theme);
   });
   document.getElementById('langToggle').addEventListener('click',()=>{
-    root.dataset.lang=language()==='en'?'zh':'en';
-    safeSet('lang',root.dataset.lang);
-    updateLanguage();
+    const next = language()==='en' ? 'zh' : 'en';
+    if (window.XALZEROPH_LOCALE?.set) {
+      window.XALZEROPH_LOCALE.set(next);
+    } else {
+      root.dataset.lang = next;
+      safeSet('lang', next);
+      updateLanguage();
+    }
   });
+  addEventListener('xalzeroph:localechange', updateLanguage);
 
   const loop = now => {
     const dt=Math.min(40,now-last);last=now;

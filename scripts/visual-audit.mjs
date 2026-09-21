@@ -20,7 +20,9 @@ const cases = [
   { name: 'archive-desktop-light-en', path: '/archive.html', width: 1440, height: 1000, theme: 'light', lang: 'en', expectLiveRepositories: true },
   { name: 'archive-mobile-light-en', path: '/archive.html', width: 390, height: 844, theme: 'light', lang: 'en', mobile: true, expectLiveRepositories: true },
   { name: 'archive-domain-quant', path: '/archive.html?domain=quant', width: 1180, height: 900, theme: 'light', lang: 'en', expectDomain: 'quant', expectProjects: 1, expectRepositories: 0 },
-  { name: 'archive-search-noetrium', path: '/archive.html?q=Noetrium', width: 1180, height: 900, theme: 'light', lang: 'en', expectQuery: 'Noetrium', expectProjects: 1, expectRepositories: 1 }
+  { name: 'archive-search-noetrium', path: '/archive.html?q=Noetrium', width: 1180, height: 900, theme: 'light', lang: 'en', expectQuery: 'Noetrium', expectProjects: 1, expectRepositories: 1 },
+  { name: 'arcade-desktop-dark-en', path: '/arcade.html', width: 1440, height: 1000, theme: 'dark', lang: 'en', arcade: true },
+  { name: 'arcade-mobile-light-zh', path: '/arcade.html', width: 390, height: 844, theme: 'light', lang: 'zh', mobile: true, arcade: true }
 ];
 
 for (const test of cases) {
@@ -161,6 +163,24 @@ for (const test of cases) {
         gap: titleBox && sideBox ? Math.round(sideBox.y - (titleBox.y + titleBox.height)) : null
       };
     }
+  } else if (test.arcade) {
+    assertions.gameTabs = await page.locator('.game-tab').count();
+    assertions.canvas = await page.locator('#gameCanvas').evaluate(el => {
+      const rect = el.getBoundingClientRect();
+      const style = getComputedStyle(el);
+      return {
+        width: Math.round(rect.width),
+        height: Math.round(rect.height),
+        display: style.display,
+        visibility: style.visibility
+      };
+    });
+    assertions.liveSource = await page.locator('#liveSource').textContent();
+    assertions.initialTitle = await page.locator('#gameTitle').textContent();
+    await page.locator('[data-game="breakout"]').click();
+    assertions.breakoutTitle = await page.locator('#gameTitle').textContent();
+    await page.locator('[data-game="memory"]').click();
+    assertions.memoryTitle = await page.locator('#gameTitle').textContent();
   } else {
     assertions.domains = await page.locator('#archiveDomains .domain').count();
     assertions.projects = await page.locator('#archiveProjects .archive-project').count();
@@ -196,7 +216,22 @@ for (const test of cases) {
       assertions.wordmarkVisual.display === 'none' ||
       (assertions.skipLink && assertions.skipLink.bottom > 0 && !assertions.skipLink.focused)
     )) ||
-    (test.path !== '/' && (
+    (test.arcade && (
+      assertions.gameTabs !== 4 ||
+      !assertions.canvas ||
+      assertions.canvas.width < 300 ||
+      assertions.canvas.height < 180 ||
+      assertions.canvas.display === 'none' ||
+      assertions.canvas.visibility !== 'visible' ||
+      !String(assertions.liveSource || '').trim() ||
+      (expectedLang === 'en' && assertions.initialTitle !== 'Contribution Snake') ||
+      (expectedLang === 'zh' && assertions.initialTitle !== '贡献贪吃蛇') ||
+      (expectedLang === 'en' && assertions.breakoutTitle !== 'Signal Breakout') ||
+      (expectedLang === 'zh' && assertions.breakoutTitle !== '信号打砖块') ||
+      (expectedLang === 'en' && assertions.memoryTitle !== 'Signal Memory') ||
+      (expectedLang === 'zh' && assertions.memoryTitle !== '信号记忆')
+    )) ||
+    (test.path !== '/' && !test.arcade && (
       (!test.expectQuery && assertions.domains < 1) ||
       assertions.projects < 1 ||
       (test.expectDomain && assertions.activeDomain !== test.expectDomain) ||

@@ -381,11 +381,33 @@ const assertLiveLoadOrder = (source, label) => {
 assertLiveLoadOrder(index, 'homepage');
 assertLiveLoadOrder(archive, 'archive');
 
+const arcadeLocaleIndex = arcade.indexOf('<script src="locale.js"></script>');
+const arcadeLiveIndex = arcade.indexOf('<script defer src="profile-live.js"></script>');
+const arcadeScriptIndex = arcade.indexOf('<script defer src="arcade.js"></script>');
+if (arcadeLocaleIndex < 0) fail('arcade missing shared locale.js');
+if (arcadeLiveIndex < 0) fail('arcade missing canonical profile-live.js');
+if (arcadeScriptIndex < 0) fail('arcade missing arcade.js');
+if (
+  arcadeLocaleIndex >= 0 &&
+  arcadeLiveIndex >= 0 &&
+  arcadeScriptIndex >= 0 &&
+  !(arcadeLocaleIndex < arcadeLiveIndex && arcadeLiveIndex < arcadeScriptIndex)
+) {
+  fail('arcade script load order must be locale.js → profile-live.js → arcade.js');
+}
+if (arcade.includes('\\n')) fail('arcade.html contains literal backslash-n escape text');
+
 if (!script.includes('window.XALZEROPH_LIVE')) {
   fail('homepage script must consume canonical live profile data');
 }
 if (!archiveScript.includes('window.XALZEROPH_LIVE')) {
   fail('archive script must consume canonical live profile data');
+}
+if (!arcadeScript.includes('window.XALZEROPH_LIVE')) {
+  fail('arcade script must consume canonical live profile data');
+}
+if (!arcadeScript.includes('XALZEROPH_LOCALE.set')) {
+  fail('arcade language toggle must delegate to shared locale authority');
 }
 if (!profileLiveScript.includes('Generated from ') || !profileLiveScript.includes(' profile-data.json')) {
   fail('profile-live.js must identify its canonical source');

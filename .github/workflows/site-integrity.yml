@@ -21,4 +21,7 @@ jobs:
       - name: Validate structured site
         run: |
           node --check scripts/sync-profile-live.mjs
+          node --check arcade.js
+          node --check locale.js
+          node --check profile-live.js
           node scripts/validate-site.mjs

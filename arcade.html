@@ -13,10 +13,11 @@
       const savedTheme = localStorage.getItem('theme');
       const dark = matchMedia('(prefers-color-scheme: dark)').matches;
       document.documentElement.dataset.theme = savedTheme || (dark ? 'dark' : 'light');
-      const requested = new URLSearchParams(location.search).get('lang');\n      document.documentElement.dataset.lang = requested === 'zh' || requested === 'en' ? requested : (localStorage.getItem('lang') || 'en');
     } catch (_) {}
   </script>
+  <script src="locale.js"></script>
   <link rel="stylesheet" href="arcade.css">
+  <script defer src="profile-live.js"></script>
   <script defer src="arcade.js"></script>
 </head>
 <body>
@@ -81,7 +82,8 @@
         <div class="stage-controls">
           <div class="control-copy">
             <p id="controlHint">Arrow keys / WASD · swipe or use the touch pad</p>
-            <p class="muted live-source" id="liveSource">GitHub-native live profile data</p>\n            <p class="muted" data-en="P pauses · R restarts · scores stay only in this browser."
+            <p class="muted live-source" id="liveSource">GitHub-native live profile data</p>
+            <p class="muted" data-en="P pauses · R restarts · scores stay only in this browser."
                data-zh="P 暂停 · R 重开 · 分数只保存在当前浏览器。">P pauses · R restarts · scores stay only in this browser.</p>
           </div>
           <div class="action-row">
