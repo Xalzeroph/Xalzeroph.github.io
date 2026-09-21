@@ -1,0 +1,505 @@
+(() => {
+  'use strict';
+
+  const root = document.documentElement;
+  const canvas = document.getElementById('gameCanvas');
+  const ctx = canvas.getContext('2d');
+  const scoreEl = document.getElementById('score');
+  const bestEl = document.getElementById('best');
+  const titleEl = document.getElementById('gameTitle');
+  const stageIndex = document.getElementById('stageIndex');
+  const hintEl = document.getElementById('controlHint');
+  const overlay = document.getElementById('gameOverlay');
+  const overlayTitle = document.getElementById('overlayTitle');
+  const overlayText = document.getElementById('overlayText');
+  const pauseButton = document.getElementById('pauseButton');
+  const restartButton = document.getElementById('restartButton');
+  const tabs = [...document.querySelectorAll('.game-tab')];
+  const touchButtons = [...document.querySelectorAll('[data-dir]')];
+  const W = canvas.width;
+  const H = canvas.height;
+
+  let gameName = 'snake';
+  let game = null;
+  let paused = false;
+  let last = performance.now();
+  let pointer = { x: W / 2, y: H / 2, down: false };
+  let swipeStart = null;
+  const keys = new Set();
+
+  const safeGet = key => {
+    try { return localStorage.getItem(key); } catch (_) { return null; }
+  };
+  const safeSet = (key, value) => {
+    try { localStorage.setItem(key, value); } catch (_) {}
+  };
+
+  const language = () => root.dataset.lang === 'zh' ? 'zh' : 'en';
+  const copy = {
+    en: {
+      snakeTitle:'Contribution Snake', snakeHint:'Arrow keys / WASD · swipe or use the touch pad',
+      breakoutTitle:'Signal Breakout', breakoutHint:'A / D or ← / → · pointer also moves the paddle',
+      orbitTitle:'Orbit Dodger', orbitHint:'A / D or ← / → rotates · survive incoming research signals',
+      memoryTitle:'Signal Memory', memoryHint:'Click / tap cards · arrow keys + Enter also work',
+      over:'Game over', complete:'System cleared', replay:'Press R or Restart to run it again.',
+      pause:'Pause', resume:'Resume', restart:'Restart'
+    },
+    zh: {
+      snakeTitle:'贡献贪吃蛇', snakeHint:'方向键 / WASD · 滑动或使用屏幕方向键',
+      breakoutTitle:'信号打砖块', breakoutHint:'A / D 或 ← / → · 指针也可控制挡板',
+      orbitTitle:'轨道闪避', orbitHint:'A / D 或 ← / → 旋转 · 躲避进入轨道的研究信号',
+      memoryTitle:'信号记忆', memoryHint:'点击 / 触摸卡片 · 方向键 + Enter 也支持',
+      over:'本轮结束', complete:'系统清空', replay:'按 R 或“重开”再次运行。',
+      pause:'暂停', resume:'继续', restart:'重开'
+    }
+  };
+  const text = () => copy[language()];
+
+  const colors = () => {
+    const css = getComputedStyle(root);
+    const get = name => css.getPropertyValue(name).trim();
+    return {
+      bg:get('--bg'), paper:get('--paper'), ink:get('--ink'), muted:get('--muted'), soft:get('--soft'),
+      line:get('--line-strong'), ghost:get('--ghost'), blue:get('--blue'), violet:get('--violet'),
+      teal:get('--teal'), gold:get('--gold'), cyan:get('--cyan'), green:get('--green')
+    };
+  };
+
+  const setScore = value => {
+    const score = Math.max(0, Math.floor(value));
+    scoreEl.textContent = score;
+    const key = 'arcade-best-' + gameName;
+    const previous = Number(safeGet(key) || 0);
+    const best = Math.max(previous, score);
+    if (best !== previous) safeSet(key, String(best));
+    bestEl.textContent = best;
+  };
+
+  const showOverlay = completed => {
+    overlayTitle.textContent = completed ? text().complete : text().over;
+    overlayText.textContent = text().replay;
+    overlay.hidden = false;
+  };
+  const hideOverlay = () => { overlay.hidden = true; };
+
+  const clear = () => {
+    const p = colors();
+    ctx.fillStyle = p.bg;
+    ctx.fillRect(0, 0, W, H);
+  };
+
+  const drawGrid = (step, opacity = .15) => {
+    const p = colors();
+    ctx.save();
+    ctx.strokeStyle = p.line;
+    ctx.globalAlpha = opacity;
+    ctx.lineWidth = 1;
+    for (let x = step; x < W; x += step) {
+      ctx.beginPath(); ctx.moveTo(x + .5, 0); ctx.lineTo(x + .5, H); ctx.stroke();
+    }
+    for (let y = step; y < H; y += step) {
+      ctx.beginPath(); ctx.moveTo(0, y + .5); ctx.lineTo(W, y + .5); ctx.stroke();
+    }
+    ctx.restore();
+  };
+
+  const label = (value, x, y, align = 'left') => {
+    const p = colors();
+    ctx.fillStyle = p.soft;
+    ctx.font = '600 11px ui-monospace, monospace';
+    ctx.textAlign = align;
+    ctx.fillText(value, x, y);
+  };
+
+  class Snake {
+    constructor() { this.reset(); }
+    reset() {
+      this.cols = 36; this.rows = 22; this.cell = 25;
+      this.snake = [{x:18,y:11},{x:17,y:11},{x:16,y:11},{x:15,y:11}];
+      this.dir = {x:1,y:0}; this.next = {x:1,y:0};
+      this.food = this.spawn(); this.acc = 0; this.interval = 105; this.score = 0; this.dead = false;
+      setScore(0); hideOverlay();
+    }
+    spawn() {
+      let point;
+      do {
+        point = {x:Math.floor(Math.random()*this.cols), y:Math.floor(Math.random()*this.rows)};
+      } while (this.snake && this.snake.some(s => s.x === point.x && s.y === point.y));
+      return point;
+    }
+    direction(x,y) {
+      if (Math.abs(x) > Math.abs(y)) y = 0;
+      else x = 0;
+      x = Math.sign(x); y = Math.sign(y);
+      if (!x && !y) return;
+      if (this.dir.x + x === 0 && this.dir.y + y === 0) return;
+      this.next = {x,y};
+    }
+    key(k) {
+      if (k === 'arrowup' || k === 'w') this.direction(0,-1);
+      if (k === 'arrowdown' || k === 's') this.direction(0,1);
+      if (k === 'arrowleft' || k === 'a') this.direction(-1,0);
+      if (k === 'arrowright' || k === 'd') this.direction(1,0);
+    }
+    update(dt) {
+      if (this.dead) return;
+      this.acc += dt;
+      while (this.acc >= this.interval) {
+        this.acc -= this.interval;
+        this.dir = this.next;
+        const head = {x:this.snake[0].x + this.dir.x, y:this.snake[0].y + this.dir.y};
+        const wall = head.x < 0 || head.x >= this.cols || head.y < 0 || head.y >= this.rows;
+        const self = this.snake.some(s => s.x === head.x && s.y === head.y);
+        if (wall || self) { this.dead = true; showOverlay(false); return; }
+        this.snake.unshift(head);
+        if (head.x === this.food.x && head.y === this.food.y) {
+          this.score += 1; setScore(this.score);
+          this.food = this.spawn();
+          this.interval = Math.max(58, this.interval - 1.7);
+        } else {
+          this.snake.pop();
+        }
+      }
+    }
+    draw() {
+      clear(); drawGrid(this.cell, .1);
+      const p = colors();
+      for (let x=0; x<this.cols; x++) {
+        for (let y=0; y<this.rows; y++) {
+          const seed = (x*11 + y*17) % 29;
+          if (seed < 4) {
+            ctx.globalAlpha = seed === 0 ? .16 : .48;
+            ctx.fillStyle = seed === 0 ? p.green : p.ghost;
+            ctx.fillRect(x*this.cell+7, y*this.cell+7, 11, 11);
+          }
+        }
+      }
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = p.gold;
+      ctx.beginPath();
+      ctx.arc(this.food.x*this.cell+12.5, this.food.y*this.cell+12.5, 7, 0, Math.PI*2);
+      ctx.fill();
+      this.snake.forEach((segment,index) => {
+        ctx.fillStyle = index === 0 ? p.cyan : p.green;
+        ctx.globalAlpha = Math.max(.28, 1-index*.055);
+        const inset = index === 0 ? 3 : 4;
+        ctx.fillRect(segment.x*this.cell+inset, segment.y*this.cell+inset, this.cell-inset*2, this.cell-inset*2);
+      });
+      ctx.globalAlpha = 1;
+      label('CONTRIBUTION GRID / PLAY MODE',14,H-14);
+      label('CONTRIBUTIONS = FOOD',W-14,H-14,'right');
+    }
+  }
+
+  class Breakout {
+    constructor() { this.reset(); }
+    reset() {
+      this.paddle={x:W/2-70,y:H-38,w:140,h:12};
+      this.ball={x:W/2,y:H-72,r:7,vx:240,vy:-260};
+      this.bricks=[]; this.score=0; this.dead=false;
+      const palette=['blue','violet','teal','gold','cyan'];
+      for(let row=0;row<5;row++) {
+        for(let col=0;col<10;col++) {
+          this.bricks.push({x:34+col*84,y:64+row*36,w:72,h:20,alive:true,color:palette[row]});
+        }
+      }
+      setScore(0); hideOverlay();
+    }
+    key() {}
+    direction(x) { this.paddle.x += Math.sign(x) * 42; }
+    update(dt) {
+      if(this.dead) return;
+      const sec=Math.min(.028,dt/1000);
+      if(keys.has('arrowleft')||keys.has('a')) this.paddle.x-=380*sec;
+      if(keys.has('arrowright')||keys.has('d')) this.paddle.x+=380*sec;
+      if(pointer.down) this.paddle.x += (pointer.x-this.paddle.w/2-this.paddle.x)*Math.min(1,sec*14);
+      this.paddle.x=Math.max(0,Math.min(W-this.paddle.w,this.paddle.x));
+
+      const b=this.ball;
+      b.x+=b.vx*sec; b.y+=b.vy*sec;
+      if(b.x<b.r||b.x>W-b.r){b.vx*=-1;b.x=Math.max(b.r,Math.min(W-b.r,b.x));}
+      if(b.y<b.r){b.vy=Math.abs(b.vy);}
+
+      const p=this.paddle;
+      if(b.vy>0&&b.y+b.r>=p.y&&b.y-b.r<=p.y+p.h&&b.x>=p.x&&b.x<=p.x+p.w){
+        const hit=(b.x-(p.x+p.w/2))/(p.w/2);
+        b.vx=320*hit; b.vy=-Math.abs(b.vy)*1.025;
+      }
+      for(const brick of this.bricks){
+        if(!brick.alive) continue;
+        if(b.x+b.r>brick.x&&b.x-b.r<brick.x+brick.w&&b.y+b.r>brick.y&&b.y-b.r<brick.y+brick.h){
+          brick.alive=false; b.vy*=-1; this.score+=10; setScore(this.score); break;
+        }
+      }
+      if(this.bricks.every(brick=>!brick.alive)){this.dead=true;showOverlay(true);}
+      if(b.y>H+30){this.dead=true;showOverlay(false);}
+    }
+    draw(){
+      clear(); drawGrid(45,.08);
+      const p=colors();
+      this.bricks.forEach(brick=>{
+        if(!brick.alive)return;
+        ctx.fillStyle=p[brick.color];ctx.globalAlpha=.74;ctx.fillRect(brick.x,brick.y,brick.w,brick.h);
+      });
+      ctx.globalAlpha=1;
+      ctx.fillStyle=p.ink;ctx.fillRect(this.paddle.x,this.paddle.y,this.paddle.w,this.paddle.h);
+      ctx.fillStyle=p.cyan;ctx.beginPath();ctx.arc(this.ball.x,this.ball.y,this.ball.r,0,Math.PI*2);ctx.fill();
+      label('MODEL → SIGNAL → SYSTEM → EVIDENCE',14,H-14);
+      label('BREAK EVERY LAYER',W-14,H-14,'right');
+    }
+  }
+
+  class Orbit {
+    constructor() { this.reset(); }
+    reset() {
+      this.angle=0;this.radius=155;this.score=0;this.dead=false;this.spawnAcc=0;this.objects=[];
+      setScore(0);hideOverlay();
+    }
+    key() {}
+    direction(x) { this.angle += Math.sign(x) * .24; }
+    update(dt) {
+      if(this.dead)return;
+      const sec=Math.min(.03,dt/1000);
+      if(keys.has('arrowleft')||keys.has('a'))this.angle-=2.5*sec;
+      if(keys.has('arrowright')||keys.has('d'))this.angle+=2.5*sec;
+      this.spawnAcc+=sec;
+      if(this.spawnAcc>.48){
+        this.spawnAcc=0;
+        const names=['blue','violet','teal','gold','cyan'];
+        this.objects.push({a:Math.random()*Math.PI*2,r:420,s:90+Math.random()*75,size:5+Math.random()*7,c:names[Math.floor(Math.random()*names.length)]});
+      }
+      const cx=W/2,cy=H/2;
+      const px=cx+Math.cos(this.angle)*this.radius,py=cy+Math.sin(this.angle)*this.radius;
+      this.objects.forEach(o=>o.r-=o.s*sec);
+      for(const o of this.objects){
+        const ox=cx+Math.cos(o.a)*o.r,oy=cy+Math.sin(o.a)*o.r;
+        if(Math.hypot(px-ox,py-oy)<o.size+9){this.dead=true;showOverlay(false);return;}
+      }
+      const before=this.objects.length;
+      this.objects=this.objects.filter(o=>o.r>28);
+      const passed=before-this.objects.length;
+      if(passed){this.score+=passed;setScore(this.score);}
+    }
+    draw(){
+      clear();
+      const p=colors(),cx=W/2,cy=H/2;
+      ctx.save();ctx.translate(cx,cy);
+      [62,110,155,205,260].forEach(r=>{
+        ctx.beginPath();ctx.strokeStyle=p.line;ctx.globalAlpha=.5;ctx.setLineDash(r===155?[6,8]:[2,10]);ctx.arc(0,0,r,0,Math.PI*2);ctx.stroke();
+      });
+      ctx.setLineDash([]);ctx.globalAlpha=1;
+      ctx.strokeStyle=p.violet;ctx.lineWidth=1.3;
+      ctx.beginPath();ctx.moveTo(-300,0);ctx.lineTo(300,0);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(0,-250);ctx.lineTo(0,250);ctx.stroke();
+      ctx.restore();
+      this.objects.forEach(o=>{
+        ctx.fillStyle=p[o.c];ctx.beginPath();ctx.arc(cx+Math.cos(o.a)*o.r,cy+Math.sin(o.a)*o.r,o.size,0,Math.PI*2);ctx.fill();
+      });
+      const px=cx+Math.cos(this.angle)*this.radius,py=cy+Math.sin(this.angle)*this.radius;
+      ctx.fillStyle=p.ink;ctx.beginPath();ctx.arc(px,py,9,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle=p.cyan;ctx.beginPath();ctx.arc(px,py,3,0,Math.PI*2);ctx.fill();
+      label('TOPOLOGY / LIVE ORBIT',14,H-14);
+      label('SURVIVE THE SIGNAL FIELD',W-14,H-14,'right');
+    }
+  }
+
+  class Memory {
+    constructor() { this.reset(); }
+    reset() {
+      const values=['X','0','ℵ₀','∞','λ','∑','∇','π'];
+      this.cards=[...values,...values].sort(()=>Math.random()-.5).map((v,i)=>({v,open:false,done:false,i}));
+      this.first=null;this.second=null;this.lock=0;this.score=0;this.moves=0;this.selected=0;this.dead=false;
+      setScore(0);hideOverlay();
+    }
+    layout(){return{x:214,y:52,w:108,h:100,g:16};}
+    key(k){
+      const col=this.selected%4,row=Math.floor(this.selected/4);
+      if(k==='arrowleft')this.selected=row*4+(col+3)%4;
+      if(k==='arrowright')this.selected=row*4+(col+1)%4;
+      if(k==='arrowup')this.selected=((row+3)%4)*4+col;
+      if(k==='arrowdown')this.selected=((row+1)%4)*4+col;
+      if(k==='enter'||k===' ')this.flip(this.selected);
+    }
+    direction(x,y){
+      if(Math.abs(x)>Math.abs(y))this.key(x<0?'arrowleft':'arrowright');
+      else this.key(y<0?'arrowup':'arrowdown');
+    }
+    pointerDown(x,y){
+      const box=this.layout();
+      for(let i=0;i<16;i++){
+        const col=i%4,row=Math.floor(i/4);
+        const left=box.x+col*(box.w+box.g),top=box.y+row*(box.h+box.g);
+        if(x>=left&&x<=left+box.w&&y>=top&&y<=top+box.h){this.selected=i;this.flip(i);break;}
+      }
+    }
+    flip(index){
+      if(this.lock>0||this.dead)return;
+      const card=this.cards[index];
+      if(!card||card.open||card.done)return;
+      card.open=true;
+      if(this.first===null){this.first=index;return;}
+      this.moves+=1;
+      const firstCard=this.cards[this.first];
+      if(firstCard.v===card.v){
+        firstCard.done=true;card.done=true;this.first=null;this.score+=20;setScore(this.score);
+        if(this.cards.every(c=>c.done)){this.dead=true;showOverlay(true);}
+      }else{
+        this.second=index;this.lock=650;
+      }
+    }
+    update(dt){
+      if(this.lock>0){
+        this.lock-=dt;
+        if(this.lock<=0){
+          if(this.first!==null)this.cards[this.first].open=false;
+          if(this.second!==null)this.cards[this.second].open=false;
+          this.first=null;this.second=null;
+        }
+      }
+    }
+    draw(){
+      clear();drawGrid(40,.07);
+      const p=colors(),box=this.layout();
+      this.cards.forEach((card,i)=>{
+        const col=i%4,row=Math.floor(i/4);
+        const x=box.x+col*(box.w+box.g),y=box.y+row*(box.h+box.g);
+        ctx.globalAlpha=card.done?.45:1;
+        ctx.fillStyle=card.done?p.green:(card.open?p.ink:p.paper);
+        ctx.fillRect(x,y,box.w,box.h);
+        ctx.globalAlpha=1;
+        ctx.strokeStyle=i===this.selected?p.cyan:p.line;
+        ctx.lineWidth=i===this.selected?3:1;
+        ctx.strokeRect(x+.5,y+.5,box.w-1,box.h-1);
+        ctx.textAlign='center';
+        if(card.open||card.done){
+          ctx.fillStyle=card.done?p.ink:p.bg;
+          ctx.font='700 28px ui-monospace, monospace';
+          ctx.fillText(card.v,x+box.w/2,y+60);
+        }else{
+          ctx.fillStyle=p.soft;
+          ctx.font='600 10px ui-monospace, monospace';
+          ctx.fillText(String(i+1).padStart(2,'0'),x+box.w/2,y+55);
+        }
+      });
+      label('MATCH RESEARCH SYMBOLS',14,H-14);
+      label('MOVES '+this.moves,W-14,H-14,'right');
+    }
+  }
+
+  const meta={
+    snake:['01 / SNAKE','snakeTitle','snakeHint',Snake],
+    breakout:['02 / BREAKOUT','breakoutTitle','breakoutHint',Breakout],
+    orbit:['03 / ORBIT','orbitTitle','orbitHint',Orbit],
+    memory:['04 / MEMORY','memoryTitle','memoryHint',Memory]
+  };
+
+  const updateLanguage = () => {
+    document.documentElement.lang=language()==='zh'?'zh-CN':'en';
+    document.querySelectorAll('[data-en][data-zh]').forEach(el=>{el.textContent=el.dataset[language()];});
+    const [,titleKey,hintKey]=meta[gameName];
+    titleEl.textContent=text()[titleKey];
+    hintEl.textContent=text()[hintKey];
+    pauseButton.textContent=paused?text().resume:text().pause;
+    restartButton.textContent=text().restart;
+    if(!overlay.hidden){
+      overlayText.textContent=text().replay;
+      overlayTitle.textContent=game?.dead&&gameName==='memory'&&game.cards?.every(c=>c.done)?text().complete:text().over;
+    }
+  };
+
+  const selectGame = name => {
+    gameName=name;
+    const [index,titleKey,hintKey,Game]=meta[name]||meta.snake;
+    game=new Game();paused=false;
+    stageIndex.textContent=index;titleEl.textContent=text()[titleKey];hintEl.textContent=text()[hintKey];
+    pauseButton.textContent=text().pause;
+    tabs.forEach(tab=>{
+      const active=tab.dataset.game===name;
+      tab.classList.toggle('active',active);
+      tab.setAttribute('aria-selected',String(active));
+    });
+    bestEl.textContent=Number(safeGet('arcade-best-'+name)||0);
+    canvas.focus({preventScroll:true});
+  };
+
+  const togglePause = () => {
+    if(!game)return;
+    paused=!paused;
+    pauseButton.textContent=paused?text().resume:text().pause;
+  };
+  const restart = () => {
+    if(!game)return;
+    game.reset();paused=false;pauseButton.textContent=text().pause;
+  };
+
+  const canvasPoint = event => {
+    const rect=canvas.getBoundingClientRect();
+    return {x:(event.clientX-rect.left)*W/rect.width,y:(event.clientY-rect.top)*H/rect.height};
+  };
+
+  addEventListener('keydown',event=>{
+    const key=event.key.toLowerCase();
+    if(['arrowup','arrowdown','arrowleft','arrowright',' ','enter'].includes(key))event.preventDefault();
+    if(key==='p'){togglePause();return;}
+    if(key==='r'){restart();return;}
+    keys.add(key);
+    if(game&&!paused)game.key?.(key);
+  },{passive:false});
+  addEventListener('keyup',event=>keys.delete(event.key.toLowerCase()));
+
+  canvas.addEventListener('pointermove',event=>{
+    const point=canvasPoint(event);
+    pointer={...pointer,...point};
+    if(gameName==='breakout')pointer.down=true;
+  });
+  canvas.addEventListener('pointerdown',event=>{
+    const point=canvasPoint(event);
+    pointer={...point,down:true};swipeStart={...point};
+    game?.pointerDown?.(point.x,point.y);
+    canvas.setPointerCapture?.(event.pointerId);
+  });
+  canvas.addEventListener('pointerup',event=>{
+    const end=canvasPoint(event);pointer.down=false;
+    if(swipeStart){
+      const dx=end.x-swipeStart.x,dy=end.y-swipeStart.y;
+      if(Math.hypot(dx,dy)>28)game?.direction?.(dx,dy);
+    }
+    swipeStart=null;
+  });
+
+  touchButtons.forEach(button=>button.addEventListener('click',()=>{
+    const vectors={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]};
+    const vector=vectors[button.dataset.dir];
+    game?.direction?.(vector[0],vector[1]);
+  }));
+  tabs.forEach(tab=>tab.addEventListener('click',()=>selectGame(tab.dataset.game)));
+  pauseButton.addEventListener('click',togglePause);
+  restartButton.addEventListener('click',restart);
+
+  document.getElementById('themeToggle').addEventListener('click',()=>{
+    root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';
+    safeSet('theme',root.dataset.theme);
+  });
+  document.getElementById('langToggle').addEventListener('click',()=>{
+    root.dataset.lang=language()==='en'?'zh':'en';
+    safeSet('lang',root.dataset.lang);
+    updateLanguage();
+  });
+
+  const loop = now => {
+    const dt=Math.min(40,now-last);last=now;
+    if(game&&!paused)game.update(dt);
+    if(game)game.draw();
+    if(paused){
+      const p=colors();
+      ctx.fillStyle=p.bg;ctx.globalAlpha=.68;ctx.fillRect(0,0,W,H);ctx.globalAlpha=1;
+      ctx.fillStyle=p.ink;ctx.font='700 34px ui-sans-serif, sans-serif';ctx.textAlign='center';
+      ctx.fillText(language()==='zh'?'已暂停':'PAUSED',W/2,H/2);
+    }
+    requestAnimationFrame(loop);
+  };
+
+  updateLanguage();
+  selectGame('snake');
+  requestAnimationFrame(loop);
+})();
