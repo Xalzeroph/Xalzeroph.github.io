@@ -12,4 +12,4 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-</urlset>
+  <url>\n    <loc>https://xalzeroph.github.io/arcade.html</loc>\n    <lastmod>2026-09-21</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n</urlset>
