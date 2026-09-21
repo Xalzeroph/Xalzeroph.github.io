@@ -342,7 +342,8 @@ const zhContent = [
 
   ['.thesis-label', '当前关注'],
   ['.thesis-coordinate', '00 / 概览'],
-  ['.thesis-copy', '<p>开源系统研究、<em>数学建模</em>与可靠工程。</p><div class="thesis-triad" aria-label="当前关注"><span><i></i>研究</span><span><i></i>建模</span><span><i></i>工程</span></div>'],
+  ['.thesis-copy > p', '开源系统研究、<em>数学建模</em>与可靠工程。'],
+  ['.thesis-triad', '<span><i></i>研究</span><span><i></i>建模</span><span><i></i>工程</span>'],
 
   ['#research .kicker', '研究'],
   ['#research-title', '系统、模型<br />与现实。'],
@@ -559,9 +560,6 @@ function applyLanguage(lang) {
   applyLocalizedMetadata(zh ? 'zh' : 'en');
   renderResearchAxes(zh ? 'zh' : 'en');
   renderResearchDomains(zh ? 'zh' : 'en');
-  syncFeaturedProjects(zh ? 'zh' : 'en');
-  renderLiveNow(zh ? 'zh' : 'en');
-  renderProjectDomainMap(zh ? 'zh' : 'en');
 
   zhContent.forEach(([selector, translated]) => {
     const el = document.querySelector(selector);
@@ -571,6 +569,9 @@ function applyLanguage(lang) {
   });
 
   syncProfileLinks(zh ? 'zh' : 'en');
+  syncFeaturedProjects(zh ? 'zh' : 'en');
+  renderLiveNow(zh ? 'zh' : 'en');
+  renderProjectDomainMap(zh ? 'zh' : 'en');
 
   const railLabels = zh
     ? { top: '首页', research: '研究', work: '作品', method: '方法', about: '关于' }
