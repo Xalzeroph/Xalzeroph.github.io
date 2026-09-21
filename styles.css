@@ -2906,14 +2906,28 @@ h2,
 
 .hero-wordmark {
   display: block;
-  margin-left: -.055em;
-  font-family: var(--serif);
-  font-size: clamp(5.6rem, 10.8vw, 11.2rem);
-  font-style: italic;
-  font-weight: 400;
-  line-height: .76;
-  letter-spacing: -.085em;
+  margin-left: -.035em;
+  font-family: "Helvetica Neue","Arial Nova",Helvetica,Arial,var(--sans);
+  font-size: clamp(5.35rem, 10.45vw, 10.8rem);
+  font-style: normal;
+  font-weight: 760;
+  line-height: .78;
+  letter-spacing: -.073em;
   white-space: nowrap;
+  color: var(--ink);
+  background:
+    linear-gradient(
+      105deg,
+      var(--ink) 0 42%,
+      color-mix(in srgb,var(--ink) 38%,var(--muted)) 47%,
+      var(--ink) 52% 100%
+    );
+  background-size: 230% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: wordmark-sweep 9.6s cubic-bezier(.4,0,.2,1) infinite;
 }
 
 .hero-name {
@@ -2998,8 +3012,8 @@ h2,
 .node-evidence { right: 10%; bottom: 20%; }
 
 html[data-lang="zh"] .hero-wordmark {
-  font-family: var(--serif);
-  letter-spacing: -.085em;
+  font-family: "Helvetica Neue","Arial Nova",Helvetica,Arial,var(--sans);
+  letter-spacing: -.073em;
 }
 
 html[data-lang="zh"] .hero-name {
@@ -3069,6 +3083,18 @@ html[data-lang="zh"] .hero-signature {
 }
 
 
+@keyframes wordmark-sweep {
+  0%, 72%, 100% { background-position: 100% 0; }
+  82% { background-position: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-wordmark {
+    animation: none;
+    background-position: 0 0;
+  }
+}
+
 /* V11.1 — identity story finish */
 .name-story-line {
   margin-top: 1.5em !important;
@@ -3112,12 +3138,12 @@ html[data-lang="zh"] .visual-caption {
 
 .brand-word {
   display: inline-block;
-  font-family: var(--serif);
-  font-size: 1.08rem;
-  font-style: italic;
-  font-weight: 500;
+  font-family: "Helvetica Neue","Arial Nova",Helvetica,Arial,var(--sans);
+  font-size: 1.03rem;
+  font-style: normal;
+  font-weight: 760;
   line-height: 1;
-  letter-spacing: -.035em;
+  letter-spacing: -.055em;
   transition: opacity .22s ease, transform .35s var(--ease-out);
 }
 
@@ -3131,8 +3157,11 @@ html[data-lang="zh"] .visual-caption {
   content: "Xalzeroph";
   right: -.03em;
   bottom: -.2em;
+  font-family: "Helvetica Neue","Arial Nova",Helvetica,Arial,var(--sans);
+  font-style: normal;
+  font-weight: 760;
   font-size: clamp(4.4rem, 11vw, 9rem);
-  letter-spacing: -.065em;
+  letter-spacing: -.072em;
 }
 
 .research-domains {
