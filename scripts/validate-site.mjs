@@ -414,6 +414,23 @@ if (
 }
 if (arcade.includes('\\n')) fail('arcade.html contains literal backslash-n escape text');
 
+if (!index.includes('class="hero-mark hero-cosmos"') || !index.includes('data-visual="cosmos"')) {
+  fail('homepage hero must retain the editorial cosmos visual');
+}
+if (!styles.includes('--display-serif: Didot') || !styles.includes('.hero-wordmark') || !styles.includes('font-family: var(--display-serif)')) {
+  fail('homepage artistic Xalzeroph wordmark contract missing');
+}
+if (!styles.includes('--text-xs: .75rem')) {
+  fail('homepage caption type scale must retain the 12px floor');
+}
+if (!styles.includes('.hero-now-index::after') || !styles.includes('LIVE WORK POINTERS')) {
+  fail('homepage NOW editorial hierarchy missing');
+}
+if (index.includes('\\n')) {
+  fail('homepage contains literal backslash-n escape text');
+}
+
+
 if (!script.includes('window.XALZEROPH_LIVE')) {
   fail('homepage script must consume canonical live profile data');
 }

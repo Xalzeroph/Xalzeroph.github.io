@@ -727,21 +727,21 @@ function renderLiveNow(lang) {
   const lanes = [
     {
       key: 'building',
-      label: zh ? '构建' : 'BUILDING',
+      label: zh ? '构建中' : 'BUILDING',
       item: liveNow.building,
       value: item => item.repository || '',
       date: item => item.pushedAt || ''
     },
     {
       key: 'shipping',
-      label: zh ? '发布' : 'SHIPPING',
+      label: zh ? '已发布' : 'SHIPPING',
       item: liveNow.shipping,
       value: item => [item.repository, item.tag || item.name].filter(Boolean).join(' · '),
       date: item => item.publishedAt || ''
     },
     {
       key: 'contributing',
-      label: zh ? '协作' : 'CONTRIBUTING',
+      label: zh ? '协作中' : 'CONTRIBUTING',
       item: liveNow.contributing,
       value: item => item.repository + (item.number ? ' #' + item.number : ''),
       date: item => item.occurredAt || ''

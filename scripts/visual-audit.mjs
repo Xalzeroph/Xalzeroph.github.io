@@ -142,6 +142,9 @@ for (const test of cases) {
         focused: document.activeElement === el
       };
     });
+    assertions.cosmos = await page.locator('#heroMark.hero-cosmos[data-visual="cosmos"]').count();
+    assertions.microType = await page.locator('.eyebrow').evaluate(el => Number.parseFloat(getComputedStyle(el).fontSize));
+    assertions.nowType = await page.locator('#heroNow .hero-now-chip').first().evaluate(el => Number.parseFloat(getComputedStyle(el).fontSize));
     assertions.wordmark = await page.locator('.hero-wordmark').textContent();
     assertions.wordmarkVisual = await page.locator('.hero-wordmark').evaluate(el => {
       const rect = el.getBoundingClientRect();
@@ -207,6 +210,9 @@ for (const test of cases) {
       assertions.axes < 1 ||
       assertions.domains < 1 ||
       assertions.projectRows < 1 ||
+      assertions.cosmos !== 1 ||
+      assertions.microType < 12 ||
+      (metrics.liveNowCount > 0 && assertions.nowType < 14) ||
       assertions.nowChips !== metrics.liveNowCount ||
       metrics.liveNowUrls.some(url => !assertions.nowUrls.includes(url)) ||
       (metrics.liveNowCount > 0 && expectedLang === 'en' && !assertions.nowText.includes('BUILDING')) ||
