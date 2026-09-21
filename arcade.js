@@ -363,7 +363,7 @@
       this.cards.forEach((card,i)=>{
         const col=i%4,row=Math.floor(i/4);
         const x=box.x+col*(box.w+box.g),y=box.y+row*(box.h+box.g);
-        ctx.globalAlpha=card.done?.45:1;
+        ctx.globalAlpha=card.done ? .45 : 1;
         ctx.fillStyle=card.done?p.green:(card.open?p.ink:p.paper);
         ctx.fillRect(x,y,box.w,box.h);
         ctx.globalAlpha=1;
