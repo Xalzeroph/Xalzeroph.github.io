@@ -53,17 +53,34 @@ if (!/^[a-f0-9]{64}$/.test(String(source.snapshotHash || ''))) {
   throw new Error('Profile authority snapshotHash is missing or invalid.');
 }
 if (!source.identity?.login) throw new Error('Profile authority identity.login is missing.');
+if (Number(source.schemaVersion || 0) < 2) {
+  throw new Error('Profile authority schemaVersion >= 2 is required for canonical NOW.');
+}
+if (!source.now || typeof source.now !== 'object') {
+  throw new Error('Profile authority now object is required.');
+}
 if (!Array.isArray(source.repositories?.source)) {
   throw new Error('Profile authority repositories.source must be an array.');
 }
 
 let currentHash = '';
+let currentVersion = 0;
+let currentSourceSchemaVersion = 0;
 try {
   const current = await fs.readFile(OUTPUT, 'utf8');
   currentHash = current.match(/"snapshotHash":\s*"([a-f0-9]{64})"/)?.[1] || '';
+  currentVersion = Number(current.match(/"version":\s*(\d+)/)?.[1] || 0);
+  currentSourceSchemaVersion = Number(
+    current.match(/"sourceSchemaVersion":\s*(\d+)/)?.[1] || 0
+  );
 } catch {}
 
-if (!force && currentHash === source.snapshotHash) {
+if (
+  !force &&
+  currentHash === source.snapshotHash &&
+  currentVersion === 2 &&
+  currentSourceSchemaVersion === Number(source.schemaVersion || 0)
+) {
   console.log(JSON.stringify({
     changed: false,
     snapshotHash: source.snapshotHash,
@@ -73,7 +90,8 @@ if (!force && currentHash === source.snapshotHash) {
 }
 
 const live = {
-  version: 1,
+  version: 2,
+  sourceSchemaVersion: Number(source.schemaVersion || 0),
   snapshotHash: source.snapshotHash,
   source: {
     repository: owner + '/' + repo,
@@ -81,6 +99,11 @@ const live = {
     path: 'profile-data.json'
   },
   identity: source.identity,
+  now: {
+    building: source.now?.building || null,
+    shipping: source.now?.shipping || null,
+    contributing: source.now?.contributing || null
+  },
   repositories: {
     checked: Number(source.repositories?.checked || 0),
     selected: Array.isArray(source.repositories?.selected) ? source.repositories.selected : [],
@@ -136,5 +159,10 @@ console.log(JSON.stringify({
   changed: true,
   snapshotHash: source.snapshotHash,
   repositories: live.repositories.source.length,
-  publications: live.publications.length
+  publications: live.publications.length,
+  now: {
+    building: live.now.building?.repository || null,
+    shipping: live.now.shipping?.repository || null,
+    contributing: live.now.contributing?.repository || null
+  }
 }, null, 2));
