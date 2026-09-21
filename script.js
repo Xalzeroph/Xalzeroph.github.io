@@ -560,6 +560,7 @@ function applyLanguage(lang) {
   renderResearchAxes(zh ? 'zh' : 'en');
   renderResearchDomains(zh ? 'zh' : 'en');
   syncFeaturedProjects(zh ? 'zh' : 'en');
+  renderLiveNow(zh ? 'zh' : 'en');
   renderProjectDomainMap(zh ? 'zh' : 'en');
 
   zhContent.forEach(([selector, translated]) => {
@@ -750,6 +751,71 @@ function syncProfileLinks(lang) {
   }
 }
 
+function renderLiveNow(lang) {
+  const rootEl = document.querySelector('#liveNow');
+  if (!rootEl) return 0;
+
+  const zh = lang === 'zh';
+  const canonicalNow = liveData.now || {};
+  const definitions = [
+    {
+      key: 'building',
+      label: zh ? '构建' : 'Building',
+      item: canonicalNow.building,
+      title: item => item.repository || '',
+      date: item => item.pushedAt || '',
+      meta: item => [item.language || '', Number(item.stars || 0) > 0 ? Number(item.stars) + ' ★' : '']
+        .filter(Boolean)
+        .join(' · ')
+    },
+    {
+      key: 'shipping',
+      label: zh ? '发布' : 'Shipping',
+      item: canonicalNow.shipping,
+      title: item => [item.repository, item.tag || item.name].filter(Boolean).join(' · '),
+      date: item => item.publishedAt || '',
+      meta: item => item.prerelease ? (zh ? '预发布' : 'prerelease') : ''
+    },
+    {
+      key: 'contributing',
+      label: zh ? '协作' : 'Contributing',
+      item: canonicalNow.contributing,
+      title: item => item.repository + (item.number ? ' #' + item.number : ''),
+      date: item => item.occurredAt || '',
+      meta: item => item.state || ''
+    }
+  ];
+
+  const lanes = definitions
+    .filter(entry => entry.item?.url)
+    .map(entry => {
+      const a = document.createElement('a');
+      a.className = 'live-now-item';
+      a.dataset.nowLane = entry.key;
+      a.href = entry.item.url;
+
+      const label = document.createElement('span');
+      label.className = 'live-now-label';
+      label.textContent = entry.label;
+
+      const title = document.createElement('b');
+      title.textContent = entry.title(entry.item);
+
+      const detail = document.createElement('small');
+      const date = String(entry.date(entry.item) || '').slice(0, 10);
+      const meta = entry.meta(entry.item);
+      detail.textContent = [meta, date].filter(Boolean).join(' · ');
+
+      a.append(label, title, detail);
+      return a;
+    });
+
+  rootEl.hidden = lanes.length === 0;
+  rootEl.replaceChildren(...lanes);
+  rootEl.setAttribute('aria-label', zh ? '当前工作状态' : 'Live work state');
+  return lanes.length;
+}
+
 function syncFeaturedProjects(lang) {
   const key = lang === 'zh' ? 'zh' : 'en';
   const projects = Array.isArray(siteData.projects) ? siteData.projects : [];
@@ -787,6 +853,27 @@ function syncFeaturedProjects(lang) {
 
     const description = el.querySelector('.project-main > p');
     if (description) description.textContent = project.description?.[key] || project.description?.en || '';
+
+    let liveMeta = el.querySelector('.project-live-meta');
+    if (liveRepo) {
+      if (!liveMeta) {
+        liveMeta = document.createElement('div');
+        liveMeta.className = 'project-live-meta';
+        const tagsHost = el.querySelector('.project-tags');
+        if (tagsHost) tagsHost.before(liveMeta);
+        else el.querySelector('.project-main')?.appendChild(liveMeta);
+      }
+      const pushed = String(liveRepo.pushedAt || '').slice(0, 10);
+      liveMeta.textContent = [
+        liveRepo.language || '',
+        Number(liveRepo.stars || 0) > 0 ? Number(liveRepo.stars) + ' ★' : '',
+        Number(liveRepo.forks || 0) > 0 ? Number(liveRepo.forks) + ' F' : '',
+        pushed ? (key === 'zh' ? '更新 ' : 'updated ') + pushed : ''
+      ].filter(Boolean).join(' · ');
+      liveMeta.hidden = false;
+    } else if (liveMeta) {
+      liveMeta.hidden = true;
+    }
 
     const tags = el.querySelector('.project-tags');
     if (tags) {
