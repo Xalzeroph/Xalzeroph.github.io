@@ -231,6 +231,55 @@ h1 {
 }
 .hero-focus span { color: var(--soft); padding: 0 .25em; }
 
+.hero-now {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+.hero-now[hidden] { display: none; }
+.hero-now-index {
+  margin-right: 2px;
+  color: var(--soft);
+  font: 750 .62rem/1 var(--sans);
+  letter-spacing: .12em;
+}
+.hero-now-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 32px;
+  padding: 6px 9px;
+  border: 1px solid var(--line);
+  border-bottom-color: var(--line-strong);
+  border-radius: 7px;
+  background: var(--ghost);
+  font-size: .7rem;
+  line-height: 1;
+  transition:
+    transform .18s var(--ease-out),
+    border-color .18s ease,
+    background .18s ease;
+}
+.hero-now-chip:hover {
+  transform: translateY(-1px);
+  border-color: var(--ink);
+}
+.hero-now-kicker {
+  color: var(--soft);
+  font-size: .58rem;
+  font-weight: 760;
+  letter-spacing: .08em;
+}
+.hero-now-chip b {
+  font-weight: 720;
+  letter-spacing: -.01em;
+}
+.hero-now-chip time {
+  color: var(--soft);
+  font: 600 .58rem/1 var(--mono);
+}
 
 .hero-links { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 32px; }
 .text-link, .identity-links a, .back-top {
@@ -2744,6 +2793,10 @@ h2,
 }
 
 @media (max-width: 620px) {
+  .hero-now { gap: 6px; margin-top: 20px; }
+  .hero-now-chip { min-height: 30px; padding: 6px 8px; }
+  .hero-now-chip time { display: none; }
+
   .archive-gateway-inner {
     gap: 52px;
     padding-block: 76px;
