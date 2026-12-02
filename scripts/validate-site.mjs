@@ -20,7 +20,8 @@ if (!live || typeof live !== 'object') {
   fail('profile-live.js did not expose window.XALZEROPH_LIVE');
 } else {
   if (live.version !== 2) fail('profile-live.js version must be 2');
-  if (live.sourceSchemaVersion !== 2) fail('profile-live.js sourceSchemaVersion must be 2');
+  // The projected site contract is live.version. The upstream schema version is provenance.
+  if (!Number.isInteger(live.sourceSchemaVersion) || live.sourceSchemaVersion < 2) fail('profile-live.js sourceSchemaVersion must identify the canonical source');
   if (!/^[a-f0-9]{64}$/.test(String(live.snapshotHash || ''))) {
     fail('profile-live.js snapshotHash must be SHA-256');
   }
