@@ -1,8 +1,8 @@
 // Generated from Xalzeroph/Xalzeroph profile-data.json. Do not edit by hand.
 window.XALZEROPH_LIVE = Object.freeze({
   "version": 2,
-  "sourceSchemaVersion": 2,
-  "snapshotHash": "b3bd622d1f3266ab8fec5b0ac6a916187c490fe93d4cb268fd21ca83ae516a9a",
+  "sourceSchemaVersion": 14,
+  "snapshotHash": "1cc10541424c767fba8abd6dcc6293e3efa59cb137bac22b3be0e4d3aadbf0f3",
   "source": {
     "repository": "Xalzeroph/Xalzeroph",
     "ref": "main",
@@ -14,14 +14,15 @@ window.XALZEROPH_LIVE = Object.freeze({
     "bio": "Finding structure. Building systems.",
     "blog": "https://xalzeroph.github.io/",
     "location": "Chengdu Sichuan",
-    "company": "",
+    "company": "UESTC",
     "hireable": true,
     "avatarUrl": "https://avatars.githubusercontent.com/u/203086430?v=4",
     "profileUrl": "https://github.com/Xalzeroph",
-    "followers": 7,
-    "following": 4,
-    "publicRepos": 12,
-    "updatedAt": "2026-09-21T03:33:11Z",
+    "followers": 8,
+    "following": 5,
+    "publicRepos": 21,
+    "createdAt": "2025-03-13T09:21:31Z",
+    "updatedAt": "2026-09-25T04:35:29Z",
     "social": [
       {
         "provider": "generic",
@@ -49,9 +50,9 @@ window.XALZEROPH_LIVE = Object.freeze({
     "building": {
       "repository": "Noetrium",
       "url": "https://github.com/Xalzeroph/Noetrium",
-      "pushedAt": "2026-09-21T04:19:52Z",
+      "pushedAt": "2026-09-25T05:36:31Z",
       "language": "Python",
-      "stars": 2
+      "stars": 3
     },
     "shipping": {
       "repository": "Charterion",
@@ -62,32 +63,33 @@ window.XALZEROPH_LIVE = Object.freeze({
       "prerelease": false
     },
     "contributing": {
-      "repository": "huggingface/lerobot",
-      "number": 4683,
-      "title": "fix(record): persist action returned by robot",
-      "url": "https://github.com/huggingface/lerobot/pull/4683",
-      "occurredAt": "2026-09-20T23:38:48Z",
+      "repository": "isaac-sim/IsaacLab",
+      "number": 7901,
+      "title": "fix(physx): handle collection deletion events safely",
+      "url": "https://github.com/isaac-sim/IsaacLab/pull/7901",
+      "occurredAt": "2026-09-23T02:05:08Z",
       "state": "OPEN"
     }
   },
   "repositories": {
-    "checked": 10,
+    "checked": 19,
     "selected": [
       "Noetrium",
       "AnchorBell",
-      "Charterion"
+      "Charterion",
+      "vehicle-window-restoration",
+      "math_modeling-agent"
     ],
     "recent": [
       "Noetrium",
       "AnchorBell",
       "Charterion",
       "vehicle-window-restoration",
-      "C-ACT",
-      "math_modeling-agent"
+      "C-ACT"
     ],
     "totals": {
       "repos": 6,
-      "stars": 11,
+      "stars": 12,
       "forks": 1,
       "active30": 4
     },
@@ -116,10 +118,10 @@ window.XALZEROPH_LIVE = Object.freeze({
           "scientific-computing"
         ],
         "language": "Python",
-        "stars": 2,
+        "stars": 3,
         "forks": 1,
-        "pushedAt": "2026-09-21T04:19:52Z",
-        "updatedAt": "2026-09-21T04:19:56Z",
+        "pushedAt": "2026-09-25T05:36:31Z",
+        "updatedAt": "2026-09-25T05:36:35Z",
         "homepage": "",
         "license": "Apache-2.0"
       },
@@ -225,31 +227,15 @@ window.XALZEROPH_LIVE = Object.freeze({
   },
   "contributions": {
     "current": {
-      "from": "2025-09-22T00:00:00.000Z",
-      "to": "2026-09-21T23:59:59.000Z",
+      "from": "2025-09-26T00:00:00.000Z",
+      "to": "2026-09-25T23:59:59.000Z",
       "summary": {
-        "total": 4714,
-        "activeDays": 48,
-        "maxDay": 1225,
+        "total": 8579,
+        "activeDays": 52,
+        "maxDay": 1516,
         "longestStreak": 16
       },
       "days": [
-        [
-          "2025-09-22",
-          0
-        ],
-        [
-          "2025-09-23",
-          0
-        ],
-        [
-          "2025-09-24",
-          0
-        ],
-        [
-          "2025-09-25",
-          0
-        ],
         [
           "2025-09-26",
           0
@@ -1684,21 +1670,37 @@ window.XALZEROPH_LIVE = Object.freeze({
         ],
         [
           "2026-09-19",
-          1225
+          1286
         ],
         [
           "2026-09-20",
-          845
+          1423
         ],
         [
           "2026-09-21",
-          561
+          1516
+        ],
+        [
+          "2026-09-22",
+          310
+        ],
+        [
+          "2026-09-23",
+          365
+        ],
+        [
+          "2026-09-24",
+          1055
+        ],
+        [
+          "2026-09-25",
+          541
         ]
       ]
     },
     "previous": {
-      "from": "2024-09-22T00:00:00.000Z",
-      "to": "2025-09-21T23:59:59.999Z",
+      "from": "2024-09-26T00:00:00.000Z",
+      "to": "2025-09-25T23:59:59.999Z",
       "summary": {
         "total": 1,
         "activeDays": 1,
@@ -1707,57 +1709,300 @@ window.XALZEROPH_LIVE = Object.freeze({
       }
     },
     "collaboration": {
+      "contributorPortfolio": {
+        "query": "author:Xalzeroph is:pr is:merged",
+        "searchTotal": 643,
+        "indexedMergedPullRequests": 643,
+        "truncated": false,
+        "internalNamespaces": [
+          "xalzeroph"
+        ],
+        "namespacePolicy": "profile-root-derived-v1",
+        "namespaceRoot": "xalzeroph",
+        "selectionBasis": "merged-prs+public-adoption",
+        "projects": [
+          {
+            "repository": "HKUDS/nanobot",
+            "owner": "HKUDS",
+            "name": "nanobot",
+            "url": "https://github.com/HKUDS/nanobot",
+            "description": "Ultra-lightweight, open-source, self-hosted personal AI agent framework in Python with WebUI, tools, memory, MCP, multi-agent workflows, automation, and chat apps",
+            "language": "Python",
+            "stars": 48558,
+            "forks": 8576,
+            "topics": [
+              "agent-framework",
+              "ai-agent",
+              "ai-agents",
+              "chatbot",
+              "chatops",
+              "discord-bot",
+              "llm-agents",
+              "llms",
+              "local-llm",
+              "mcp",
+              "model-context-protocol",
+              "multi-agent",
+              "openai-compatible",
+              "openclaw",
+              "personal-ai-assistant",
+              "python",
+              "self-hosted",
+              "telegram-bot-ai-assistant",
+              "webui",
+              "workflow-automation"
+            ],
+            "archived": false,
+            "pushedAt": "2026-09-25T06:51:03Z",
+            "mergedPullRequests": 2,
+            "firstMergedAt": "2026-09-22T16:04:20Z",
+            "lastMergedAt": "2026-09-22T16:29:52Z",
+            "lastPullRequestNumber": 5867,
+            "lastPullRequestUrl": "https://github.com/HKUDS/nanobot/pull/5867",
+            "lastPullRequestTitle": "fix(files): decode BOM-marked text correctly",
+            "adoptionSignal": 57134,
+            "impactScore": 644.513759
+          },
+          {
+            "repository": "isaac-sim/IsaacLab",
+            "owner": "isaac-sim",
+            "name": "IsaacLab",
+            "url": "https://github.com/isaac-sim/IsaacLab",
+            "description": "Unified framework for robot learning with multi-physics/renderer support",
+            "language": "Python",
+            "stars": 8221,
+            "forks": 3913,
+            "topics": [
+              "isaac-sim",
+              "omniverse-kit-extension",
+              "robot-learning",
+              "robotics"
+            ],
+            "archived": false,
+            "pushedAt": "2026-09-25T07:02:09Z",
+            "mergedPullRequests": 2,
+            "firstMergedAt": "2026-09-21T07:06:59Z",
+            "lastMergedAt": "2026-09-22T07:44:12Z",
+            "lastPullRequestNumber": 7893,
+            "lastPullRequestUrl": "https://github.com/isaac-sim/IsaacLab/pull/7893",
+            "lastPullRequestTitle": "Fix DelayBuffer state mutation on invalid lag",
+            "adoptionSignal": 12134,
+            "impactScore": 474.97821
+          },
+          {
+            "repository": "00zero-zero/pair-engineering-lab",
+            "owner": "00zero-zero",
+            "name": "pair-engineering-lab",
+            "url": "https://github.com/00zero-zero/pair-engineering-lab",
+            "description": "Independent, reviewable engineering contributions for real pair-programming and collaboration practice.",
+            "language": "",
+            "stars": 0,
+            "forks": 1,
+            "topics": [],
+            "archived": false,
+            "pushedAt": "2026-09-21T16:34:34Z",
+            "mergedPullRequests": 99,
+            "firstMergedAt": "2026-09-21T15:46:23Z",
+            "lastMergedAt": "2026-09-21T16:34:34Z",
+            "lastPullRequestNumber": 100,
+            "lastPullRequestUrl": "https://github.com/00zero-zero/pair-engineering-lab/pull/100",
+            "lastPullRequestTitle": "docs: add Secret rotation",
+            "adoptionSignal": 1,
+            "impactScore": 7.628093
+          },
+          {
+            "repository": "00zero-zero/agent-runtime-engineering-notes",
+            "owner": "00zero-zero",
+            "name": "agent-runtime-engineering-notes",
+            "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+            "description": "Engineering notes on agent runtimes, orchestration, observability, and experiment systems.",
+            "language": "",
+            "stars": 0,
+            "forks": 1,
+            "topics": [],
+            "archived": false,
+            "pushedAt": "2026-09-22T12:57:48Z",
+            "mergedPullRequests": 58,
+            "firstMergedAt": "2026-09-21T15:19:32Z",
+            "lastMergedAt": "2026-09-22T12:57:49Z",
+            "lastPullRequestNumber": 73,
+            "lastPullRequestUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/73",
+            "lastPullRequestTitle": "docs: add metric provenance guide",
+            "adoptionSignal": 1,
+            "impactScore": 6.87176
+          },
+          {
+            "repository": "00zero-zero/github-collaboration-lab",
+            "owner": "00zero-zero",
+            "name": "github-collaboration-lab",
+            "url": "https://github.com/00zero-zero/github-collaboration-lab",
+            "description": "Practical Git and GitHub collaboration patterns, multi-account workflows, review practices, and reproducible examples.",
+            "language": "PowerShell",
+            "stars": 0,
+            "forks": 1,
+            "topics": [],
+            "archived": false,
+            "pushedAt": "2026-09-21T15:41:00Z",
+            "mergedPullRequests": 16,
+            "firstMergedAt": "2026-09-21T15:17:35Z",
+            "lastMergedAt": "2026-09-21T15:41:00Z",
+            "lastPullRequestNumber": 38,
+            "lastPullRequestUrl": "https://github.com/00zero-zero/github-collaboration-lab/pull/38",
+            "lastPullRequestTitle": "chore: add markdownlint configuration",
+            "adoptionSignal": 1,
+            "impactScore": 5.076864
+          },
+          {
+            "repository": "00zero-zero/research-reproducibility-notes",
+            "owner": "00zero-zero",
+            "name": "research-reproducibility-notes",
+            "url": "https://github.com/00zero-zero/research-reproducibility-notes",
+            "description": "Practical notes on reproducible experiments, Git workflows, and research infrastructure.",
+            "language": "",
+            "stars": 0,
+            "forks": 1,
+            "topics": [],
+            "archived": false,
+            "pushedAt": "2026-09-21T15:31:32Z",
+            "mergedPullRequests": 10,
+            "firstMergedAt": "2026-09-21T15:18:34Z",
+            "lastMergedAt": "2026-09-21T15:31:32Z",
+            "lastPullRequestNumber": 20,
+            "lastPullRequestUrl": "https://github.com/00zero-zero/research-reproducibility-notes/pull/20",
+            "lastPullRequestTitle": "docs: add hardware provenance guide",
+            "adoptionSignal": 1,
+            "impactScore": 4.450125
+          }
+        ]
+      },
       "repositories": [
         {
-          "repository": "isaac-sim/IsaacLab",
-          "url": "https://github.com/isaac-sim/IsaacLab",
-          "language": "Python",
-          "languageColor": "#3572A5",
-          "stars": 8180,
-          "commits": 0,
-          "pullRequests": 5,
+          "repository": "00zero-zero/pair-engineering-lab",
+          "url": "https://github.com/00zero-zero/pair-engineering-lab",
+          "language": "",
+          "languageColor": "",
+          "stars": 0,
+          "commits": 80,
+          "pullRequests": 100,
           "reviews": 0,
-          "total": 5
+          "total": 180
         },
         {
-          "repository": "huggingface/lerobot",
-          "url": "https://github.com/huggingface/lerobot",
-          "language": "Python",
-          "languageColor": "#3572A5",
-          "stars": 27665,
-          "commits": 0,
-          "pullRequests": 4,
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "language": "",
+          "languageColor": "",
+          "stars": 0,
+          "commits": 11,
+          "pullRequests": 59,
           "reviews": 0,
-          "total": 4
+          "total": 70
         },
         {
-          "repository": "OpenHands/OpenHands",
-          "url": "https://github.com/OpenHands/OpenHands",
-          "language": "TypeScript",
-          "languageColor": "#3178c6",
-          "stars": 88670,
-          "commits": 0,
-          "pullRequests": 2,
+          "repository": "00zero-zero/github-collaboration-lab",
+          "url": "https://github.com/00zero-zero/github-collaboration-lab",
+          "language": "PowerShell",
+          "languageColor": "#012456",
+          "stars": 0,
+          "commits": 18,
+          "pullRequests": 22,
           "reviews": 0,
-          "total": 2
+          "total": 40
+        },
+        {
+          "repository": "00zero-zero/research-reproducibility-notes",
+          "url": "https://github.com/00zero-zero/research-reproducibility-notes",
+          "language": "",
+          "languageColor": "",
+          "stars": 0,
+          "commits": 10,
+          "pullRequests": 15,
+          "reviews": 0,
+          "total": 25
         },
         {
           "repository": "PrismarineJS/mineflayer",
           "url": "https://github.com/PrismarineJS/mineflayer",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 7474,
+          "stars": 7492,
           "commits": 0,
-          "pullRequests": 1,
+          "pullRequests": 10,
           "reviews": 0,
-          "total": 1
+          "total": 10
         },
         {
-          "repository": "Xalzeroph-Research/agent-research-sem",
-          "url": "https://github.com/Xalzeroph-Research/agent-research-sem",
+          "repository": "HKUDS/nanobot",
+          "url": "https://github.com/HKUDS/nanobot",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 1,
+          "stars": 48558,
+          "commits": 6,
+          "pullRequests": 2,
+          "reviews": 0,
+          "total": 8
+        },
+        {
+          "repository": "isaac-sim/IsaacLab",
+          "url": "https://github.com/isaac-sim/IsaacLab",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "stars": 8221,
+          "commits": 2,
+          "pullRequests": 5,
+          "reviews": 0,
+          "total": 7
+        },
+        {
+          "repository": "huggingface/lerobot",
+          "url": "https://github.com/huggingface/lerobot",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "stars": 27767,
+          "commits": 0,
+          "pullRequests": 4,
+          "reviews": 0,
+          "total": 4
+        },
+        {
+          "repository": "browser-use/browser-harness",
+          "url": "https://github.com/browser-use/browser-harness",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "stars": 18100,
+          "commits": 0,
+          "pullRequests": 3,
+          "reviews": 0,
+          "total": 3
+        },
+        {
+          "repository": "OpenHands/OpenHands",
+          "url": "https://github.com/OpenHands/OpenHands",
+          "language": "TypeScript",
+          "languageColor": "#3178c6",
+          "stars": 89120,
+          "commits": 0,
+          "pullRequests": 2,
+          "reviews": 0,
+          "total": 2
+        },
+        {
+          "repository": "zai-org/Open-AutoGLM",
+          "url": "https://github.com/zai-org/Open-AutoGLM",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "stars": 26301,
+          "commits": 0,
+          "pullRequests": 2,
+          "reviews": 0,
+          "total": 2
+        },
+        {
+          "repository": "browser-use/jev-ultrafast",
+          "url": "https://github.com/browser-use/jev-ultrafast",
+          "language": "Python",
+          "languageColor": "#3572A5",
+          "stars": 19954,
           "commits": 0,
           "pullRequests": 1,
           "reviews": 0,
@@ -1766,7 +2011,187 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       "recentPullRequests": [
         {
-          "occurredAt": "2026-09-20T23:38:48Z",
+          "occurredAt": "2026-09-23T17:34:33Z",
+          "createdAt": "2026-09-22T11:52:59Z",
+          "url": "https://github.com/browser-use/browser-harness/pull/832",
+          "title": "fix(paths): harden private directories on Windows",
+          "number": 832,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "browser-use/browser-harness",
+          "repositoryUrl": "https://github.com/browser-use/browser-harness",
+          "owner": "browser-use"
+        },
+        {
+          "occurredAt": "2026-09-23T07:12:52Z",
+          "createdAt": "2026-09-23T07:08:52Z",
+          "url": "https://github.com/PrismarineJS/mineflayer/pull/4156",
+          "title": "fix(bed): remove sleep listener after timeout",
+          "number": 4156,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "PrismarineJS/mineflayer",
+          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
+          "owner": "PrismarineJS"
+        },
+        {
+          "occurredAt": "2026-09-23T06:16:12Z",
+          "createdAt": "2026-09-23T06:12:09Z",
+          "url": "https://github.com/PrismarineJS/mineflayer/pull/4155",
+          "title": "Restore book state after write failures",
+          "number": 4155,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "PrismarineJS/mineflayer",
+          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
+          "owner": "PrismarineJS"
+        },
+        {
+          "occurredAt": "2026-09-23T06:07:59Z",
+          "createdAt": "2026-09-23T06:07:59Z",
+          "url": "https://github.com/PrismarineJS/mineflayer/pull/4154",
+          "title": "Clear stale scoreboard display slots",
+          "number": 4154,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "PrismarineJS/mineflayer",
+          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
+          "owner": "PrismarineJS"
+        },
+        {
+          "occurredAt": "2026-09-23T06:00:20Z",
+          "createdAt": "2026-09-23T05:56:19Z",
+          "url": "https://github.com/PrismarineJS/mineflayer/pull/4153",
+          "title": "Fix empty title text components",
+          "number": 4153,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "PrismarineJS/mineflayer",
+          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
+          "owner": "PrismarineJS"
+        },
+        {
+          "occurredAt": "2026-09-23T04:58:43Z",
+          "createdAt": "2026-09-23T04:54:31Z",
+          "url": "https://github.com/PrismarineJS/mineflayer/pull/4152",
+          "title": "fix: handle rejected creative slot clears",
+          "number": 4152,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "PrismarineJS/mineflayer",
+          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
+          "owner": "PrismarineJS"
+        },
+        {
+          "occurredAt": "2026-09-23T04:49:38Z",
+          "createdAt": "2026-09-23T02:22:34Z",
+          "url": "https://github.com/browser-use/browser-harness/pull/835",
+          "title": "fix(ipc): preserve live Unix daemon endpoints",
+          "number": 835,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "browser-use/browser-harness",
+          "repositoryUrl": "https://github.com/browser-use/browser-harness",
+          "owner": "browser-use"
+        },
+        {
+          "occurredAt": "2026-09-23T04:48:02Z",
+          "createdAt": "2026-09-23T04:48:02Z",
+          "url": "https://github.com/PrismarineJS/mineflayer/pull/4151",
+          "title": "fix: keep waiting for the placed entity",
+          "number": 4151,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "PrismarineJS/mineflayer",
+          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
+          "owner": "PrismarineJS"
+        },
+        {
+          "occurredAt": "2026-09-23T04:45:48Z",
+          "createdAt": "2026-09-23T04:45:48Z",
+          "url": "https://github.com/PrismarineJS/mineflayer/pull/4150",
+          "title": "fix: remove stale sleep listener after bed timeout",
+          "number": 4150,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "PrismarineJS/mineflayer",
+          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
+          "owner": "PrismarineJS"
+        },
+        {
+          "occurredAt": "2026-09-23T04:30:29Z",
+          "createdAt": "2026-09-19T10:48:24Z",
+          "url": "https://github.com/OpenHands/OpenHands/pull/17542",
+          "title": "fix(cloud): retry failed sandbox resumes",
+          "number": 17542,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "OpenHands/OpenHands",
+          "repositoryUrl": "https://github.com/OpenHands/OpenHands",
+          "owner": "OpenHands"
+        },
+        {
+          "occurredAt": "2026-09-23T02:47:45Z",
+          "createdAt": "2026-09-23T02:22:12Z",
+          "url": "https://github.com/browser-use/browser-harness/pull/834",
+          "title": "fix(recorder): use event activity for idle rollover",
+          "number": 834,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "browser-use/browser-harness",
+          "repositoryUrl": "https://github.com/browser-use/browser-harness",
+          "owner": "browser-use"
+        },
+        {
+          "occurredAt": "2026-09-23T02:42:12Z",
+          "createdAt": "2026-09-23T02:38:07Z",
+          "url": "https://github.com/PrismarineJS/mineflayer/pull/4148",
+          "title": "Fix entity placement wait after unrelated spawns",
+          "number": 4148,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "PrismarineJS/mineflayer",
+          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
+          "owner": "PrismarineJS"
+        },
+        {
+          "occurredAt": "2026-09-23T02:40:17Z",
+          "createdAt": "2026-09-23T02:40:17Z",
+          "url": "https://github.com/PrismarineJS/mineflayer/pull/4149",
+          "title": "Fix overlapping chat patterns after partial pattern sets",
+          "number": 4149,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "PrismarineJS/mineflayer",
+          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
+          "owner": "PrismarineJS"
+        },
+        {
+          "occurredAt": "2026-09-23T02:15:21Z",
+          "createdAt": "2026-09-23T02:15:21Z",
+          "url": "https://github.com/zai-org/Open-AutoGLM/pull/427",
+          "title": "fix(hdc): isolate screenshot temp files",
+          "number": 427,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "zai-org/Open-AutoGLM",
+          "repositoryUrl": "https://github.com/zai-org/Open-AutoGLM",
+          "owner": "zai-org"
+        },
+        {
+          "occurredAt": "2026-09-23T02:05:08Z",
+          "createdAt": "2026-09-19T11:17:08Z",
+          "url": "https://github.com/isaac-sim/IsaacLab/pull/7901",
+          "title": "fix(physx): handle collection deletion events safely",
+          "number": 7901,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "isaac-sim/IsaacLab",
+          "repositoryUrl": "https://github.com/isaac-sim/IsaacLab",
+          "owner": "isaac-sim"
+        },
+        {
+          "occurredAt": "2026-09-23T02:04:06Z",
           "createdAt": "2026-09-19T10:48:45Z",
           "url": "https://github.com/huggingface/lerobot/pull/4683",
           "title": "fix(record): persist action returned by robot",
@@ -1776,6 +2201,318 @@ window.XALZEROPH_LIVE = Object.freeze({
           "repository": "huggingface/lerobot",
           "repositoryUrl": "https://github.com/huggingface/lerobot",
           "owner": "huggingface"
+        },
+        {
+          "occurredAt": "2026-09-22T16:29:53Z",
+          "createdAt": "2026-09-22T13:50:58Z",
+          "url": "https://github.com/HKUDS/nanobot/pull/5867",
+          "title": "fix(files): decode BOM-marked text correctly",
+          "number": 5867,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T16:29:52Z",
+          "repository": "HKUDS/nanobot",
+          "repositoryUrl": "https://github.com/HKUDS/nanobot",
+          "owner": "HKUDS"
+        },
+        {
+          "occurredAt": "2026-09-22T16:04:20Z",
+          "createdAt": "2026-09-22T13:59:00Z",
+          "url": "https://github.com/HKUDS/nanobot/pull/5868",
+          "title": "fix(exec): invoke quoted Windows executable without arguments",
+          "number": 5868,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T16:04:20Z",
+          "repository": "HKUDS/nanobot",
+          "repositoryUrl": "https://github.com/HKUDS/nanobot",
+          "owner": "HKUDS"
+        },
+        {
+          "occurredAt": "2026-09-22T14:21:26Z",
+          "createdAt": "2026-09-22T14:21:26Z",
+          "url": "https://github.com/zai-org/Open-AutoGLM/pull/425",
+          "title": "fix(adb): report failed app launches",
+          "number": 425,
+          "state": "OPEN",
+          "mergedAt": "",
+          "repository": "zai-org/Open-AutoGLM",
+          "repositoryUrl": "https://github.com/zai-org/Open-AutoGLM",
+          "owner": "zai-org"
+        },
+        {
+          "occurredAt": "2026-09-22T13:28:17Z",
+          "createdAt": "2026-09-22T13:26:17Z",
+          "url": "https://github.com/browser-use/jev-ultrafast/pull/121",
+          "title": "fix(browser): close target when initialization fails",
+          "number": 121,
+          "state": "CLOSED",
+          "mergedAt": "",
+          "repository": "browser-use/jev-ultrafast",
+          "repositoryUrl": "https://github.com/browser-use/jev-ultrafast",
+          "owner": "browser-use"
+        },
+        {
+          "occurredAt": "2026-09-22T12:57:49Z",
+          "createdAt": "2026-09-22T12:52:02Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/73",
+          "title": "docs: add metric provenance guide",
+          "number": 73,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:57:49Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:57:45Z",
+          "createdAt": "2026-09-22T12:51:57Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/72",
+          "title": "docs: add environment capability negotiation guide",
+          "number": 72,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:57:44Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:57:40Z",
+          "createdAt": "2026-09-22T12:51:52Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/71",
+          "title": "docs: add resource garbage collection guide",
+          "number": 71,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:57:40Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:57:34Z",
+          "createdAt": "2026-09-22T12:51:47Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/70",
+          "title": "docs: add runtime image identity guide",
+          "number": 70,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:57:34Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:57:29Z",
+          "createdAt": "2026-09-22T12:51:41Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/69",
+          "title": "docs: add communication visibility guide",
+          "number": 69,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:57:28Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:57:24Z",
+          "createdAt": "2026-09-22T12:51:36Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/68",
+          "title": "docs: add warm pool isolation guide",
+          "number": 68,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:57:24Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:57:19Z",
+          "createdAt": "2026-09-22T12:51:31Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/67",
+          "title": "docs: add configuration layering guide",
+          "number": 67,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:57:19Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:57:14Z",
+          "createdAt": "2026-09-22T12:51:25Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/66",
+          "title": "docs: add cache invalidation guide",
+          "number": 66,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:57:14Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:57:09Z",
+          "createdAt": "2026-09-22T12:51:19Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/65",
+          "title": "docs: add effect reconciliation guide",
+          "number": 65,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:57:08Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:57:03Z",
+          "createdAt": "2026-09-22T12:51:14Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/64",
+          "title": "docs: add duplicate suppression guide",
+          "number": 64,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:57:03Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:58Z",
+          "createdAt": "2026-09-22T12:51:09Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/63",
+          "title": "docs: add content addressed storage guide",
+          "number": 63,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:58Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:53Z",
+          "createdAt": "2026-09-22T12:51:03Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/62",
+          "title": "docs: add temporary file lifecycle guide",
+          "number": 62,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:53Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:48Z",
+          "createdAt": "2026-09-22T12:50:58Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/61",
+          "title": "docs: add accelerator allocation guide",
+          "number": 61,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:48Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:42Z",
+          "createdAt": "2026-09-22T12:50:52Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/60",
+          "title": "docs: add executor isolation guide",
+          "number": 60,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:42Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:37Z",
+          "createdAt": "2026-09-22T12:50:47Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/59",
+          "title": "docs: add shared state conflicts guide",
+          "number": 59,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:36Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:32Z",
+          "createdAt": "2026-09-22T12:50:42Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/58",
+          "title": "docs: add message ordering guide",
+          "number": 58,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:31Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:27Z",
+          "createdAt": "2026-09-22T12:50:36Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/57",
+          "title": "docs: add human intervention boundary guide",
+          "number": 57,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:27Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:22Z",
+          "createdAt": "2026-09-22T12:50:31Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/56",
+          "title": "docs: add nested runtime ownership guide",
+          "number": 56,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:22Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:17Z",
+          "createdAt": "2026-09-22T12:50:26Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/55",
+          "title": "docs: add benchmark binding guide",
+          "number": 55,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:17Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:12Z",
+          "createdAt": "2026-09-22T12:50:21Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/54",
+          "title": "docs: add trial identity guide",
+          "number": 54,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:12Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:08Z",
+          "createdAt": "2026-09-22T12:50:16Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/53",
+          "title": "docs: add scorer determinism guide",
+          "number": 53,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:08Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
+        },
+        {
+          "occurredAt": "2026-09-22T12:56:04Z",
+          "createdAt": "2026-09-22T12:50:10Z",
+          "url": "https://github.com/00zero-zero/agent-runtime-engineering-notes/pull/52",
+          "title": "docs: add evaluator isolation guide",
+          "number": 52,
+          "state": "MERGED",
+          "mergedAt": "2026-09-22T12:56:04Z",
+          "repository": "00zero-zero/agent-runtime-engineering-notes",
+          "repositoryUrl": "https://github.com/00zero-zero/agent-runtime-engineering-notes",
+          "owner": "00zero-zero"
         }
       ]
     }
@@ -1783,33 +2520,88 @@ window.XALZEROPH_LIVE = Object.freeze({
   "languages": [
     {
       "name": "Python",
-      "bytes": 17517530,
-      "percent": 73.677488
+      "bytes": 20434896,
+      "percent": 76.498498
     },
     {
       "name": "Rust",
-      "bytes": 1838956,
-      "percent": 7.734518
+      "bytes": 1838993,
+      "percent": 6.884312
     },
     {
       "name": "HTML",
       "bytes": 1394987,
-      "percent": 5.867216
+      "percent": 5.222166
     },
     {
       "name": "Java",
       "bytes": 1372616,
-      "percent": 5.773125
+      "percent": 5.138419
     },
     {
       "name": "TypeScript",
-      "bytes": 1210396,
-      "percent": 5.09084
+      "bytes": 1210482,
+      "percent": 4.531467
     },
     {
       "name": "JavaScript",
-      "bytes": 224889,
-      "percent": 0.945867
+      "bytes": 225034,
+      "percent": 0.84242
+    },
+    {
+      "name": "TeX",
+      "bytes": 124224,
+      "percent": 0.465035
+    },
+    {
+      "name": "Shell",
+      "bytes": 47502,
+      "percent": 0.177825
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 15927,
+      "percent": 0.059623
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 12207,
+      "percent": 0.045697
+    },
+    {
+      "name": "C#",
+      "bytes": 8763,
+      "percent": 0.032804
+    },
+    {
+      "name": "CSS",
+      "bytes": 8715,
+      "percent": 0.032625
+    },
+    {
+      "name": "CMake",
+      "bytes": 8131,
+      "percent": 0.030439
+    },
+    {
+      "name": "Batchfile",
+      "bytes": 5261,
+      "percent": 0.019695
+    },
+    {
+      "name": "Jinja",
+      "bytes": 2232,
+      "percent": 0.008356
+    },
+    {
+      "name": "GLSL",
+      "bytes": 2183,
+      "percent": 0.008172
+    },
+    {
+      "name": "Makefile",
+      "bytes": 654,
+      "percent": 0.002448
     }
   ],
   "researchSignals": [
@@ -1817,8 +2609,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       "slug": "recovery",
       "score": 3.75,
       "repositoryCount": 3,
-      "stars": 8,
-      "latest": 1789964392000,
+      "stars": 9,
+      "latest": 1790314591000,
       "repositories": [
         "AnchorBell",
         "Charterion",
@@ -1836,6 +2628,90 @@ window.XALZEROPH_LIVE = Object.freeze({
         {
           "repository": "Noetrium",
           "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "ai-agents",
+      "score": 20.643856,
+      "repositoryCount": 2,
+      "stars": 6,
+      "latest": 1790314591000,
+      "repositories": [
+        "Charterion",
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 10.321928
+        },
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "llm-agents",
+      "score": 20.643856,
+      "repositoryCount": 2,
+      "stars": 6,
+      "latest": 1790314591000,
+      "repositories": [
+        "Charterion",
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 10.321928
+        },
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "multi-agent",
+      "score": 20.643856,
+      "repositoryCount": 2,
+      "stars": 6,
+      "latest": 1790314591000,
+      "repositories": [
+        "Charterion",
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 10.321928
+        },
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "reproducibility",
+      "score": 20.643856,
+      "repositoryCount": 2,
+      "stars": 6,
+      "latest": 1790314591000,
+      "repositories": [
+        "AnchorBell",
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 10.321928
+        },
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
         }
       ]
     },
@@ -1861,95 +2737,11 @@ window.XALZEROPH_LIVE = Object.freeze({
       ]
     },
     {
-      "slug": "ai-agents",
-      "score": 20.321928,
-      "repositoryCount": 2,
-      "stars": 5,
-      "latest": 1789964392000,
-      "repositories": [
-        "Charterion",
-        "Noetrium"
-      ],
-      "repositoryScores": [
-        {
-          "repository": "Charterion",
-          "score": 10.321928
-        },
-        {
-          "repository": "Noetrium",
-          "score": 10
-        }
-      ]
-    },
-    {
-      "slug": "llm-agents",
-      "score": 20.321928,
-      "repositoryCount": 2,
-      "stars": 5,
-      "latest": 1789964392000,
-      "repositories": [
-        "Charterion",
-        "Noetrium"
-      ],
-      "repositoryScores": [
-        {
-          "repository": "Charterion",
-          "score": 10.321928
-        },
-        {
-          "repository": "Noetrium",
-          "score": 10
-        }
-      ]
-    },
-    {
-      "slug": "multi-agent",
-      "score": 20.321928,
-      "repositoryCount": 2,
-      "stars": 5,
-      "latest": 1789964392000,
-      "repositories": [
-        "Charterion",
-        "Noetrium"
-      ],
-      "repositoryScores": [
-        {
-          "repository": "Charterion",
-          "score": 10.321928
-        },
-        {
-          "repository": "Noetrium",
-          "score": 10
-        }
-      ]
-    },
-    {
-      "slug": "reproducibility",
-      "score": 20.321928,
-      "repositoryCount": 2,
-      "stars": 5,
-      "latest": 1789964392000,
-      "repositories": [
-        "AnchorBell",
-        "Noetrium"
-      ],
-      "repositoryScores": [
-        {
-          "repository": "AnchorBell",
-          "score": 10.321928
-        },
-        {
-          "repository": "Noetrium",
-          "score": 10
-        }
-      ]
-    },
-    {
       "slug": "observability",
-      "score": 11.25,
+      "score": 11.571928,
       "repositoryCount": 2,
-      "stars": 5,
-      "latest": 1789964392000,
+      "stars": 6,
+      "latest": 1790314591000,
       "repositories": [
         "AnchorBell",
         "Noetrium"
@@ -1961,7 +2753,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         },
         {
           "repository": "Noetrium",
-          "score": 10
+          "score": 10.321928
         }
       ]
     },
@@ -1969,8 +2761,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       "slug": "agents",
       "score": 2.5,
       "repositoryCount": 2,
-      "stars": 5,
-      "latest": 1789964392000,
+      "stars": 6,
+      "latest": 1790314591000,
       "repositories": [
         "Charterion",
         "Noetrium"
@@ -1990,8 +2782,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       "slug": "evidence",
       "score": 2.5,
       "repositoryCount": 2,
-      "stars": 5,
-      "latest": 1789964392000,
+      "stars": 6,
+      "latest": 1790314591000,
       "repositories": [
         "Charterion",
         "Noetrium"
@@ -2003,6 +2795,1200 @@ window.XALZEROPH_LIVE = Object.freeze({
         },
         {
           "repository": "Noetrium",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "reproducible",
+      "score": 2.5,
+      "repositoryCount": 2,
+      "stars": 6,
+      "latest": 1790314591000,
+      "repositories": [
+        "AnchorBell",
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        },
+        {
+          "repository": "Noetrium",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "agent",
+      "score": 2.5,
+      "repositoryCount": 2,
+      "stars": 4,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion",
+        "math_modeling-agent"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        },
+        {
+          "repository": "math_modeling-agent",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "backtesting",
+      "score": 11.571928,
+      "repositoryCount": 1,
+      "stars": 6,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 11.571928
+        }
+      ]
+    },
+    {
+      "slug": "binance",
+      "score": 11.571928,
+      "repositoryCount": 1,
+      "stars": 6,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 11.571928
+        }
+      ]
+    },
+    {
+      "slug": "testnet",
+      "score": 11.571928,
+      "repositoryCount": 1,
+      "stars": 6,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 11.571928
+        }
+      ]
+    },
+    {
+      "slug": "chatgpt",
+      "score": 11.571928,
+      "repositoryCount": 1,
+      "stars": 6,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 11.571928
+        }
+      ]
+    },
+    {
+      "slug": "agent-evaluation",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "agent-research",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "agentic-ai",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "ai-infrastructure",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "artificial-intelligence",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "benchmarking",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "experiment-management",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "fault-tolerance",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "reproducible-research",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "research-infrastructure",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "scientific-computing",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "algorithmic-trading",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "binance-futures",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "event-driven",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "low-latency",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "maker-only",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "market-making",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "order-management",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "quantitative-trading",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "risk-management",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "trading-engine",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "agent-orchestration",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "browser-automation",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "chatgpt-web",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "control-plane",
+      "score": 10.321928,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 10.321928
+        }
+      ]
+    },
+    {
+      "slug": "environments",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "evaluation",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "experiments",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "models",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "noetrium",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "verification",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1790314591000,
+      "repositories": [
+        "Noetrium"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Noetrium",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "anchorbell",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "controlled",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "controls",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "equity",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "execution",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "first",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "historical",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "lifecycle",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "maker",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "management",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "market",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "only",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "order",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "perpetual",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "replay",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "risk",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "trading",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959943000,
+      "repositories": [
+        "AnchorBell"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "AnchorBell",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "browser",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "charterion",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "control",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "dispatch",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "durable",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "hosting",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "multi",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "orchestration",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "plane",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "review",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "self",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "state",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "task",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "worktrees",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 3,
+      "latest": 1789959791000,
+      "repositories": [
+        "Charterion"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "Charterion",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "restoration",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 1,
+      "latest": 1789655221000,
+      "repositories": [
+        "vehicle-window-restoration"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "vehicle-window-restoration",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "vehicle",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 1,
+      "latest": 1789655221000,
+      "repositories": [
+        "vehicle-window-restoration"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "vehicle-window-restoration",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "window",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 1,
+      "latest": 1789655221000,
+      "repositories": [
+        "vehicle-window-restoration"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "vehicle-window-restoration",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "math",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 1,
+      "latest": 1779530748000,
+      "repositories": [
+        "math_modeling-agent"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "math_modeling-agent",
+          "score": 1.25
+        }
+      ]
+    },
+    {
+      "slug": "modeling",
+      "score": 1.25,
+      "repositoryCount": 1,
+      "stars": 1,
+      "latest": 1779530748000,
+      "repositories": [
+        "math_modeling-agent"
+      ],
+      "repositoryScores": [
+        {
+          "repository": "math_modeling-agent",
           "score": 1.25
         }
       ]
@@ -2040,6 +4026,10 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "date": "2026-09-20",
         "total": 11
+      },
+      {
+        "date": "2026-09-24",
+        "total": 12
       }
     ]
   }
