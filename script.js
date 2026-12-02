@@ -9,59 +9,21 @@ const liveRepositories = new Map(
 );
 
 const resolvedProfileLinks = () => {
-  const links = new Map(
-    (Array.isArray(siteData.profile?.links) ? siteData.profile.links : [])
-      .map(link => [link.slug, { ...link }])
-  );
-
-  if (liveIdentity.profileUrl) {
-    links.set('github', {
-      ...(links.get('github') || {}),
-      slug: 'github',
-      label: { en: 'GitHub', zh: 'GitHub' },
-      url: liveIdentity.profileUrl,
-      rel: 'me',
-      primary: true,
-      about: true
-    });
-  }
-
-  if (liveIdentity.orcid?.url) {
-    links.set('orcid', {
-      ...(links.get('orcid') || {}),
-      slug: 'orcid',
-      label: { en: 'ORCID', zh: 'ORCID' },
-      url: liveIdentity.orcid.url,
-      rel: 'me',
-      primary: true,
-      about: true
-    });
-  }
-
-  const socialLabels = {
-    twitter: { en: 'X', zh: 'X' },
-    instagram: { en: 'Instagram', zh: 'Instagram' },
-    youtube: { en: 'YouTube', zh: 'YouTube' },
-    linkedin: { en: 'LinkedIn', zh: 'LinkedIn' },
-    mastodon: { en: 'Mastodon', zh: 'Mastodon' },
-    bluesky: { en: 'Bluesky', zh: 'Bluesky' },
-    generic: { en: 'Link', zh: '链接' }
+  const links = new Map();
+  const seen = new Set();
+  const add = (slug, label, url, primary = false) => {
+    if (!url || seen.has(url.replace(/\/$/, ''))) return;
+    seen.add(url.replace(/\/$/, ''));
+    links.set(slug, { slug, label: { en: label, zh: label }, url, rel: 'me', primary, about: true });
   };
-
-  (Array.isArray(liveIdentity.social) ? liveIdentity.social : []).forEach((item, index) => {
-    if (!item?.url) return;
-    const provider = String(item.provider || 'generic').toLowerCase();
-    const slug = provider === 'generic' ? 'link-' + index : provider;
-    links.set(slug, {
-      slug,
-      label: socialLabels[provider] || { en: provider, zh: provider },
-      url: item.url,
-      rel: 'me',
-      primary: false,
-      about: true
-    });
-  });
-
+  add('github', 'GitHub', liveIdentity.profileUrl, true);
+  add('orcid', 'ORCID', liveIdentity.orcid?.url, true);
+  for (const item of liveIdentity.social || []) {
+    if (!item?.url) continue;
+    const domain = new URL(item.url).hostname.replace(/^www\./,'');
+    const label = item.label || domain;
+    add('social-' + item.url, label, item.url);
+  }
   return [...links.values()];
 };
 const body = document.body;
@@ -796,31 +758,32 @@ function renderLiveNow(lang) {
 function syncProfileLinks(lang) {
   const key = lang === 'zh' ? 'zh' : 'en';
   const links = resolvedProfileLinks();
-
-  document.querySelectorAll('[data-profile-link]').forEach(anchor => {
-    const link = links.find(item => item.slug === anchor.dataset.profileLink);
-    if (!link) return;
-    anchor.href = link.url;
-    if (link.rel) anchor.rel = link.rel;
-    else anchor.removeAttribute('rel');
-    anchor.innerHTML = `${link.label?.[key] || link.label?.en || link.slug} <span>↗</span>`;
-  });
-
+  const bySlug = new Map(links.map(link => [link.slug, link]));
   const extra = document.querySelector('#identityLinksExtra');
+  const setLink = (anchor, link) => {
+    anchor.href = link.url;
+    anchor.rel = link.rel;
+    if (anchor.querySelector('kbd')) { anchor.querySelector('span').textContent = link.label[key]; return; }
+    anchor.textContent = link.label[key] + ' ';
+    const arrow = document.createElement('span');
+    arrow.textContent = '?';
+    anchor.append(arrow);
+  };
+  const represented = new Set();
+  document.querySelectorAll('[data-profile-link]').forEach(anchor => {
+    if (extra?.contains(anchor)) return;
+    const slug = anchor.dataset.profileLink;
+    const link = bySlug.get(slug);
+    anchor.hidden = !link;
+    if (!link) return;
+    represented.add(slug);
+    setLink(anchor, link);
+  });
   if (extra) {
-    const represented = new Set(
-      [...document.querySelectorAll('.identity-links [data-profile-link]')]
-        .map(anchor => anchor.dataset.profileLink)
-        .filter(Boolean)
-    );
-
-    const additional = links.filter(link => link.about && !represented.has(link.slug));
-    extra.replaceChildren(...additional.map(link => {
+    extra.replaceChildren(...links.filter(link => !represented.has(link.slug)).map(link => {
       const anchor = document.createElement('a');
-      anchor.href = link.url;
       anchor.dataset.profileLink = link.slug;
-      if (link.rel) anchor.rel = link.rel;
-      anchor.innerHTML = `${link.label?.[key] || link.label?.en || link.slug} <span>↗</span>`;
+      setLink(anchor, link);
       return anchor;
     }));
   }
