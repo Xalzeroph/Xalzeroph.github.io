@@ -121,7 +121,8 @@
         <button id="spatialZoomIn" type="button" aria-label="Zoom in">+</button>
         <button id="spatialReset" type="button" data-en="Reset view" data-zh="重置视角">Reset view</button>
       </div>
-      <div class="spatial-data"><label id="spatialDateLabel"><span data-en="Inspect date" data-zh="查询日期">Inspect date</span> <select id="spatialDate"></select></label><label id="spatialAnchorLabel" hidden><span data-en="Inspect structure" data-zh="定位结构">Inspect structure</span> <select id="spatialAnchor"></select></label><output id="spatialStatus" aria-live="polite"></output></div>
+      <div class="spatial-data"><label id="spatialDateLabel"><span data-en="Inspect date" data-zh="查询日期">Inspect date</span> <select id="spatialDate"></select></label><label id="spatialAnchorLabel" hidden><span data-en="Inspect structure" data-zh="定位结构">Inspect structure</span> <select id="spatialAnchor"></select></label><output id="spatialStatus" aria-live="off"></output></div>
+      <div id="spatialDetail" class="spatial-detail" hidden aria-live="polite"></div>
     </section>
 
     <section class="arcade-notes">

@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const section=document.getElementById('spatial');if(!section)return;
-  const live=window.XALZEROPH_LIVE,scene=live?.contributionScene;
+  const live=window.XALZEROPH_LIVE,scene=live?.contributionScene,detail=document.getElementById('spatialDetail');
   const canvas=document.getElementById('spatialCanvas'),status=document.getElementById('spatialStatus'),
     select=document.getElementById('spatialDate'),slider=document.getElementById('spatialProgress'),
     play=document.getElementById('spatialPlay'),unavailable=document.getElementById('spatialUnavailable');
@@ -16,6 +16,7 @@
   gl.useProgram(program);gl.enable(gl.DEPTH_TEST);gl.clearColor(0,0,0,0);
   const at=['p','n','c'].map(name=>gl.getAttribLocation(program,name)),u=Object.fromEntries(['center','orbit','scale','depth'].map(name=>[name,gl.getUniformLocation(program,name)]));
   const staticBuffer=gl.createBuffer(),dynamicBuffer=gl.createBuffer();
+  const meshCache=new Map();
   function draw(buffer,data,usage){gl.bindBuffer(gl.ARRAY_BUFFER,buffer);if(data)gl.bufferData(gl.ARRAY_BUFFER,(data instanceof Float32Array?data:new Float32Array(data)),usage);at.forEach((a,i)=>{gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,3,gl.FLOAT,false,36,i*12);});}
   const add=(a,b)=>a.map((v,i)=>v+b[i]),sub=(a,b)=>a.map((v,i)=>v-b[i]),mul=(a,k)=>a.map(v=>v*k),mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
   const length=a=>Math.hypot(...a),unit=a=>mul(a,1/(length(a)||1)),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
@@ -35,6 +36,8 @@
   const cells=new Map(scene.cells.map(v=>[v.index,v])),active=[],sums=[0],datePhases=new Map();
   scene.route.forEach((r,i)=>{const cell=cells.get(r.index);if(cell){datePhases.set(cell.dt,scene.phases[i]);if(cell.count){active.push({cell,phase:scene.phases[i]});sums.push(sums.at(-1)+cell.count);}}});
   for(const cell of scene.cells){const opt=document.createElement('option');opt.value=cell.dt;opt.textContent=cell.dt+' · '+cell.count;select.append(opt);}
+  const dateCells=new Map(scene.cells.map(v=>[v.dt,v])),worksByTitle=new Map((live.works?.items||[]).map(v=>[v.title,v])),edgesByTitle=new Map();
+  for(const edge of live.projectGraph?.edges||[]){for(const [source,target] of [[edge.source,edge.target],[edge.target,edge.source]]){if(!edgesByTitle.has(source))edgesByTitle.set(source,[]);edgesByTitle.get(source).push({target,weight:edge.weight});}}
   const bounds=path.concat(scene.cells.map(v=>[v.x,v.h,v.z])),low=[0,1,2].map(i=>Math.min(...bounds.map(p=>p[i]))),high=[0,1,2].map(i=>Math.max(...bounds.map(p=>p[i])));
   const baseCenter=mix(low,high,.5),baseRadius=Math.max(1,length(sub(high,low))*.53);
   let center=baseCenter,radius=baseRadius,mode='contribution',meshMeta=null,meshLoading=false,meshError=false,meshRequest=null,meshCount=0;
@@ -85,6 +88,41 @@
     gl.drawArrays(gl.TRIANGLES,0,dynamicCount);
     slider.value=String(phase);status.textContent=tr('Absorbed ','已吸收 ')+count+' / '+active.length+tr(' active days · ',' 个活跃日 · ')+sums[count].toLocaleString()+tr(' contributions',' 次贡献');
   }
+  const disciplines={mathematics:[['Algebra','代数'],['Analysis','分析'],['Geometry','几何'],['Probability','概率']],science:[['Dynamics','动力学'],['Information','信息'],['Computation','计算'],['Control','控制']],engineering:[['Intelligent agents','智能体'],['Communications','通信'],['Electronic systems','电子系统'],['Software','软件工程']]};
+  function anchorName(key){if(key.startsWith('work:'))return key.slice(5);const [,tier,index]=key.split(':');const name=disciplines[tier]?.[Number(index)];return name?tr(...name):key;}
+  function inspect(key){
+    detail.replaceChildren();detail.hidden=!key;if(!key)return;
+    const append=(tag,value,href)=>{const el=document.createElement(tag);el.textContent=value;if(href)el.href=href;detail.append(el);return el;};
+    if(mode==='contribution'){
+      const cell=dateCells.get(key);if(!cell)return;
+      append('strong',cell.dt+' · '+cell.count.toLocaleString()+tr(' contributions',' 次贡献'));
+      const owner=live.source.repository.split('/')[0];append('a',tr('Open public activity on GitHub ↗','查看 GitHub 当日公开活动 ↗'),'https://github.com/'+encodeURIComponent(owner)+'?tab=overview&from='+encodeURIComponent(cell.dt)+'&to='+encodeURIComponent(cell.dt));
+      return;
+    }
+    append('strong',anchorName(key));
+    if(mode==='works'){
+      const item=worksByTitle.get(key.slice(5));if(!item)return;
+      if(item.description)append('p',item.description.replace(/\s+/g,' ').trim());
+      if(item.url)append('a',tr('Open resource ↗','打开资源 ↗'),item.url);
+      if(item.upstream?.url)append('a',tr('Forked from ','派生自 ')+item.upstream.name+' ↗',item.upstream.url);
+      if(item.homepage&&item.homepage!==item.url)append('a',tr('Website / documentation ↗','网站／文档 ↗'),item.homepage);
+      const edges=edgesByTitle.get(item.title)||[];
+      if(edges.length){append('small',tr('Measured repository similarity','实测仓库相似度'));for(const edge of edges.sort((a,b)=>b.weight-a.weight)){const target=worksByTitle.get(edge.target);if(target?.url)append('a',target.title+' · '+(100*edge.weight).toFixed(1)+'%',target.url);}}
+    }else{
+      const tier=key.split(':')[1];append('p',tier==='mathematics'?tr('Mathematical foundations','数学基础'):tier==='science'?tr('Scientific abstraction','科学抽象'):tr('Engineering realization','工程实现'));
+      append('small',tr('Conceptual structure, not an empirical dependency graph.','概念结构，不代表实证依赖关系。'));
+    }
+  }
+  // Project the same world coordinates as the vertex shader and select the nearest visible anchor.
+  function pick(e){
+    const rect=canvas.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top,aspect=rect.width/rect.height,s=zoom/radius,ca=Math.cos(yaw),sa=Math.sin(yaw),cb=Math.cos(pitch),sb=Math.sin(pitch);
+    const candidates=mode==='contribution'?scene.cells.map(v=>[v.dt,[v.x,v.h,v.z]]):Object.entries(meshMeta?.anchors||{});
+    let best=null,score=Infinity;
+    for(const [key,p] of candidates){const [a,b,c]=sub(p,center),qx=ca*a+sa*c,qz=-sa*a+ca*c,px=rect.width/2*(1+qx*s/Math.max(1,aspect)),py=rect.height/2*(1-(cb*b-sb*qz)*s*Math.min(1,aspect));const distance=Math.hypot(x-px,y-py);
+      if(distance<score){score=distance;best=key;}}
+    if(best===null||score>Math.max(12,rect.width*.035))return;
+    if(mode==='contribution'){select.value=best;select.dispatchEvent(new Event('change'));}else{anchorSelect.value=best;inspect(best);}
+  }
   function sceneStatus(){
     if(mode==='contribution')return;
     status.textContent=meshLoading?tr('Loading original Blender geometry…','正在加载原始 Blender 几何…'):meshError?tr('Scene load failed. Select the scene again to retry.','场景加载失败，重新选择即可重试。'):meshMeta?tr('Original Blender geometry · ','原始 Blender 几何 · ')+(meshCount/3).toLocaleString()+tr(' triangles',' 个三角面'):'';
@@ -94,47 +132,53 @@
     const calendar=next==='contribution';
     play.hidden=!calendar;slider.parentElement.hidden=!calendar;dateLabel.hidden=!calendar;anchorLabel.hidden=calendar;
     center=baseCenter;radius=baseRadius;zoom=1;yaw=-.28;pitch=.74;theme='';meshMeta=null;meshCount=0;meshLoading=false;meshError=false;
-    anchorSelect.replaceChildren();if(calendar){render();return;}
+    anchorSelect.replaceChildren();inspect('');if(calendar){render();return;}
     const skin=root.dataset.theme==='dark'?'dark':'light',name=next+'-'+skin+'.mesh.gz';
     if(!live.meshes?.[name]||!live.source?.revision){meshError=true;sceneStatus();render();return;}
     meshLoading=true;sceneStatus();render();
     const request=new AbortController();meshRequest=request;
     const url='https://raw.githubusercontent.com/'+live.source.repository+'/'+live.source.revision+'/assets/atelier/'+name;
     (async()=>{
-      const response=await fetch(url,{signal:request.signal});if(!response.ok)throw Error('Mesh HTTP '+response.status);
-      let bytes=await response.arrayBuffer(),first=new Uint8Array(bytes,0,2);
-      if(first[0]===31&&first[1]===139)bytes=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
-      const headerLength=new DataView(bytes).getUint32(0,true),header=JSON.parse(new TextDecoder().decode(new Uint8Array(bytes,4,headerLength))),vertices=new Float32Array(bytes.slice(4+headerLength));
+      const hash=live.meshes[name];let cached=meshCache.get(hash);
+      if(!cached){
+        const response=await fetch(url,{signal:request.signal});if(!response.ok)throw Error('Mesh HTTP '+response.status);
+        let bytes=await response.arrayBuffer(),first=new Uint8Array(bytes,0,2);
+        if(first[0]===31&&first[1]===139)bytes=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+        const headerLength=new DataView(bytes).getUint32(0,true),header=JSON.parse(new TextDecoder().decode(new Uint8Array(bytes,4,headerLength))),vertices=new Float32Array(bytes.slice(4+headerLength));
+        cached={header,vertices};meshCache.set(hash,cached);
+      }
       if(request.signal.aborted)return;
+      const {header,vertices}=cached;
       meshMeta=header;meshCount=vertices.length/9;center=mix(header.low,header.high,.5);radius=Math.max(.1,length(sub(header.high,header.low))*.53);
       const all=document.createElement('option');all.value='';all.textContent=tr('Entire scene','完整场景');anchorSelect.append(all);
-      for(const key of Object.keys(header.anchors)){const option=document.createElement('option');option.value=key;option.textContent=key;anchorSelect.append(option);}
+      for(const key of Object.keys(header.anchors)){const option=document.createElement('option');option.value=key;option.textContent=anchorName(key);anchorSelect.append(option);}
       draw(staticBuffer,vertices,gl.STATIC_DRAW);meshLoading=false;sceneStatus();render();
     })().catch(error=>{if(!request.signal.aborted){meshLoading=false;meshError=true;sceneStatus();render();}});
   }
   modeSelect.addEventListener('change',()=>setMode(modeSelect.value));
-  anchorSelect.addEventListener('change',()=>{if(!meshMeta)return;center=meshMeta.anchors[anchorSelect.value]||mix(meshMeta.low,meshMeta.high,.5);zoom=anchorSelect.value?2:1;render();});
+  anchorSelect.addEventListener('change',()=>{if(!meshMeta)return;center=meshMeta.anchors[anchorSelect.value]||mix(meshMeta.low,meshMeta.high,.5);zoom=anchorSelect.value?2:1;inspect(anchorSelect.value);render();});
   function stop(){playing=false;cancelAnimationFrame(frame);frame=0;last=0;play.textContent=tr('Play','播放');}
   function tick(now){frame=0;if(!playing||!visible||document.hidden){last=0;return;}if(last)phase=(phase+(now-last)/1000/scene.duration)%1;last=now;render();frame=requestAnimationFrame(tick);}
   function schedule(){if(playing&&visible&&!document.hidden&&!frame)frame=requestAnimationFrame(tick);}
   play.addEventListener('click',()=>{if(playing)stop();else{playing=true;play.textContent=tr('Pause','暂停');schedule();}});
   slider.addEventListener('input',()=>{stop();phase=Number(slider.value);render();});
-  select.addEventListener('change',()=>{stop();phase=datePhases.get(select.value)||0;render();const cell=scene.cells.find(v=>v.dt===select.value);if(cell)status.textContent=cell.dt+' · '+cell.count+tr(' contributions',' 次贡献')+' · '+status.textContent;});
+  select.addEventListener('change',()=>{stop();phase=datePhases.get(select.value)||0;render();inspect(select.value);});
   const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
   const zoomBy=k=>{zoom=clamp(zoom*k,.65,3);render();};
   document.getElementById('spatialZoomIn').addEventListener('click',()=>zoomBy(1.18));
   document.getElementById('spatialZoomOut').addEventListener('click',()=>zoomBy(1/1.18));
   document.getElementById('spatialReset').addEventListener('click',()=>{yaw=-.28;pitch=.74;zoom=1;if(meshMeta){center=mix(meshMeta.low,meshMeta.high,.5);anchorSelect.value='';}render();});
-  let drag=null;canvas.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);});
+  let drag=null,dragStart=null;canvas.addEventListener('pointerdown',e=>{drag=dragStart=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);});
   canvas.addEventListener('pointermove',e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.008;pitch=clamp(pitch+(e.clientY-drag[1])*.008,.05,1.48);drag=[e.clientX,e.clientY];render();});
-  for(const type of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(type,()=>{drag=null;});
+  canvas.addEventListener('pointerup',e=>{if(dragStart&&Math.hypot(e.clientX-dragStart[0],e.clientY-dragStart[1])<5)pick(e);drag=dragStart=null;});
+  for(const type of ['pointercancel','lostpointercapture'])canvas.addEventListener(type,()=>{drag=dragStart=null;});
   canvas.addEventListener('wheel',e=>{e.preventDefault();zoomBy(Math.exp(-e.deltaY*.001));},{passive:false});
   canvas.addEventListener('keydown',e=>{const k=e.key;if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','-'].includes(k))return;e.preventDefault();if(k==='ArrowLeft'||k==='ArrowRight')yaw+=k==='ArrowLeft'?-.12:.12;else if(k==='ArrowUp'||k==='ArrowDown')pitch=clamp(pitch+(k==='ArrowUp'?-.10:.10),.05,1.48);else zoomBy(k==='+'?1.18:1/1.18);render();});
   canvas.addEventListener('webglcontextlost',()=>{stop();canvas.hidden=true;unavailable.hidden=false;section.querySelector('.spatial-controls').hidden=true;section.querySelector('.spatial-data').hidden=true;});
   new ResizeObserver(render).observe(canvas);
   new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible){render();schedule();}else{cancelAnimationFrame(frame);frame=0;last=0;}}).observe(canvas);
   let lastSkin=root.dataset.theme;
-  new MutationObserver(()=>{play.textContent=playing?tr('Pause','暂停'):tr('Play','播放');if(mode!=='contribution'&&lastSkin!==root.dataset.theme)setMode(mode);else{sceneStatus();render();}lastSkin=root.dataset.theme;}).observe(root,{attributes:true,attributeFilter:['data-theme','data-lang']});
+  new MutationObserver(()=>{play.textContent=playing?tr('Pause','暂停'):tr('Play','播放');if(mode!=='contribution'&&lastSkin!==root.dataset.theme)setMode(mode);else{sceneStatus();if(!detail.hidden)inspect(mode==='contribution'?select.value:anchorSelect.value);for(const option of anchorSelect.options)option.textContent=option.value?anchorName(option.value):tr('Entire scene','完整场景');render();}lastSkin=root.dataset.theme;}).observe(root,{attributes:true,attributeFilter:['data-theme','data-lang']});
   const initial=new URLSearchParams(location.search).get('scene');if(initial==='works'||initial==='theory')setMode(initial);
   document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(frame);frame=0;last=0;}else{render();schedule();}});
 })();
