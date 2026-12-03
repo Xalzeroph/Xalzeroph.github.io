@@ -123,12 +123,18 @@
     if(best===null||score>Math.max(12,rect.width*.035))return;
     if(mode==='contribution'){select.value=best;select.dispatchEvent(new Event('change'));}else{anchorSelect.value=best;inspect(best);}
   }
+  function sceneHeading(){
+    const title=document.getElementById('spatialTitle'),intro=document.getElementById('spatialIntro');
+    const copy={contribution:[['Contribution landscape','贡献空间景观'],['The measured calendar in a rotatable spatial scene. Select a date to inspect its public activity.','真实贡献日历的可旋转空间场景，选择日期即可查询公开活动。']],works:[['Portfolio atlas','成果图谱'],['Original Blender geometry. Select or click a resource to inspect its links and measured repository relationships.','原始 Blender 几何。选择或点击资源，查看真实链接和仓库关联。']],theory:[['Knowledge structure','知识结构'],['Original Blender geometry. Select or click a concept to inspect its conceptual level.','原始 Blender 几何。选择或点击概念，查看对应知识层级。']]};
+    const [heading,description]=copy[mode];title.textContent=tr(...heading);intro.textContent=tr(...description)+' '+tr('Drag to orbit; use the zoom controls.','拖动旋转，使用按钮缩放。');
+    canvas.setAttribute('aria-label',tr(...heading));
+  }
   function sceneStatus(){
     if(mode==='contribution')return;
     status.textContent=meshLoading?tr('Loading original Blender geometry…','正在加载原始 Blender 几何…'):meshError?tr('Scene load failed. Select the scene again to retry.','场景加载失败，重新选择即可重试。'):meshMeta?tr('Original Blender geometry · ','原始 Blender 几何 · ')+(meshCount/3).toLocaleString()+tr(' triangles',' 个三角面'):'';
   }
   function setMode(next){
-    stop();meshRequest?.abort();mode=next;modeSelect.value=next;
+    stop();meshRequest?.abort();mode=next;modeSelect.value=next;sceneHeading();
     const calendar=next==='contribution';
     play.hidden=!calendar;slider.parentElement.hidden=!calendar;dateLabel.hidden=!calendar;anchorLabel.hidden=calendar;
     center=baseCenter;radius=baseRadius;zoom=1;yaw=-.28;pitch=.74;theme='';meshMeta=null;meshCount=0;meshLoading=false;meshError=false;
@@ -178,7 +184,7 @@
   new ResizeObserver(render).observe(canvas);
   new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible){render();schedule();}else{cancelAnimationFrame(frame);frame=0;last=0;}}).observe(canvas);
   let lastSkin=root.dataset.theme;
-  new MutationObserver(()=>{play.textContent=playing?tr('Pause','暂停'):tr('Play','播放');if(mode!=='contribution'&&lastSkin!==root.dataset.theme)setMode(mode);else{sceneStatus();if(!detail.hidden)inspect(mode==='contribution'?select.value:anchorSelect.value);for(const option of anchorSelect.options)option.textContent=option.value?anchorName(option.value):tr('Entire scene','完整场景');render();}lastSkin=root.dataset.theme;}).observe(root,{attributes:true,attributeFilter:['data-theme','data-lang']});
-  const initial=new URLSearchParams(location.search).get('scene');if(initial==='works'||initial==='theory')setMode(initial);
+  new MutationObserver(()=>{play.textContent=playing?tr('Pause','暂停'):tr('Play','播放');if(mode!=='contribution'&&lastSkin!==root.dataset.theme)setMode(mode);else{sceneHeading();sceneStatus();if(!detail.hidden)inspect(mode==='contribution'?select.value:anchorSelect.value);for(const option of anchorSelect.options)option.textContent=option.value?anchorName(option.value):tr('Entire scene','完整场景');render();}lastSkin=root.dataset.theme;}).observe(root,{attributes:true,attributeFilter:['data-theme','data-lang']});
+  const initial=new URLSearchParams(location.search).get('scene');if(initial==='works'||initial==='theory')setMode(initial);else sceneHeading();
   document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(frame);frame=0;last=0;}else{render();schedule();}});
 })();

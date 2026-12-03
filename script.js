@@ -3,10 +3,6 @@ const siteData = window.XALZEROPH_DATA || {};
 const liveData = window.XALZEROPH_LIVE || {};
 const liveIdentity = liveData.identity || {};
 const liveNow = liveData.now || {};
-const liveRepositories = new Map(
-  (Array.isArray(liveData.repositories?.source) ? liveData.repositories.source : [])
-    .map(repo => [String(repo.name || '').toLowerCase(), repo])
-);
 
 const resolvedProfileLinks = () => {
   const links = new Map();
@@ -164,21 +160,6 @@ if (heroMark && finePointer.matches && !reduceMotion.matches) {
   });
 }
 
-// Fine-pointer project spotlight. The effect is decorative and CSS-only when absent.
-if (finePointer.matches && !reduceMotion.matches) {
-  document.querySelectorAll('.project').forEach(project => {
-    project.addEventListener('pointermove', event => {
-      const rect = project.getBoundingClientRect();
-      project.style.setProperty('--mx', `${event.clientX - rect.left}px`);
-      project.style.setProperty('--my', `${event.clientY - rect.top}px`);
-    });
-    project.addEventListener('pointerleave', () => {
-      project.style.setProperty('--mx', '50%');
-      project.style.setProperty('--my', '50%');
-    });
-  });
-}
-
 // V5: synchronize the quiet side rail with the section currently in view.
 const railIndex = document.querySelector('#railIndex');
 const railLabel = document.querySelector('#railLabel');
@@ -227,27 +208,7 @@ if (finePointer.matches && !reduceMotion.matches) {
     });
   }, { passive: true });
 
-  document.querySelectorAll('.project').forEach(project => {
-    const sigil = project.querySelector('.project-sigil');
-    if (!sigil) return;
 
-    project.addEventListener('pointermove', event => {
-      const rect = project.getBoundingClientRect();
-      const x = (event.clientX - rect.left) / rect.width - .5;
-      const y = (event.clientY - rect.top) / rect.height - .5;
-      project.style.setProperty('--sigil-tx', `${x * 7}px`);
-      project.style.setProperty('--sigil-ty', `${y * 7}px`);
-      project.style.setProperty('--sigil-rx', `${y * -6}deg`);
-      project.style.setProperty('--sigil-ry', `${x * 8}deg`);
-    });
-
-    project.addEventListener('pointerleave', () => {
-      project.style.setProperty('--sigil-tx', '0px');
-      project.style.setProperty('--sigil-ty', '0px');
-      project.style.setProperty('--sigil-rx', '0deg');
-      project.style.setProperty('--sigil-ry', '0deg');
-    });
-  });
 }
 
 let lastScrollY = window.scrollY;
@@ -297,7 +258,7 @@ const zhContent = [
   ['.idea-flow span:nth-of-type(2)', '<b>02</b>模型'],
   ['.idea-flow span:nth-of-type(3)', '<b>03</b>代码'],
   ['.idea-flow span:nth-of-type(4)', '<b>04</b>现实'],
-  ['.hero-links a[href="#work"]', '代表作品 <span>↓</span>'],
+  ['.hero-links a[href="#work"]', '公开成果 <span>↓</span>'],
   ['.axis-x', '未知 / x'],
   ['.axis-a', '阿列夫'],
   ['.visual-caption', '<span>未知</span><i></i><span>零</span><i></i><span>无限</span>'],
@@ -372,7 +333,7 @@ const zhContent = [
   ['.back-top', '返回顶部 <span>↑</span>'],
   ['#paletteTitle', '导航'],
   ['#palette a[href="#research"] span', '研究'],
-  ['#palette a[href="#work"] span', '代表作品'],
+  ['#palette a[href="#work"] span', '公开成果'],
   ['#palette a[href="#method"] span', '方法'],
   ['#palette a[href="#about"] span', '关于'],
   ['#palette a[href="archive.html"] span', '档案']
