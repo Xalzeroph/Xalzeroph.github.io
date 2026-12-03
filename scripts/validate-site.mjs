@@ -289,6 +289,7 @@ const parseOnly = (source, label) => {
 parseOnly(script, 'script.js');
 parseOnly(archiveScript, 'archive.js');
 parseOnly(arcadeScript, 'arcade.js');
+parseOnly(read('spatial-atelier.js'), 'spatial-atelier.js');
 parseOnly(localeScript, 'locale.js');
 parseOnly(profileLiveScript, 'profile-live.js');
 

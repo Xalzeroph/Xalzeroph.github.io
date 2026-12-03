@@ -66,8 +66,10 @@ if (!Array.isArray(source.repositories?.source)) {
 let currentHash = '';
 let currentVersion = 0;
 let currentSourceSchemaVersion = 0;
+let currentHasScene = false;
 try {
   const current = await fs.readFile(OUTPUT, 'utf8');
+  currentHasScene = /"contributionScene"\s*:\s*\{/.test(current);
   currentHash = current.match(/"snapshotHash":\s*"([a-f0-9]{64})"/)?.[1] || '';
   currentVersion = Number(current.match(/"version":\s*(\d+)/)?.[1] || 0);
   currentSourceSchemaVersion = Number(
@@ -79,7 +81,8 @@ if (
   !force &&
   currentHash === source.snapshotHash &&
   currentVersion === 2 &&
-  currentSourceSchemaVersion === Number(source.schemaVersion || 0)
+  currentSourceSchemaVersion === Number(source.schemaVersion || 0) &&
+  currentHasScene
 ) {
   console.log(JSON.stringify({
     changed: false,
@@ -89,7 +92,18 @@ if (
   process.exit(0);
 }
 
+const sceneApi=api.replace('/contents/profile-data.json?', '/contents/data/profile/contribution-scene.json?');
+let sceneResponse=await fetch(sceneApi,{headers});
+if(!sceneResponse.ok&&token&&(sceneResponse.status===403||sceneResponse.status===404)){
+ const publicHeaders={...headers};delete publicHeaders.Authorization;
+ sceneResponse=await fetch(sceneApi,{headers:publicHeaders});
+}
+if(!sceneResponse.ok)throw new Error('Contribution scene fetch failed: '+sceneResponse.status);
+const scenePayload=await sceneResponse.json();
+const contributionScene=JSON.parse(Buffer.from(String(scenePayload.content).replace(/\s+/g,''),'base64').toString('utf8'));
+if(contributionScene.snapshotHash!==source.snapshotHash)throw new Error('Profile and spatial scene snapshots differ; refusing mixed data');
 const live = {
+  contributionScene,
   version: 2,
   sourceSchemaVersion: Number(source.schemaVersion || 0),
   snapshotHash: source.snapshotHash,

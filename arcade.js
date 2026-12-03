@@ -606,6 +606,7 @@
   };
 
   addEventListener('keydown',event=>{
+    if(event.target.closest?.('#spatial'))return;
     const key=event.key.toLowerCase();
     if(['arrowup','arrowdown','arrowleft','arrowright',' ','enter'].includes(key))event.preventDefault();
     if(key==='p'){togglePause();return;}

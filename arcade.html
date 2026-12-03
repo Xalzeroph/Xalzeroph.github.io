@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="arcade.css">
   <script defer src="profile-live.js"></script>
   <script defer src="arcade.js"></script>
+  <script defer src="spatial-atelier.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#arcadeMain">Skip to games</a>
@@ -98,6 +99,28 @@
           <button data-dir="right" aria-label="Right">→</button>
         </div>
       </div>
+    </section>
+
+    <section id="spatial" class="spatial-shell" aria-labelledby="spatialTitle">
+      <div class="spatial-heading">
+        <div><p class="eyebrow" data-en="STRUCTURAL ATELIER / 3D" data-zh="结构工作室 / 三维">STRUCTURAL ATELIER / 3D</p>
+          <h2 id="spatialTitle" data-en="Contribution landscape" data-zh="贡献空间景观">Contribution landscape</h2>
+          <p class="muted" data-en="The same measured calendar as the README, in a rotatable spatial scene. Drag to orbit; scroll or use the zoom controls." data-zh="与 README 共用真实贡献日历和三维模型。拖动旋转，滚轮或按钮缩放。">The same measured calendar as the README, in a rotatable spatial scene. Drag to orbit; scroll or use the zoom controls.</p>
+        </div>
+        <a href="https://github.com/Xalzeroph" data-en="Source profile ↗" data-zh="数据主页 ↗">Source profile ↗</a>
+      </div>
+      <div class="spatial-stage">
+        <canvas id="spatialCanvas" tabindex="0" aria-label="Interactive three-dimensional contribution calendar"></canvas>
+        <p id="spatialUnavailable" hidden data-en="The spatial scene is unavailable. See the source profile for the animated projection." data-zh="当前无法显示三维场景。请在 GitHub 主页查看动画投影。">The spatial scene is unavailable. See the source profile for the animated projection.</p>
+      </div>
+      <div class="spatial-controls">
+        <button id="spatialPlay" type="button" data-en="Play" data-zh="播放">Play</button>
+        <label class="spatial-progress"><span data-en="Scan progress" data-zh="扫描进度">Scan progress</span><input id="spatialProgress" type="range" min="0" max="1" step="0.001" value="0"></label>
+        <button id="spatialZoomOut" type="button" aria-label="Zoom out">−</button>
+        <button id="spatialZoomIn" type="button" aria-label="Zoom in">+</button>
+        <button id="spatialReset" type="button" data-en="Reset view" data-zh="重置视角">Reset view</button>
+      </div>
+      <div class="spatial-data"><label><span data-en="Inspect date" data-zh="查询日期">Inspect date</span> <select id="spatialDate"></select></label><output id="spatialStatus" aria-live="off"></output></div>
     </section>
 
     <section class="arcade-notes">
