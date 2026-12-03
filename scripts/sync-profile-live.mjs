@@ -33,7 +33,9 @@ async function request(url){
 }
 const revision=(await request(baseApi+'/commits/'+encodeURIComponent(ref))).sha;
 const content=path=>request(baseApi+'/contents/'+path+'?ref='+encodeURIComponent(revision));
-const [payload,scenePayload]=await Promise.all([content('profile-data.json'),content('data/profile/contribution-scene.json')]);
+const [payload,scenePayload,atelierFiles]=await Promise.all([content('profile-data.json'),content('data/profile/contribution-scene.json'),content('assets/atelier')]);
+const meshes=Object.fromEntries(atelierFiles.filter(x=>/^(works|theory)-(light|dark)\.mesh\.gz$/.test(x.name)).map(x=>[x.name,x.sha]).sort((a,b)=>a[0].localeCompare(b[0])));
+const meshSignature=Object.values(meshes).join(':');
 
 if (payload?.encoding !== 'base64' || !payload?.content) {
   throw new Error('Profile authority response does not contain base64 file content.');
@@ -61,8 +63,10 @@ let currentHash = '';
 let currentVersion = 0;
 let currentSourceSchemaVersion = 0;
 let currentSceneBlob = '';
+let currentMeshSignature = '';
 try {
   const current = await fs.readFile(OUTPUT, 'utf8');
+  currentMeshSignature=current.match(/"meshSignature":\s*"([^"]*)"/)?.[1]||'';
   currentSceneBlob=current.match(/"sceneBlobSha":\s*"([a-f0-9]+)"/)?.[1]||'';
   currentHash = current.match(/"snapshotHash":\s*"([a-f0-9]{64})"/)?.[1] || '';
   currentVersion = Number(current.match(/"version":\s*(\d+)/)?.[1] || 0);
@@ -76,7 +80,7 @@ if (
   currentHash === source.snapshotHash &&
   currentVersion === 2 &&
   currentSourceSchemaVersion === Number(source.schemaVersion || 0) &&
-  currentSceneBlob === scenePayload.sha
+  currentSceneBlob === scenePayload.sha && currentMeshSignature === meshSignature
 ) {
   console.log(JSON.stringify({
     changed: false,
@@ -91,12 +95,15 @@ if(contributionScene.snapshotHash!==source.snapshotHash)throw new Error('Profile
 const live = {
   contributionScene,
   sceneBlobSha:scenePayload.sha,
+  meshSignature,
+  meshes,
   version: 2,
   sourceSchemaVersion: Number(source.schemaVersion || 0),
   snapshotHash: source.snapshotHash,
   source: {
     repository: owner + '/' + repo,
     ref,
+    revision,
     path: 'profile-data.json'
   },
   identity: source.identity,

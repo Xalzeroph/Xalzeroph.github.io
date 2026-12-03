@@ -109,6 +109,7 @@
         </div>
         <a href="https://github.com/Xalzeroph" data-en="Source profile ↗" data-zh="数据主页 ↗">Source profile ↗</a>
       </div>
+      <div class="spatial-data"><label><span data-en="Spatial scene" data-zh="空间场景">Spatial scene</span> <select id="spatialMode"><option value="contribution" data-en="Contribution landscape" data-zh="贡献景观">Contribution landscape</option><option value="works" data-en="Portfolio atlas" data-zh="成果图谱">Portfolio atlas</option><option value="theory" data-en="Knowledge structure" data-zh="知识结构">Knowledge structure</option></select></label></div>
       <div class="spatial-stage">
         <canvas id="spatialCanvas" tabindex="0" aria-label="Interactive three-dimensional contribution calendar"></canvas>
         <p id="spatialUnavailable" hidden data-en="The spatial scene is unavailable. See the source profile for the animated projection." data-zh="当前无法显示三维场景。请在 GitHub 主页查看动画投影。">The spatial scene is unavailable. See the source profile for the animated projection.</p>
@@ -120,7 +121,7 @@
         <button id="spatialZoomIn" type="button" aria-label="Zoom in">+</button>
         <button id="spatialReset" type="button" data-en="Reset view" data-zh="重置视角">Reset view</button>
       </div>
-      <div class="spatial-data"><label><span data-en="Inspect date" data-zh="查询日期">Inspect date</span> <select id="spatialDate"></select></label><output id="spatialStatus" aria-live="off"></output></div>
+      <div class="spatial-data"><label id="spatialDateLabel"><span data-en="Inspect date" data-zh="查询日期">Inspect date</span> <select id="spatialDate"></select></label><label id="spatialAnchorLabel" hidden><span data-en="Inspect structure" data-zh="定位结构">Inspect structure</span> <select id="spatialAnchor"></select></label><output id="spatialStatus" aria-live="polite"></output></div>
     </section>
 
     <section class="arcade-notes">
