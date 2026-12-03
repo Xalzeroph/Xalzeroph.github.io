@@ -16,6 +16,7 @@ on:
       - "locale.js"
       - "site-data.js"
       - "profile-live.js"
+      - "spatial-atelier.js"
       - "scripts/visual-audit.mjs"
       - ".github/workflows/visual-audit.yml"
   push:
@@ -23,6 +24,9 @@ on:
     paths:
       - "index.html"
       - "archive.html"
+      - "arcade.html"
+      - "arcade.js"
+      - "arcade.css"
       - "styles.css"
       - "archive.css"
       - "script.js"
@@ -30,6 +34,7 @@ on:
       - "locale.js"
       - "site-data.js"
       - "profile-live.js"
+      - "spatial-atelier.js"
       - "scripts/visual-audit.mjs"
       - ".github/workflows/visual-audit.yml"
 
@@ -38,7 +43,7 @@ permissions:
 
 jobs:
   capture:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
