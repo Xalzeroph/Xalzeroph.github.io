@@ -193,11 +193,7 @@ const profileLiveScript = read('profile-live.js');
 const profileSyncWorkflow = read('.github/workflows/sync-profile-live.yml');
 const profileSyncScript = read('scripts/sync-profile-live.mjs');
 
-for (const project of (data.projects || []).filter(project => project.featured)) {
-  if (!index.includes(`data-project="${project.slug}"`)) {
-    fail(`featured project ${project.slug} has no bespoke homepage shell`);
-  }
-}
+if (!index.includes('id="publicWorks"') || !script.includes('renderPublicWorks')) fail('homepage lacks the canonical public portfolio host');
 
 if (!index.includes('id="heroNow"')) fail('index.html missing canonical #heroNow host');
 if (!index.includes('id="researchAxes"')) fail('index.html missing #researchAxes host');
@@ -236,9 +232,7 @@ if (!archiveScript.includes("data-live-section=\"repositories\"")) {
 
 if ((data.researchAxes || []).length < 1) fail('at least one research axis is required');
 if ((data.researchDomains || []).length < 1) fail('at least one research domain is required');
-if ((data.projects || []).filter(p => p.featured).length > 5) {
-  fail('homepage should remain curated: no more than 5 featured projects');
-}
+
 
 
 

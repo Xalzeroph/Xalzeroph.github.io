@@ -5078,3 +5078,16 @@ kbd,
     animation: none !important;
   }
 }
+
+/* Public portfolio: a single responsive vocabulary for all resource kinds. */
+.public-works{display:grid;gap:clamp(22px,3vw,40px);margin-top:clamp(24px,4vw,48px)}
+.works-group{min-width:0;border-top:1px solid var(--line);padding-top:18px}
+.works-group-heading{font-size:.9rem;letter-spacing:.045em;margin:0 0 14px;color:var(--muted);font-weight:600}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px}
+.works-card{display:flex;flex-direction:column;gap:12px;min-width:0;border:1px solid var(--line);border-radius:8px;padding:18px;background:var(--paper);position:relative;overflow:hidden}
+.works-card::before{content:"";height:2px;background:var(--teal);position:absolute;left:18px;right:18px;top:0;opacity:.55}
+.works-card[data-kind=forked]::before{background:#8796b1}.works-card[data-kind=dataset]::before{background:#a58bbd}.works-card[data-kind=infrastructure]::before{background:#b4a47e}
+.works-card-top{display:grid;gap:7px}.works-card-kind{font-size:.75rem;color:var(--muted)}.works-card-title{font-size:1.12rem;font-weight:650;color:var(--ink);overflow-wrap:anywhere}.works-card-title:hover{text-decoration:underline}
+.works-card-description{color:var(--muted);font-size:.88rem;line-height:1.6;margin:0;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.works-card-facts{margin-top:auto;color:var(--muted);font-size:.75rem;line-height:1.6;overflow-wrap:anywhere}
+.works-card-related{font-size:.82rem;overflow-wrap:anywhere;border-top:1px solid var(--line);padding-top:9px}

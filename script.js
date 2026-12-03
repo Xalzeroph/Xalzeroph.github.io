@@ -317,9 +317,9 @@ const zhContent = [
   ['.node-world b', '智能'],
   ['.node-evidence b', '工程'],
 
-  ['#work .kicker', '代表作品'],
-  ['#work-title', '精选系统。<br />不同问题。'],
-  ['#work .section-side p', '精选作品横跨科研基础设施、量化系统与多智能体工程。'],
+  ['#work .kicker', '公开成果'],
+  ['#work-title', '公开成果。<br />开放研究。'],
+  ['#work .section-side p', '代码仓库、论文、模型、数据集和交互资源，按公开元数据组织。'],
   ['#work .work-links a[href="archive.html"]', '完整档案 <span>↗</span>'],
   ['#work .work-links a[href*="github.com"]', 'GitHub <span>↗</span>'],
 
@@ -522,7 +522,7 @@ function applyLanguage(lang) {
   applyLocalizedMetadata(zh ? 'zh' : 'en');
   renderResearchAxes(zh ? 'zh' : 'en');
   renderResearchDomains(zh ? 'zh' : 'en');
-  syncFeaturedProjects(zh ? 'zh' : 'en');
+  renderPublicWorks(zh ? 'zh' : 'en');
   renderProjectDomainMap(zh ? 'zh' : 'en');
 
   zhContent.forEach(([selector, translated]) => {
@@ -546,20 +546,16 @@ function applyLanguage(lang) {
 
   const activeRailKey = railIndex?.textContent || '00';
   const railByIndex = zh
-    ? { '00': '首页', '01': '研究', '02': '作品', '03': '方法', '04': '关于' }
-    : { '00': 'Index', '01': 'Research', '02': 'Work', '03': 'Method', '04': 'About' };
+    ? { '00': '首页', '01': '作品', '02': '研究', '03': '方法', '04': '关于' }
+    : { '00': 'Index', '01': 'Work', '02': 'Research', '03': 'Method', '04': 'About' };
   if (railLabel) railLabel.textContent = railByIndex[activeRailKey] || railByIndex['00'];
 
   document.querySelector('.nav')?.setAttribute('aria-label', zh ? '主导航' : 'Primary navigation');
   document.querySelector('.hero-links')?.setAttribute('aria-label', zh ? '个人链接' : 'Profile links');
   document.querySelector('.idea-flow')?.setAttribute('aria-label', zh ? '问题成为模型，模型成为代码，现实检验二者' : 'Questions become models, models become code, reality tests both');
   document.querySelector('.thesis-band')?.setAttribute('aria-label', zh ? '当前关注' : 'Current focus');
-  document.querySelector('.project-list')?.setAttribute('aria-label', zh ? '旗舰项目' : 'Flagship projects');
+  document.querySelector('#publicWorks')?.setAttribute('aria-label', zh ? '公开成果' : 'Public works');
   document.querySelector('.identity-links')?.setAttribute('aria-label', zh ? '身份链接' : 'Identity links');
-
-  document.querySelector('.project[data-project="noetrium"]')?.setAttribute('aria-label', zh ? '在 GitHub 查看 Noetrium' : 'Noetrium on GitHub');
-  document.querySelector('.project[data-project="anchorbell"]')?.setAttribute('aria-label', zh ? '在 GitHub 查看 AnchorBell' : 'AnchorBell on GitHub');
-  document.querySelector('.project[data-project="charterion"]')?.setAttribute('aria-label', zh ? '在 GitHub 查看 Charterion' : 'Charterion on GitHub');
 
   paletteOpen?.setAttribute('aria-label', zh ? '打开导航菜单' : 'Open navigation menu');
   paletteClose?.setAttribute('aria-label', zh ? '关闭导航' : 'Close navigation');
@@ -789,56 +785,38 @@ function syncProfileLinks(lang) {
   }
 }
 
-function syncFeaturedProjects(lang) {
-  const key = lang === 'zh' ? 'zh' : 'en';
-  const projects = Array.isArray(siteData.projects) ? siteData.projects : [];
-
-  projects.filter(project => project.featured).forEach(project => {
-    const el = document.querySelector(`.project[data-project="${project.slug}"]`);
-    if (!el) return;
-
-    const liveRepo =
-      liveRepositories.get(String(project.title || '').toLowerCase()) ||
-      liveRepositories.get(String(project.slug || '').toLowerCase());
-    const resolvedUrl = liveRepo?.url || project.url;
-    if (resolvedUrl) el.href = resolvedUrl;
-    if (liveRepo) {
-      el.dataset.liveLanguage = liveRepo.language || '';
-      el.dataset.liveStars = String(liveRepo.stars || 0);
-      el.dataset.liveForks = String(liveRepo.forks || 0);
-      el.dataset.livePushedAt = liveRepo.pushedAt || '';
+function renderPublicWorks(lang) {
+  const host=document.getElementById('publicWorks');if(!host)return;
+  const zh=lang==='zh',t=(en,cn)=>zh?cn:en,items=liveData.works?.items||[];
+  const groups=new Map(),key=v=>v.kind==='project'?v.repositoryClass:v.kind;
+  for(const v of items){const k=key(v);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(v);}
+  const titles={publication:t('Publications','论文'),original:t('Original repositories','原创仓库'),forked:t('Forked repositories','派生仓库'),infrastructure:t('Infrastructure','基础设施'),model:t('Models','模型'),dataset:t('Datasets','数据集'),space:'Spaces',writing:t('Writing','文章')};
+  const make=(tag,cls,value)=>{const el=document.createElement(tag);el.className=cls;if(value!=null)el.textContent=value;return el;};
+  const editorial=new Map((siteData.projects||[]).map(v=>[String(v.title).toLowerCase(),v]));
+  const order=Object.keys(titles);
+  const groupsFragment=document.createDocumentFragment();
+  for(const k of order){
+    const rows=groups.get(k)||[];
+    if(!rows.length)continue;
+    const section=make('section','works-group'),heading=make('h3','works-group-heading',titles[k]+' · '+rows.length);
+    const grid=make('div','works-grid');
+    for(const v of rows){
+      const card=make('article','works-card');card.dataset.kind=k;card.dataset.workUrl=v.url||'';
+      const title=make(v.url?'a':'span','works-card-title',v.title);if(v.url)title.href=v.url;
+      const type=make('span','works-card-kind',titles[k]);
+      const caption=make('div','works-card-top');caption.append(type,title);card.append(caption);
+      const local=editorial.get(v.title.toLowerCase()),desc=local?.description?.[lang]||v.description||'';
+      if(desc)card.append(make('p','works-card-description',desc.replace(/\s+/g,' ').trim()));
+      const facts=[v.language,v.license,v.task,v.library,v.sdk,v.stars==null?'':v.stars+' '+t('stars','星标'),v.forks==null?'':v.forks+' forks',v.downloads==null?'':v.downloads+' '+t('downloads','下载'),v.likes==null?'':v.likes+' '+t('likes','点赞')].filter(Boolean);
+      if(facts.length)card.append(make('div','works-card-facts',facts.join(' · ')));
+      if(v.upstream?.url){const link=make('a','works-card-related',t('Forked from ','派生自 ')+v.upstream.name);link.href=v.upstream.url;card.append(link);}
+      if(v.homepage&&v.homepage!==v.url){const link=make('a','works-card-related',t('Website / documentation','网站／文档'));link.href=v.homepage;card.append(link);}
+      grid.append(card);
     }
-
-    const code = el.querySelector('.project-code');
-    if (code) {
-      const index = String(projects.filter(p => p.featured).findIndex(p => p.slug === project.slug) + 1).padStart(2,'0');
-      code.innerHTML = `<b>${index}</b><i> / ${project.code || project.slug.slice(0,3).toUpperCase()}</i>`;
-    }
-
-    const type = el.querySelector('.project-meta > span:last-child');
-    if (type) type.textContent = project.label?.[key] || project.label?.en || '';
-
-    const state = el.querySelector('.project-state');
-    if (state) state.textContent = project.state?.[key] || project.state?.en || '';
-
-    const title = el.querySelector('.project-main h3');
-    if (title) title.textContent = project.title || '';
-
-    const description = el.querySelector('.project-main > p');
-    if (description) description.textContent = project.description?.[key] || project.description?.en || '';
-
-    const tags = el.querySelector('.project-tags');
-    if (tags) {
-      const values = project.tags?.[key] || project.tags?.en || [];
-      tags.replaceChildren(...values.map(value => {
-        const span = document.createElement('span');
-        span.textContent = value;
-        return span;
-      }));
-    }
-  });
+    section.append(heading,grid);groupsFragment.append(section);
+  }
+  host.replaceChildren(groupsFragment);
 }
-
 function renderHomeHighlights() {
   const section = document.querySelector('#futureHighlights');
   const rootEl = document.querySelector('#homeHighlights');

@@ -158,6 +158,9 @@ for (const test of cases) {
       };
     });
 
+    assertions.publicWorks = await page.locator('#publicWorks .works-card').count();
+    assertions.expectedWorks = await page.evaluate(()=>window.XALZEROPH_LIVE.works.items.length);
+    assertions.workBeforeResearch = await page.evaluate(()=>document.getElementById('work').compareDocumentPosition(document.getElementById('research')) & Node.DOCUMENT_POSITION_FOLLOWING);
     assertions.projectMapDisplay = await page.locator('#projectDomainMap').evaluate(el => getComputedStyle(el).display);
 
     if (test.mobile) {
@@ -207,6 +210,7 @@ for (const test of cases) {
     consoleErrors.length > 0 ||
     pageErrors.length > 0 ||
     (test.path === '/' && (
+      assertions.publicWorks !== assertions.expectedWorks || !assertions.workBeforeResearch ||
       assertions.axes < 1 ||
       assertions.domains < 1 ||
       assertions.projectRows < 1 ||

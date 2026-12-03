@@ -94,8 +94,8 @@
       <span class="brand-word">Xalzeroph</span>
     </a>
     <nav class="nav" aria-label="Primary navigation">
-      <a href="#research" data-section-link="research">Research</a>
       <a href="#work" data-section-link="work">Work</a>
+      <a href="#research" data-section-link="research">Research</a>
       <a href="#method" data-section-link="method">Method</a>
       <a href="#about" data-section-link="about">About</a>
       <a class="nav-archive" href="archive.html">Archive</a>
@@ -193,8 +193,27 @@
       </div>
     </section>
 
-    <section class="section shell" id="research" data-rail-label="Research" data-rail-index="01" aria-labelledby="research-title">
+    <section class="section shell work-section" id="work" data-rail-label="Work" data-rail-index="01" aria-labelledby="work-title">
       <div class="section-index" aria-hidden="true">01</div>
+      <div class="section-head split-head work-heading reveal">
+        <div>
+          <p class="kicker">Public works</p>
+          <h2 id="work-title">Public works.<br />Open research.</h2>
+        </div>
+        <div class="section-side">
+          <p>Repositories, publications, models, datasets and interactive resources, organized by their public metadata.</p>
+          <div class="work-links"><a class="text-link desktop-only" data-magnetic href="archive.html">Full archive <span>↗</span></a><a class="text-link desktop-only" data-magnetic href="https://github.com/Xalzeroph?tab=repositories">GitHub <span>↗</span></a></div>
+        </div>
+      </div>
+
+      <div class="project-domain-map reveal" id="projectDomainMap" aria-label="Flagship project research map"></div>
+
+      <div id="publicWorks" class="public-works" aria-label="Public works"></div>
+      <noscript><p><a href="https://github.com/Xalzeroph">Browse public repositories</a></p></noscript>
+    </section>
+
+    <section class="section shell" id="research" data-rail-label="Research" data-rail-index="02" aria-labelledby="research-title">
+      <div class="section-index" aria-hidden="true">02</div>
       <div class="section-head split-head reveal">
         <div>
           <p class="kicker">Research</p>
@@ -244,86 +263,7 @@
       </div>
     </section>
 
-    <section class="section shell work-section" id="work" data-rail-label="Work" data-rail-index="02" aria-labelledby="work-title">
-      <div class="section-index" aria-hidden="true">02</div>
-      <div class="section-head split-head work-heading reveal">
-        <div>
-          <p class="kicker">Selected work</p>
-          <h2 id="work-title">Selected systems.<br />Different problems.</h2>
-        </div>
-        <div class="section-side">
-          <p>Selected work across research infrastructure, quantitative systems, and multi-agent engineering.</p>
-          <div class="work-links"><a class="text-link desktop-only" data-magnetic href="archive.html">Full archive <span>↗</span></a><a class="text-link desktop-only" data-magnetic href="https://github.com/Xalzeroph?tab=repositories">GitHub <span>↗</span></a></div>
-        </div>
-      </div>
 
-      <div class="project-domain-map reveal" id="projectDomainMap" aria-label="Flagship project research map"></div>
-
-      <div class="project-list" aria-label="Flagship projects">
-        <a class="project reveal" data-delay="0" data-project="noetrium" href="https://github.com/Xalzeroph/Noetrium" aria-label="Noetrium on GitHub">
-          <span class="project-wordmark" aria-hidden="true">NOETRIUM</span>
-          <div class="project-meta">
-            <span class="project-code"><b>01</b><i> / NOE</i></span>
-            <span>Research OS</span>
-          </div>
-          <div class="project-main">
-            <div class="project-title-row"><h3>Noetrium</h3><span class="project-state">Open source</span></div>
-            <p>A research OS for programmable agent experiments with durable identity, replay, recovery, and evidence.</p>
-            <div class="project-tags" aria-label="Noetrium topics"><span>AI agents</span><span>Research systems</span><span>Reproducibility</span></div>
-          </div>
-          <div class="project-aside" aria-hidden="true">
-            <div class="project-canvas canvas-noetrium">
-              <span class="canvas-line l1"></span><span class="canvas-line l2"></span>
-              <span class="canvas-node n1"></span><span class="canvas-node n2"></span><span class="canvas-node n3"></span>
-              <div class="project-sigil"><span>N</span><i></i><i></i></div>
-            </div>
-            <div class="project-arrow"><span>↗</span></div>
-          </div>
-        </a>
-
-        <a class="project reveal" data-delay="1" data-project="anchorbell" href="https://github.com/Xalzeroph/AnchorBell" aria-label="AnchorBell on GitHub">
-          <span class="project-wordmark" aria-hidden="true">ANCHORBELL</span>
-          <div class="project-meta">
-            <span class="project-code"><b>02</b><i> / ANB</i></span>
-            <span>Quant systems</span>
-          </div>
-          <div class="project-main">
-            <div class="project-title-row"><h3>AnchorBell</h3><span class="project-state">Engineering</span></div>
-            <p>A Rust-first quantitative engine for deterministic replay, execution, market microstructure, and adaptive risk.</p>
-            <div class="project-tags" aria-label="AnchorBell topics"><span>Rust</span><span>Replay</span><span>Execution &amp; risk</span></div>
-          </div>
-          <div class="project-aside" aria-hidden="true">
-            <div class="project-canvas canvas-anchorbell">
-              <span class="canvas-arc a1"></span><span class="canvas-arc a2"></span>
-              <span class="canvas-tick t1"></span><span class="canvas-tick t2"></span><span class="canvas-tick t3"></span>
-              <div class="project-sigil"><span>A</span><i></i><i></i></div>
-            </div>
-            <div class="project-arrow"><span>↗</span></div>
-          </div>
-        </a>
-
-        <a class="project reveal" data-delay="2" data-project="charterion" href="https://github.com/Xalzeroph/Charterion" aria-label="Charterion on GitHub">
-          <span class="project-wordmark" aria-hidden="true">CHARTERION</span>
-          <div class="project-meta">
-            <span class="project-code"><b>03</b><i> / CHA</i></span>
-            <span>Agent control plane</span>
-          </div>
-          <div class="project-main">
-            <div class="project-title-row"><h3>Charterion</h3><span class="project-state">Open source</span></div>
-            <p>A local-first control plane for durable, role-based multi-agent engineering with isolated work and review.</p>
-            <div class="project-tags" aria-label="Charterion topics"><span>Multi-agent</span><span>Engineering control</span><span>Local-first</span></div>
-          </div>
-          <div class="project-aside" aria-hidden="true">
-            <div class="project-canvas canvas-charterion">
-              <span class="canvas-node n1"></span><span class="canvas-node n2"></span><span class="canvas-node n3"></span><span class="canvas-node n4"></span>
-              <span class="canvas-edge e1"></span><span class="canvas-edge e2"></span><span class="canvas-edge e3"></span>
-              <div class="project-sigil"><span>C</span><i></i><i></i></div>
-            </div>
-            <div class="project-arrow"><span>↗</span></div>
-          </div>
-        </a>
-      </div>
-    </section>
 
     <section class="section shell" id="method" data-rail-label="Method" data-rail-index="03" aria-labelledby="method-title">
       <div class="section-index" aria-hidden="true">03</div>
@@ -458,8 +398,8 @@
       <span id="paletteTitle">Navigate</span>
       <button id="paletteClose" type="button" aria-label="Close navigation">Esc</button>
     </div>
+    <a href="#work"><span>Public works</span><kbd>W</kbd></a>
     <a href="#research"><span>Research</span><kbd>R</kbd></a>
-    <a href="#work"><span>Selected work</span><kbd>W</kbd></a>
     <a href="#method"><span>Method</span><kbd>M</kbd></a>
     <a href="#about"><span>About</span><kbd>A</kbd></a>
     <a href="archive.html"><span>Archive</span><kbd>↗</kbd></a>
