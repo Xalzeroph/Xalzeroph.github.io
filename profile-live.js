@@ -1,7 +1,7 @@
 // Generated from Xalzeroph/Xalzeroph profile-data.json. Do not edit by hand.
 window.XALZEROPH_LIVE = Object.freeze({
   "contributionScene": {
-    "snapshotHash": "eda64dbf04c014971609ae4529ad919036a95e32c2b87927bb50498d463b77ac",
+    "snapshotHash": "33771da151f2963e3c4be61d26705ea49ebc1b48040553058f982f3783678b45",
     "cells": [
       {
         "dt": "2025-12-04",
@@ -14050,7 +14050,7 @@ window.XALZEROPH_LIVE = Object.freeze({
   },
   "version": 2,
   "sourceSchemaVersion": 14,
-  "snapshotHash": "eda64dbf04c014971609ae4529ad919036a95e32c2b87927bb50498d463b77ac",
+  "snapshotHash": "33771da151f2963e3c4be61d26705ea49ebc1b48040553058f982f3783678b45",
   "source": {
     "repository": "Xalzeroph/Xalzeroph",
     "ref": "main",
@@ -15783,7 +15783,7 @@ window.XALZEROPH_LIVE = Object.freeze({
             "url": "https://github.com/HKUDS/nanobot",
             "description": "Your lightweight open-source personal agent.",
             "language": "Python",
-            "stars": 50529,
+            "stars": 50530,
             "forks": 8797,
             "topics": [
               "agent-framework",
@@ -15815,8 +15815,8 @@ window.XALZEROPH_LIVE = Object.freeze({
             "lastPullRequestNumber": 5867,
             "lastPullRequestUrl": "https://github.com/HKUDS/nanobot/pull/5867",
             "lastPullRequestTitle": "fix(files): decode BOM-marked text correctly",
-            "adoptionSignal": 59326,
-            "impactScore": 624.943736
+            "adoptionSignal": 59327,
+            "impactScore": 624.943309
           },
           {
             "repository": "OpenHands/OpenHands",
@@ -15825,7 +15825,7 @@ window.XALZEROPH_LIVE = Object.freeze({
             "url": "https://github.com/OpenHands/OpenHands",
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
-            "stars": 94827,
+            "stars": 94828,
             "forks": 12728,
             "topics": [
               "agent",
@@ -15846,8 +15846,8 @@ window.XALZEROPH_LIVE = Object.freeze({
             "lastPullRequestNumber": 17544,
             "lastPullRequestUrl": "https://github.com/OpenHands/OpenHands/pull/17544",
             "lastPullRequestTitle": "ci(docker): verify agent server version in image",
-            "adoptionSignal": 107555,
-            "impactScore": 545.254087
+            "adoptionSignal": 107556,
+            "impactScore": 545.252838
           },
           {
             "repository": "isaac-sim/IsaacLab",
@@ -15873,7 +15873,7 @@ window.XALZEROPH_LIVE = Object.freeze({
             "lastPullRequestUrl": "https://github.com/isaac-sim/IsaacLab/pull/7893",
             "lastPullRequestTitle": "Fix DelayBuffer state mutation on invalid lag",
             "adoptionSignal": 12833,
-            "impactScore": 462.879196
+            "impactScore": 462.877461
           },
           {
             "repository": "00zero-zero/pair-engineering-lab",
@@ -16022,7 +16022,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/HKUDS/nanobot",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 50529,
+          "stars": 50530,
           "commits": 6,
           "pullRequests": 2,
           "reviews": 0,
@@ -16066,7 +16066,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/OpenHands/OpenHands",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 94827,
+          "stars": 94828,
           "commits": 0,
           "pullRequests": 2,
           "reviews": 0,
