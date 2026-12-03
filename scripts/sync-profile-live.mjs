@@ -24,7 +24,7 @@ if (token) headers.Authorization = 'Bearer ' + token;
 const baseApi='https://api.github.com/repos/'+encodeURIComponent(owner)+'/'+encodeURIComponent(repo);
 async function request(url){
   let response=await fetch(url,{headers});
-  if(!response.ok&&token&&(response.status===403||response.status===404)){
+  if (!response.ok && token && (response.status === 403 || response.status === 404)) {
     const publicHeaders={...headers};delete publicHeaders.Authorization;
     response=await fetch(url,{headers:publicHeaders});
   }
