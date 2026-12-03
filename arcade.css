@@ -98,17 +98,17 @@ footer{width:min(calc(100% - 64px),var(--max));margin:0 auto;padding:28px 0 44px
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
 
-.spatial-shell{border:1px solid var(--line-strong);border-radius:12px;background:var(--paper);padding:clamp(16px,3vw,32px);margin:32px auto;width: min(var(--max),calc(100% - 32px))}
+.spatial-shell{border:1px solid var(--line-strong);border-radius:12px;background:var(--paper);padding:clamp(16px,3vw,32px);margin:32px auto;width:100%;min-width:0}
 .spatial-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .spatial-heading h2{margin:4px 0;font-size:clamp(1.45rem,3vw,2rem);letter-spacing:-.035em}
 .spatial-heading p{max-width:66ch;margin:6px 0 12px}.spatial-heading>a{font-size:.83rem;color:var(--muted);border-bottom:1px solid var(--line-strong)}
 .spatial-stage{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,var(--ghost),transparent 72%);position:relative;margin:16px 0}
 #spatialCanvas{display:block;width:100%;height:clamp(300px,50vw,570px);touch-action:none;cursor:grab}
-#spatialCanvas:active{cursor:grabbing}#spatialUnavailable{padding:20px}
+#spatialCanvas:active{cursor:grabbing}.spatial-shell [hidden]{display:none!important}#spatialUnavailable{padding:20px}
 .spatial-controls,.spatial-data{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}
 .spatial-controls button,.spatial-data select{border:1px solid var(--line-strong);background:var(--paper);color:var(--ink);border-radius:6px;padding:7px 10px;font-size:13px}
 .spatial-progress{display:flex;align-items:center;flex:1;gap:10px;min-width:180px;font-size:12px;color:var(--muted)}
 .spatial-progress input{flex:1;min-width:70px;accent-color:var(--teal)}
 .spatial-data{font:12px/1.5 var(--mono);color:var(--muted);justify-content:space-between}
-.spatial-data output{color:var(--ink);font-variant-numeric:tabular-nums}
+.spatial-data output{color:var(--ink);font-variant-numeric:tabular-nums;min-width:0;overflow-wrap:anywhere}
 @media(max-width:560px){.spatial-progress{order:2;flex-basis:100%}.spatial-data label{flex-basis:100%}.spatial-data output{min-height:2em}}

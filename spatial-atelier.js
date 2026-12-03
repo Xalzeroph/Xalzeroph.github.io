@@ -37,7 +37,7 @@
   for(const cell of scene.cells){const opt=document.createElement('option');opt.value=cell.dt;opt.textContent=cell.dt+' · '+cell.count;select.append(opt);}
   const bounds=path.concat(scene.cells.map(v=>[v.x,v.h,v.z])),low=[0,1,2].map(i=>Math.min(...bounds.map(p=>p[i]))),high=[0,1,2].map(i=>Math.max(...bounds.map(p=>p[i])));
   const center=mix(low,high,.5),radius=Math.max(1,length(sub(high,low))*.53);
-  let yaw=-.28,pitch=.74,zoom=1,phase=0,playing=false,visible=false,frame=0,last=0,terrainCount=0,theme='';
+  let yaw=-.28,pitch=.74,zoom=1,phase=0,playing=false,visible=false,frame=0,last=0,terrainCount=0,theme='',geometryPhase=-1,dynamicCount=0;
   const upper=(arr,x,key=v=>v)=>{let a=0,b=arr.length;while(a<b){const m=(a+b)>>>1;if(key(arr[m])<=x)a=m+1;else b=m;}return a;};
   function terrain(){
     const night=root.dataset.theme==='dark',zero=rgb(night?'#3b4348':'#e6ebeb'),lo=rgb(night?'#4c716e':'#c4ddd5'),hi=rgb(night?'#9dd1b6':'#4e8e78'),vertices=[];
@@ -60,20 +60,24 @@
     for(let i=0;i<rings;i++)for(let j=0;j<segments;j++){const a=point(i,j),b=point(i+1,j),c=point(i+1,j+1),d=point(i,j+1);for(const v of [a,b,c,a,c,d])emit(out,v.p,v.n,color);}
   }
   function render(){
-    if(!visible)return;
+    if(!visible||gl.isContextLost())return;
     const dpr=Math.min(2,window.devicePixelRatio||1),w=Math.max(1,Math.round(canvas.clientWidth*dpr)),h=Math.max(1,Math.round(canvas.clientHeight*dpr));if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}
     gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.useProgram(program);
     if(theme!==root.dataset.theme)terrain();
     gl.uniform3fv(u.center,center);gl.uniform2f(u.orbit,yaw,pitch);const scale=zoom/radius,aspect=w/h;gl.uniform2f(u.scale,scale/Math.max(1,aspect),scale*Math.min(1,aspect));gl.uniform1f(u.depth,radius*3);
     draw(staticBuffer,null,gl.STATIC_DRAW);gl.drawArrays(gl.TRIANGLES,0,terrainCount);
+    const count=upper(active,phase,v=>v.phase);
+    if(geometryPhase!==phase){
     const i=Math.max(0,Math.min(scene.route.length-2,upper(scene.phases,phase)-1)),t=Math.min(1,Math.max(0,(phase-scene.phases[i])/Math.max(1e-8,scene.phases[i+1]-scene.phases[i]))),
-      head=dist[scene.route[i].pathIndex]+t*(dist[scene.route[i+1].pathIndex]-dist[scene.route[i].pathIndex]),count=upper(active,phase,v=>v.phase),vertices=[];
+      head=dist[scene.route[i].pathIndex]+t*(dist[scene.route[i+1].pathIndex]-dist[scene.route[i].pathIndex]),vertices=[];
     for(let k=0;k<count;k++){const v=active[k].cell;box(vertices,{...v,h:v.h+.018},rgb('#d8bd78'),true);}
     body(vertices,Math.max(0,head-unitLength*(count+1)),head,rgb('#87b49a'));
     const pt=pointAt(head);sphere(vertices,pt,[.48,.35,.43],rgb('#b7d8b1'));
     const direction=unit(sub(pointAt(Math.min(total,head+.3)),pointAt(Math.max(0,head-.3)))),side=unit(cross(direction,[0,1,0]));
     for(const sign of [-1,1])sphere(vertices,add(add(pt,mul(side,.26*sign)),add([0,.20,0],mul(direction,.23))),[.075,.075,.075],rgb('#14291e'));
-    draw(dynamicBuffer,vertices,gl.DYNAMIC_DRAW);gl.drawArrays(gl.TRIANGLES,0,vertices.length/9);
+    draw(dynamicBuffer,vertices,gl.DYNAMIC_DRAW);dynamicCount=vertices.length/9;geometryPhase=phase;
+    }else draw(dynamicBuffer,null,gl.DYNAMIC_DRAW);
+    gl.drawArrays(gl.TRIANGLES,0,dynamicCount);
     slider.value=String(phase);status.textContent=tr('Absorbed ','已吸收 ')+count+' / '+active.length+tr(' active days · ',' 个活跃日 · ')+sums[count].toLocaleString()+tr(' contributions',' 次贡献');
   }
   function stop(){playing=false;cancelAnimationFrame(frame);frame=0;last=0;play.textContent=tr('Play','播放');}
@@ -92,6 +96,7 @@
   for(const type of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(type,()=>{drag=null;});
   canvas.addEventListener('wheel',e=>{e.preventDefault();zoomBy(Math.exp(-e.deltaY*.001));},{passive:false});
   canvas.addEventListener('keydown',e=>{const k=e.key;if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','-'].includes(k))return;e.preventDefault();if(k==='ArrowLeft'||k==='ArrowRight')yaw+=k==='ArrowLeft'?-.12:.12;else if(k==='ArrowUp'||k==='ArrowDown')pitch=clamp(pitch+(k==='ArrowUp'?-.10:.10),.05,1.48);else zoomBy(k==='+'?1.18:1/1.18);render();});
+  canvas.addEventListener('webglcontextlost',()=>{stop();canvas.hidden=true;unavailable.hidden=false;section.querySelector('.spatial-controls').hidden=true;section.querySelector('.spatial-data').hidden=true;});
   new ResizeObserver(render).observe(canvas);
   new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible){render();schedule();}else{cancelAnimationFrame(frame);frame=0;last=0;}}).observe(canvas);
   new MutationObserver(()=>{play.textContent=playing?tr('Pause','暂停'):tr('Play','播放');render();}).observe(root,{attributes:true,attributeFilter:['data-theme','data-lang']});

@@ -96,7 +96,7 @@ for (const test of cases) {
     ),
     liveSnapshotHash: String(window.XALZEROPH_LIVE?.snapshotHash || ''),
     liveRepositoryCount: Array.isArray(window.XALZEROPH_LIVE?.repositories?.source)
-      ? window.XALZEROPH_LIVE.repositories.source.length
+      ? (window.XALZEROPH_LIVE.repositories.inventory||window.XALZEROPH_LIVE.repositories.source).length
       : -1,
     liveNowCount: ['building','shipping','contributing']
       .filter(lane => window.XALZEROPH_LIVE?.now?.[lane]?.url).length,

@@ -21,26 +21,20 @@ const headers = {
 };
 if (token) headers.Authorization = 'Bearer ' + token;
 
-const api =
-  'https://api.github.com/repos/' +
-  encodeURIComponent(owner) + '/' +
-  encodeURIComponent(repo) +
-  '/contents/profile-data.json?ref=' +
-  encodeURIComponent(ref);
-
-let response = await fetch(api, { headers });
-
-if (!response.ok && token && (response.status === 403 || response.status === 404)) {
-  const publicHeaders = { ...headers };
-  delete publicHeaders.Authorization;
-  response = await fetch(api, { headers: publicHeaders });
+const baseApi='https://api.github.com/repos/'+encodeURIComponent(owner)+'/'+encodeURIComponent(repo);
+async function request(url){
+  let response=await fetch(url,{headers});
+  if(!response.ok&&token&&(response.status===403||response.status===404)){
+    const publicHeaders={...headers};delete publicHeaders.Authorization;
+    response=await fetch(url,{headers:publicHeaders});
+  }
+  if(!response.ok)throw new Error('Profile authority fetch failed: '+response.status+' '+url);
+  return response.json();
 }
+const revision=(await request(baseApi+'/commits/'+encodeURIComponent(ref))).sha;
+const content=path=>request(baseApi+'/contents/'+path+'?ref='+encodeURIComponent(revision));
+const [payload,scenePayload]=await Promise.all([content('profile-data.json'),content('data/profile/contribution-scene.json')]);
 
-if (!response.ok) {
-  throw new Error('Profile authority fetch failed: ' + response.status + ' ' + await response.text());
-}
-
-const payload = await response.json();
 if (payload?.encoding !== 'base64' || !payload?.content) {
   throw new Error('Profile authority response does not contain base64 file content.');
 }
@@ -66,10 +60,10 @@ if (!Array.isArray(source.repositories?.source)) {
 let currentHash = '';
 let currentVersion = 0;
 let currentSourceSchemaVersion = 0;
-let currentHasScene = false;
+let currentSceneBlob = '';
 try {
   const current = await fs.readFile(OUTPUT, 'utf8');
-  currentHasScene = /"contributionScene"\s*:\s*\{/.test(current);
+  currentSceneBlob=current.match(/"sceneBlobSha":\s*"([a-f0-9]+)"/)?.[1]||'';
   currentHash = current.match(/"snapshotHash":\s*"([a-f0-9]{64})"/)?.[1] || '';
   currentVersion = Number(current.match(/"version":\s*(\d+)/)?.[1] || 0);
   currentSourceSchemaVersion = Number(
@@ -82,7 +76,7 @@ if (
   currentHash === source.snapshotHash &&
   currentVersion === 2 &&
   currentSourceSchemaVersion === Number(source.schemaVersion || 0) &&
-  currentHasScene
+  currentSceneBlob === scenePayload.sha
 ) {
   console.log(JSON.stringify({
     changed: false,
@@ -92,18 +86,11 @@ if (
   process.exit(0);
 }
 
-const sceneApi=api.replace('/contents/profile-data.json?', '/contents/data/profile/contribution-scene.json?');
-let sceneResponse=await fetch(sceneApi,{headers});
-if(!sceneResponse.ok&&token&&(sceneResponse.status===403||sceneResponse.status===404)){
- const publicHeaders={...headers};delete publicHeaders.Authorization;
- sceneResponse=await fetch(sceneApi,{headers:publicHeaders});
-}
-if(!sceneResponse.ok)throw new Error('Contribution scene fetch failed: '+sceneResponse.status);
-const scenePayload=await sceneResponse.json();
 const contributionScene=JSON.parse(Buffer.from(String(scenePayload.content).replace(/\s+/g,''),'base64').toString('utf8'));
 if(contributionScene.snapshotHash!==source.snapshotHash)throw new Error('Profile and spatial scene snapshots differ; refusing mixed data');
 const live = {
   contributionScene,
+  sceneBlobSha:scenePayload.sha,
   version: 2,
   sourceSchemaVersion: Number(source.schemaVersion || 0),
   snapshotHash: source.snapshotHash,
@@ -113,6 +100,8 @@ const live = {
     path: 'profile-data.json'
   },
   identity: source.identity,
+  works:source.platform.works,
+  projectGraph:source.platform.projectGraph,
   now: {
     building: source.now?.building || null,
     shipping: source.now?.shipping || null,
@@ -123,6 +112,7 @@ const live = {
     selected: Array.isArray(source.repositories?.selected) ? source.repositories.selected : [],
     recent: Array.isArray(source.repositories?.recent) ? source.repositories.recent : [],
     totals: source.repositories?.totals || {},
+    inventory:[...source.repositories.source,...(source.repositories.archived||[]),...(source.repositories.forked||[]),...(source.repositories.infrastructure||[])].map(r=>({...r,repositoryClass:r.repositoryClass||'original'})),
     source: source.repositories.source.map(item => ({
       name: item.name || '',
       fullName: item.fullName || '',

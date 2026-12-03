@@ -2,9 +2,7 @@
   const root = document.documentElement;
   const data = window.XALZEROPH_DATA || {};
   const liveData = window.XALZEROPH_LIVE || {};
-  const liveRepositoryList = (Array.isArray(liveData.repositories?.source)
-    ? liveData.repositories.source
-    : [])
+  const liveRepositoryList = (liveData.repositories?.inventory || liveData.repositories?.source || [])
     .filter(repo => repo?.name && repo?.url)
     .sort((a, b) =>
       Date.parse(b.pushedAt || 0) - Date.parse(a.pushedAt || 0) ||
@@ -107,7 +105,7 @@
       archiveDeck: 'Projects, research, writing, talks, and experience — one growing index.',
       searchLabel: 'Search archive', searchPlaceholder: 'Search archive…', all: 'All',
       research: 'Research', systems: 'Systems', quant: 'Quant', researchMap: 'Research map.', builtSystems: 'Built systems.',
-      repositoryIndex: 'Public source index.', trajectory: 'Trajectory.', publishedWork: 'Published work.', notesEssays: 'Notes & essays.',
+      repositoryIndex: 'Public repository index.', trajectory: 'Trajectory.', publishedWork: 'Published work.', notesEssays: 'Notes & essays.',
       speaking: 'Speaking.', noResults: 'No matching items.',
       growthModel: 'Curated home · Growing archive · Structured data', backHome: 'Back home',
       useLight: 'Use light theme', useDark: 'Use dark theme', toChinese: '切换到中文'
@@ -118,7 +116,7 @@
       archiveDeck: '项目、研究、写作、演讲与经历——一个持续生长的个人索引。',
       searchLabel: '搜索档案', searchPlaceholder: '搜索档案…', all: '全部',
       research: '研究', systems: '系统', quant: '量化', researchMap: '研究版图。', builtSystems: '构建的系统。',
-      repositoryIndex: '公开源码索引。', trajectory: '轨迹。', publishedWork: '公开成果。', notesEssays: '笔记与文章。',
+      repositoryIndex: '公开仓库索引。', trajectory: '轨迹。', publishedWork: '公开成果。', notesEssays: '笔记与文章。',
       speaking: '演讲。', noResults: '没有匹配内容。',
       growthModel: '精选首页 · 生长档案 · 结构化数据', backHome: '返回首页',
       useLight: '切换到浅色模式', useDark: '切换到深色模式', toEnglish: 'Switch to English'
@@ -367,6 +365,7 @@
   function createLiveRepository(repo, index) {
     const row = document.createElement('a');
     row.className = 'archive-row archive-live-repository';
+    row.dataset.repositoryClass=repo.repositoryClass||'original';
     row.href = repo.url;
 
     const pushed = String(repo.pushedAt || '').slice(0, 10);
@@ -380,7 +379,11 @@
 
     const context = document.createElement('span');
     context.className = 'archive-row-context';
+    const cls=repo.repositoryClass||'original';
+    const classLabel=lang()==='zh'?({original:'原创',forked:'派生',infrastructure:'基础设施'}[cls]):({original:'Original',forked:'Forked',infrastructure:'Infrastructure'}[cls]);
     context.textContent = [
+      classLabel,
+      repo.upstream?.name ? (lang()==='zh'?'派生自 ':'Forked from ')+repo.upstream.name:'',
       repo.language || '',
       Number(repo.stars || 0) > 0 ? Number(repo.stars || 0) + ' ★' : '',
       Number(repo.forks || 0) > 0 ? Number(repo.forks || 0) + ' F' : ''
@@ -434,6 +437,8 @@
         repo.description,
         repo.language,
         repo.license,
+        repo.repositoryClass,
+        repo.upstream?.name,
         ...(repo.topics || [])
       ].filter(Boolean).join(' ').toLowerCase();
       return haystack.includes(q);
