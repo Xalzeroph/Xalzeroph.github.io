@@ -1,7 +1,7 @@
 // Generated from Xalzeroph/Xalzeroph profile-data.json. Do not edit by hand.
 window.XALZEROPH_LIVE = Object.freeze({
   "contributionScene": {
-    "snapshotHash": "99550935b49844e5be45528b53af8dca8a6112fbde9c4ef41dd7cb6a492ce12d",
+    "snapshotHash": "a4119da1c9e4f22308b18a35125a6900eb93b24573becf1550fd38b08359ff16",
     "cells": [
       {
         "dt": "2025-12-04",
@@ -2917,11 +2917,11 @@ window.XALZEROPH_LIVE = Object.freeze({
       },
       {
         "dt": "2026-12-03",
-        "count": 51,
+        "count": 52,
         "index": 367,
         "x": 1.12,
         "z": 15.3,
-        "h": 2.175687368232313
+        "h": 2.1858143827655825
       }
     ],
     "route": [
@@ -2931,1483 +2931,1483 @@ window.XALZEROPH_LIVE = Object.freeze({
       },
       {
         "index": 1,
-        "pathIndex": 5
+        "pathIndex": 2
       },
       {
         "index": 2,
-        "pathIndex": 10
+        "pathIndex": 4
       },
       {
         "index": 3,
-        "pathIndex": 15
+        "pathIndex": 6
       },
       {
         "index": 4,
-        "pathIndex": 20
+        "pathIndex": 8
       },
       {
         "index": 5,
-        "pathIndex": 25
+        "pathIndex": 10
       },
       {
         "index": 6,
-        "pathIndex": 30
+        "pathIndex": 12
       },
       {
         "index": 13,
-        "pathIndex": 35
+        "pathIndex": 14
       },
       {
         "index": 12,
-        "pathIndex": 40
+        "pathIndex": 16
       },
       {
         "index": 11,
-        "pathIndex": 45
+        "pathIndex": 18
       },
       {
         "index": 10,
-        "pathIndex": 50
+        "pathIndex": 20
       },
       {
         "index": 9,
-        "pathIndex": 55
+        "pathIndex": 22
       },
       {
         "index": 8,
-        "pathIndex": 60
+        "pathIndex": 24
       },
       {
         "index": 7,
-        "pathIndex": 65
+        "pathIndex": 26
       },
       {
         "index": 14,
-        "pathIndex": 70
+        "pathIndex": 28
       },
       {
         "index": 15,
-        "pathIndex": 75
+        "pathIndex": 30
       },
       {
         "index": 16,
-        "pathIndex": 80
+        "pathIndex": 32
       },
       {
         "index": 17,
-        "pathIndex": 85
+        "pathIndex": 34
       },
       {
         "index": 18,
-        "pathIndex": 90
+        "pathIndex": 36
       },
       {
         "index": 19,
-        "pathIndex": 95
+        "pathIndex": 38
       },
       {
         "index": 20,
-        "pathIndex": 100
+        "pathIndex": 40
       },
       {
         "index": 27,
-        "pathIndex": 105
+        "pathIndex": 42
       },
       {
         "index": 26,
-        "pathIndex": 110
+        "pathIndex": 44
       },
       {
         "index": 25,
-        "pathIndex": 115
+        "pathIndex": 46
       },
       {
         "index": 24,
-        "pathIndex": 120
+        "pathIndex": 48
       },
       {
         "index": 23,
-        "pathIndex": 125
+        "pathIndex": 50
       },
       {
         "index": 22,
-        "pathIndex": 130
+        "pathIndex": 52
       },
       {
         "index": 21,
-        "pathIndex": 135
+        "pathIndex": 54
       },
       {
         "index": 28,
-        "pathIndex": 140
+        "pathIndex": 56
       },
       {
         "index": 29,
-        "pathIndex": 145
+        "pathIndex": 58
       },
       {
         "index": 30,
-        "pathIndex": 150
+        "pathIndex": 60
       },
       {
         "index": 31,
-        "pathIndex": 155
+        "pathIndex": 62
       },
       {
         "index": 32,
-        "pathIndex": 160
+        "pathIndex": 64
       },
       {
         "index": 33,
-        "pathIndex": 165
+        "pathIndex": 66
       },
       {
         "index": 34,
-        "pathIndex": 170
+        "pathIndex": 68
       },
       {
         "index": 41,
-        "pathIndex": 175
+        "pathIndex": 70
       },
       {
         "index": 40,
-        "pathIndex": 180
+        "pathIndex": 72
       },
       {
         "index": 39,
-        "pathIndex": 185
+        "pathIndex": 74
       },
       {
         "index": 38,
-        "pathIndex": 190
+        "pathIndex": 76
       },
       {
         "index": 37,
-        "pathIndex": 195
+        "pathIndex": 78
       },
       {
         "index": 36,
-        "pathIndex": 200
+        "pathIndex": 80
       },
       {
         "index": 35,
-        "pathIndex": 205
+        "pathIndex": 82
       },
       {
         "index": 42,
-        "pathIndex": 210
+        "pathIndex": 84
       },
       {
         "index": 43,
-        "pathIndex": 215
+        "pathIndex": 86
       },
       {
         "index": 44,
-        "pathIndex": 220
+        "pathIndex": 88
       },
       {
         "index": 45,
-        "pathIndex": 225
+        "pathIndex": 90
       },
       {
         "index": 46,
-        "pathIndex": 230
+        "pathIndex": 92
       },
       {
         "index": 47,
-        "pathIndex": 235
+        "pathIndex": 94
       },
       {
         "index": 48,
-        "pathIndex": 240
+        "pathIndex": 96
       },
       {
         "index": 55,
-        "pathIndex": 245
+        "pathIndex": 98
       },
       {
         "index": 54,
-        "pathIndex": 250
+        "pathIndex": 100
       },
       {
         "index": 53,
-        "pathIndex": 255
+        "pathIndex": 102
       },
       {
         "index": 52,
-        "pathIndex": 260
+        "pathIndex": 104
       },
       {
         "index": 51,
-        "pathIndex": 265
+        "pathIndex": 106
       },
       {
         "index": 50,
-        "pathIndex": 270
+        "pathIndex": 108
       },
       {
         "index": 49,
-        "pathIndex": 275
+        "pathIndex": 110
       },
       {
         "index": 56,
-        "pathIndex": 280
+        "pathIndex": 112
       },
       {
         "index": 57,
-        "pathIndex": 285
+        "pathIndex": 114
       },
       {
         "index": 58,
-        "pathIndex": 290
+        "pathIndex": 116
       },
       {
         "index": 59,
-        "pathIndex": 295
+        "pathIndex": 118
       },
       {
         "index": 60,
-        "pathIndex": 300
+        "pathIndex": 120
       },
       {
         "index": 61,
-        "pathIndex": 305
+        "pathIndex": 122
       },
       {
         "index": 62,
-        "pathIndex": 310
+        "pathIndex": 124
       },
       {
         "index": 69,
-        "pathIndex": 315
+        "pathIndex": 126
       },
       {
         "index": 68,
-        "pathIndex": 320
+        "pathIndex": 128
       },
       {
         "index": 67,
-        "pathIndex": 325
+        "pathIndex": 130
       },
       {
         "index": 66,
-        "pathIndex": 330
+        "pathIndex": 132
       },
       {
         "index": 65,
-        "pathIndex": 335
+        "pathIndex": 134
       },
       {
         "index": 64,
-        "pathIndex": 340
+        "pathIndex": 136
       },
       {
         "index": 63,
-        "pathIndex": 345
+        "pathIndex": 138
       },
       {
         "index": 70,
-        "pathIndex": 350
+        "pathIndex": 140
       },
       {
         "index": 71,
-        "pathIndex": 355
+        "pathIndex": 142
       },
       {
         "index": 72,
-        "pathIndex": 360
+        "pathIndex": 144
       },
       {
         "index": 73,
-        "pathIndex": 365
+        "pathIndex": 146
       },
       {
         "index": 74,
-        "pathIndex": 370
+        "pathIndex": 148
       },
       {
         "index": 75,
-        "pathIndex": 375
+        "pathIndex": 150
       },
       {
         "index": 76,
-        "pathIndex": 380
+        "pathIndex": 152
       },
       {
         "index": 83,
-        "pathIndex": 385
+        "pathIndex": 154
       },
       {
         "index": 82,
-        "pathIndex": 390
+        "pathIndex": 156
       },
       {
         "index": 81,
-        "pathIndex": 395
+        "pathIndex": 158
       },
       {
         "index": 80,
-        "pathIndex": 400
+        "pathIndex": 160
       },
       {
         "index": 79,
-        "pathIndex": 405
+        "pathIndex": 162
       },
       {
         "index": 78,
-        "pathIndex": 410
+        "pathIndex": 164
       },
       {
         "index": 77,
-        "pathIndex": 415
+        "pathIndex": 166
       },
       {
         "index": 84,
-        "pathIndex": 420
+        "pathIndex": 168
       },
       {
         "index": 85,
-        "pathIndex": 425
+        "pathIndex": 170
       },
       {
         "index": 86,
-        "pathIndex": 430
+        "pathIndex": 172
       },
       {
         "index": 87,
-        "pathIndex": 435
+        "pathIndex": 174
       },
       {
         "index": 88,
-        "pathIndex": 440
+        "pathIndex": 176
       },
       {
         "index": 89,
-        "pathIndex": 445
+        "pathIndex": 178
       },
       {
         "index": 90,
-        "pathIndex": 450
+        "pathIndex": 180
       },
       {
         "index": 97,
-        "pathIndex": 455
+        "pathIndex": 182
       },
       {
         "index": 96,
-        "pathIndex": 460
+        "pathIndex": 184
       },
       {
         "index": 95,
-        "pathIndex": 465
+        "pathIndex": 186
       },
       {
         "index": 94,
-        "pathIndex": 470
+        "pathIndex": 189
       },
       {
         "index": 93,
-        "pathIndex": 475
+        "pathIndex": 192
       },
       {
         "index": 92,
-        "pathIndex": 480
+        "pathIndex": 194
       },
       {
         "index": 91,
-        "pathIndex": 485
+        "pathIndex": 196
       },
       {
         "index": 98,
-        "pathIndex": 490
+        "pathIndex": 198
       },
       {
         "index": 99,
-        "pathIndex": 495
+        "pathIndex": 200
       },
       {
         "index": 100,
-        "pathIndex": 500
+        "pathIndex": 202
       },
       {
         "index": 101,
-        "pathIndex": 505
+        "pathIndex": 204
       },
       {
         "index": 102,
-        "pathIndex": 510
+        "pathIndex": 206
       },
       {
         "index": 103,
-        "pathIndex": 515
+        "pathIndex": 208
       },
       {
         "index": 104,
-        "pathIndex": 520
+        "pathIndex": 210
       },
       {
         "index": 111,
-        "pathIndex": 525
+        "pathIndex": 212
       },
       {
         "index": 110,
-        "pathIndex": 530
+        "pathIndex": 215
       },
       {
         "index": 109,
-        "pathIndex": 535
+        "pathIndex": 218
       },
       {
         "index": 108,
-        "pathIndex": 540
+        "pathIndex": 221
       },
       {
         "index": 107,
-        "pathIndex": 545
+        "pathIndex": 223
       },
       {
         "index": 106,
-        "pathIndex": 550
+        "pathIndex": 225
       },
       {
         "index": 105,
-        "pathIndex": 555
+        "pathIndex": 227
       },
       {
         "index": 112,
-        "pathIndex": 560
+        "pathIndex": 229
       },
       {
         "index": 113,
-        "pathIndex": 565
+        "pathIndex": 231
       },
       {
         "index": 114,
-        "pathIndex": 570
+        "pathIndex": 233
       },
       {
         "index": 115,
-        "pathIndex": 575
+        "pathIndex": 235
       },
       {
         "index": 116,
-        "pathIndex": 580
+        "pathIndex": 237
       },
       {
         "index": 117,
-        "pathIndex": 585
+        "pathIndex": 239
       },
       {
         "index": 118,
-        "pathIndex": 590
+        "pathIndex": 241
       },
       {
         "index": 125,
-        "pathIndex": 595
+        "pathIndex": 243
       },
       {
         "index": 124,
-        "pathIndex": 600
+        "pathIndex": 245
       },
       {
         "index": 123,
-        "pathIndex": 605
+        "pathIndex": 247
       },
       {
         "index": 122,
-        "pathIndex": 610
+        "pathIndex": 249
       },
       {
         "index": 121,
-        "pathIndex": 615
+        "pathIndex": 251
       },
       {
         "index": 120,
-        "pathIndex": 620
+        "pathIndex": 253
       },
       {
         "index": 119,
-        "pathIndex": 625
+        "pathIndex": 255
       },
       {
         "index": 126,
-        "pathIndex": 630
+        "pathIndex": 257
       },
       {
         "index": 127,
-        "pathIndex": 635
+        "pathIndex": 259
       },
       {
         "index": 128,
-        "pathIndex": 640
+        "pathIndex": 261
       },
       {
         "index": 129,
-        "pathIndex": 645
+        "pathIndex": 263
       },
       {
         "index": 130,
-        "pathIndex": 650
+        "pathIndex": 265
       },
       {
         "index": 131,
-        "pathIndex": 655
+        "pathIndex": 267
       },
       {
         "index": 132,
-        "pathIndex": 660
+        "pathIndex": 269
       },
       {
         "index": 139,
-        "pathIndex": 665
+        "pathIndex": 271
       },
       {
         "index": 138,
-        "pathIndex": 670
+        "pathIndex": 273
       },
       {
         "index": 137,
-        "pathIndex": 675
+        "pathIndex": 275
       },
       {
         "index": 136,
-        "pathIndex": 680
+        "pathIndex": 277
       },
       {
         "index": 135,
-        "pathIndex": 685
+        "pathIndex": 279
       },
       {
         "index": 134,
-        "pathIndex": 690
+        "pathIndex": 281
       },
       {
         "index": 133,
-        "pathIndex": 695
+        "pathIndex": 283
       },
       {
         "index": 140,
-        "pathIndex": 700
+        "pathIndex": 285
       },
       {
         "index": 141,
-        "pathIndex": 705
+        "pathIndex": 287
       },
       {
         "index": 142,
-        "pathIndex": 710
+        "pathIndex": 289
       },
       {
         "index": 143,
-        "pathIndex": 715
+        "pathIndex": 291
       },
       {
         "index": 144,
-        "pathIndex": 720
+        "pathIndex": 293
       },
       {
         "index": 145,
-        "pathIndex": 725
+        "pathIndex": 295
       },
       {
         "index": 146,
-        "pathIndex": 730
+        "pathIndex": 297
       },
       {
         "index": 153,
-        "pathIndex": 735
+        "pathIndex": 299
       },
       {
         "index": 152,
-        "pathIndex": 740
+        "pathIndex": 301
       },
       {
         "index": 151,
-        "pathIndex": 745
+        "pathIndex": 303
       },
       {
         "index": 150,
-        "pathIndex": 750
+        "pathIndex": 305
       },
       {
         "index": 149,
-        "pathIndex": 755
+        "pathIndex": 307
       },
       {
         "index": 148,
-        "pathIndex": 760
+        "pathIndex": 309
       },
       {
         "index": 147,
-        "pathIndex": 765
+        "pathIndex": 311
       },
       {
         "index": 154,
-        "pathIndex": 770
+        "pathIndex": 313
       },
       {
         "index": 155,
-        "pathIndex": 775
+        "pathIndex": 315
       },
       {
         "index": 156,
-        "pathIndex": 780
+        "pathIndex": 317
       },
       {
         "index": 157,
-        "pathIndex": 785
+        "pathIndex": 319
       },
       {
         "index": 158,
-        "pathIndex": 790
+        "pathIndex": 321
       },
       {
         "index": 159,
-        "pathIndex": 795
+        "pathIndex": 323
       },
       {
         "index": 160,
-        "pathIndex": 800
+        "pathIndex": 326
       },
       {
         "index": 167,
-        "pathIndex": 805
+        "pathIndex": 329
       },
       {
         "index": 166,
-        "pathIndex": 810
+        "pathIndex": 332
       },
       {
         "index": 165,
-        "pathIndex": 815
+        "pathIndex": 335
       },
       {
         "index": 164,
-        "pathIndex": 820
+        "pathIndex": 338
       },
       {
         "index": 163,
-        "pathIndex": 825
+        "pathIndex": 341
       },
       {
         "index": 162,
-        "pathIndex": 830
+        "pathIndex": 344
       },
       {
         "index": 161,
-        "pathIndex": 835
+        "pathIndex": 347
       },
       {
         "index": 168,
-        "pathIndex": 840
+        "pathIndex": 350
       },
       {
         "index": 169,
-        "pathIndex": 845
+        "pathIndex": 353
       },
       {
         "index": 170,
-        "pathIndex": 850
+        "pathIndex": 356
       },
       {
         "index": 171,
-        "pathIndex": 855
+        "pathIndex": 358
       },
       {
         "index": 172,
-        "pathIndex": 860
+        "pathIndex": 361
       },
       {
         "index": 173,
-        "pathIndex": 865
+        "pathIndex": 364
       },
       {
         "index": 174,
-        "pathIndex": 870
+        "pathIndex": 367
       },
       {
         "index": 181,
-        "pathIndex": 875
+        "pathIndex": 369
       },
       {
         "index": 180,
-        "pathIndex": 880
+        "pathIndex": 371
       },
       {
         "index": 179,
-        "pathIndex": 885
+        "pathIndex": 373
       },
       {
         "index": 178,
-        "pathIndex": 890
+        "pathIndex": 375
       },
       {
         "index": 177,
-        "pathIndex": 895
+        "pathIndex": 377
       },
       {
         "index": 176,
-        "pathIndex": 900
+        "pathIndex": 379
       },
       {
         "index": 175,
-        "pathIndex": 905
+        "pathIndex": 381
       },
       {
         "index": 182,
-        "pathIndex": 910
+        "pathIndex": 383
       },
       {
         "index": 183,
-        "pathIndex": 915
+        "pathIndex": 385
       },
       {
         "index": 184,
-        "pathIndex": 920
+        "pathIndex": 387
       },
       {
         "index": 185,
-        "pathIndex": 925
+        "pathIndex": 389
       },
       {
         "index": 186,
-        "pathIndex": 930
+        "pathIndex": 391
       },
       {
         "index": 187,
-        "pathIndex": 935
+        "pathIndex": 393
       },
       {
         "index": 188,
-        "pathIndex": 940
+        "pathIndex": 395
       },
       {
         "index": 195,
-        "pathIndex": 945
+        "pathIndex": 399
       },
       {
         "index": 194,
-        "pathIndex": 950
+        "pathIndex": 402
       },
       {
         "index": 193,
-        "pathIndex": 955
+        "pathIndex": 404
       },
       {
         "index": 192,
-        "pathIndex": 960
+        "pathIndex": 406
       },
       {
         "index": 191,
-        "pathIndex": 965
+        "pathIndex": 408
       },
       {
         "index": 190,
-        "pathIndex": 970
+        "pathIndex": 410
       },
       {
         "index": 189,
-        "pathIndex": 975
+        "pathIndex": 412
       },
       {
         "index": 196,
-        "pathIndex": 980
+        "pathIndex": 415
       },
       {
         "index": 197,
-        "pathIndex": 985
+        "pathIndex": 418
       },
       {
         "index": 198,
-        "pathIndex": 990
+        "pathIndex": 420
       },
       {
         "index": 199,
-        "pathIndex": 995
+        "pathIndex": 423
       },
       {
         "index": 200,
-        "pathIndex": 1000
+        "pathIndex": 426
       },
       {
         "index": 201,
-        "pathIndex": 1005
+        "pathIndex": 428
       },
       {
         "index": 202,
-        "pathIndex": 1010
+        "pathIndex": 430
       },
       {
         "index": 209,
-        "pathIndex": 1015
+        "pathIndex": 432
       },
       {
         "index": 208,
-        "pathIndex": 1020
+        "pathIndex": 434
       },
       {
         "index": 207,
-        "pathIndex": 1025
+        "pathIndex": 436
       },
       {
         "index": 206,
-        "pathIndex": 1030
+        "pathIndex": 438
       },
       {
         "index": 205,
-        "pathIndex": 1035
+        "pathIndex": 440
       },
       {
         "index": 204,
-        "pathIndex": 1040
+        "pathIndex": 442
       },
       {
         "index": 203,
-        "pathIndex": 1045
+        "pathIndex": 444
       },
       {
         "index": 210,
-        "pathIndex": 1050
+        "pathIndex": 446
       },
       {
         "index": 211,
-        "pathIndex": 1055
+        "pathIndex": 448
       },
       {
         "index": 212,
-        "pathIndex": 1060
+        "pathIndex": 450
       },
       {
         "index": 213,
-        "pathIndex": 1065
+        "pathIndex": 452
       },
       {
         "index": 214,
-        "pathIndex": 1070
+        "pathIndex": 454
       },
       {
         "index": 215,
-        "pathIndex": 1075
+        "pathIndex": 456
       },
       {
         "index": 216,
-        "pathIndex": 1080
+        "pathIndex": 458
       },
       {
         "index": 223,
-        "pathIndex": 1085
+        "pathIndex": 460
       },
       {
         "index": 222,
-        "pathIndex": 1090
+        "pathIndex": 462
       },
       {
         "index": 221,
-        "pathIndex": 1095
+        "pathIndex": 464
       },
       {
         "index": 220,
-        "pathIndex": 1100
+        "pathIndex": 466
       },
       {
         "index": 219,
-        "pathIndex": 1105
+        "pathIndex": 468
       },
       {
         "index": 218,
-        "pathIndex": 1110
+        "pathIndex": 470
       },
       {
         "index": 217,
-        "pathIndex": 1115
+        "pathIndex": 472
       },
       {
         "index": 224,
-        "pathIndex": 1120
+        "pathIndex": 474
       },
       {
         "index": 225,
-        "pathIndex": 1125
+        "pathIndex": 476
       },
       {
         "index": 226,
-        "pathIndex": 1130
+        "pathIndex": 478
       },
       {
         "index": 227,
-        "pathIndex": 1135
+        "pathIndex": 480
       },
       {
         "index": 228,
-        "pathIndex": 1140
+        "pathIndex": 482
       },
       {
         "index": 229,
-        "pathIndex": 1145
+        "pathIndex": 484
       },
       {
         "index": 230,
-        "pathIndex": 1150
+        "pathIndex": 486
       },
       {
         "index": 237,
-        "pathIndex": 1155
+        "pathIndex": 488
       },
       {
         "index": 236,
-        "pathIndex": 1160
+        "pathIndex": 490
       },
       {
         "index": 235,
-        "pathIndex": 1165
+        "pathIndex": 492
       },
       {
         "index": 234,
-        "pathIndex": 1170
+        "pathIndex": 494
       },
       {
         "index": 233,
-        "pathIndex": 1175
+        "pathIndex": 496
       },
       {
         "index": 232,
-        "pathIndex": 1180
+        "pathIndex": 498
       },
       {
         "index": 231,
-        "pathIndex": 1185
+        "pathIndex": 500
       },
       {
         "index": 238,
-        "pathIndex": 1190
+        "pathIndex": 502
       },
       {
         "index": 239,
-        "pathIndex": 1195
+        "pathIndex": 504
       },
       {
         "index": 240,
-        "pathIndex": 1200
+        "pathIndex": 506
       },
       {
         "index": 241,
-        "pathIndex": 1205
+        "pathIndex": 508
       },
       {
         "index": 242,
-        "pathIndex": 1210
+        "pathIndex": 510
       },
       {
         "index": 243,
-        "pathIndex": 1215
+        "pathIndex": 512
       },
       {
         "index": 244,
-        "pathIndex": 1220
+        "pathIndex": 514
       },
       {
         "index": 251,
-        "pathIndex": 1225
+        "pathIndex": 516
       },
       {
         "index": 250,
-        "pathIndex": 1230
+        "pathIndex": 518
       },
       {
         "index": 249,
-        "pathIndex": 1235
+        "pathIndex": 520
       },
       {
         "index": 248,
-        "pathIndex": 1240
+        "pathIndex": 522
       },
       {
         "index": 247,
-        "pathIndex": 1245
+        "pathIndex": 524
       },
       {
         "index": 246,
-        "pathIndex": 1250
+        "pathIndex": 526
       },
       {
         "index": 245,
-        "pathIndex": 1255
+        "pathIndex": 528
       },
       {
         "index": 252,
-        "pathIndex": 1260
+        "pathIndex": 530
       },
       {
         "index": 253,
-        "pathIndex": 1265
+        "pathIndex": 532
       },
       {
         "index": 254,
-        "pathIndex": 1270
+        "pathIndex": 534
       },
       {
         "index": 255,
-        "pathIndex": 1275
+        "pathIndex": 536
       },
       {
         "index": 256,
-        "pathIndex": 1280
+        "pathIndex": 538
       },
       {
         "index": 257,
-        "pathIndex": 1285
+        "pathIndex": 540
       },
       {
         "index": 258,
-        "pathIndex": 1290
+        "pathIndex": 542
       },
       {
         "index": 265,
-        "pathIndex": 1295
+        "pathIndex": 544
       },
       {
         "index": 264,
-        "pathIndex": 1300
+        "pathIndex": 546
       },
       {
         "index": 263,
-        "pathIndex": 1305
+        "pathIndex": 548
       },
       {
         "index": 262,
-        "pathIndex": 1310
+        "pathIndex": 550
       },
       {
         "index": 261,
-        "pathIndex": 1315
+        "pathIndex": 552
       },
       {
         "index": 260,
-        "pathIndex": 1320
+        "pathIndex": 554
       },
       {
         "index": 259,
-        "pathIndex": 1325
+        "pathIndex": 556
       },
       {
         "index": 266,
-        "pathIndex": 1330
+        "pathIndex": 558
       },
       {
         "index": 267,
-        "pathIndex": 1335
+        "pathIndex": 560
       },
       {
         "index": 268,
-        "pathIndex": 1340
+        "pathIndex": 562
       },
       {
         "index": 269,
-        "pathIndex": 1345
+        "pathIndex": 564
       },
       {
         "index": 270,
-        "pathIndex": 1350
+        "pathIndex": 567
       },
       {
         "index": 271,
-        "pathIndex": 1355
+        "pathIndex": 570
       },
       {
         "index": 272,
-        "pathIndex": 1360
+        "pathIndex": 573
       },
       {
         "index": 279,
-        "pathIndex": 1365
+        "pathIndex": 576
       },
       {
         "index": 278,
-        "pathIndex": 1370
+        "pathIndex": 579
       },
       {
         "index": 277,
-        "pathIndex": 1375
+        "pathIndex": 582
       },
       {
         "index": 276,
-        "pathIndex": 1380
+        "pathIndex": 585
       },
       {
         "index": 275,
-        "pathIndex": 1385
+        "pathIndex": 588
       },
       {
         "index": 274,
-        "pathIndex": 1390
+        "pathIndex": 591
       },
       {
         "index": 273,
-        "pathIndex": 1395
+        "pathIndex": 594
       },
       {
         "index": 280,
-        "pathIndex": 1400
+        "pathIndex": 596
       },
       {
         "index": 281,
-        "pathIndex": 1405
+        "pathIndex": 599
       },
       {
         "index": 282,
-        "pathIndex": 1410
+        "pathIndex": 602
       },
       {
         "index": 283,
-        "pathIndex": 1415
+        "pathIndex": 605
       },
       {
         "index": 284,
-        "pathIndex": 1420
+        "pathIndex": 608
       },
       {
         "index": 285,
-        "pathIndex": 1425
+        "pathIndex": 611
       },
       {
         "index": 286,
-        "pathIndex": 1430
+        "pathIndex": 613
       },
       {
         "index": 293,
-        "pathIndex": 1435
+        "pathIndex": 616
       },
       {
         "index": 292,
-        "pathIndex": 1440
+        "pathIndex": 619
       },
       {
         "index": 291,
-        "pathIndex": 1445
+        "pathIndex": 622
       },
       {
         "index": 290,
-        "pathIndex": 1450
+        "pathIndex": 625
       },
       {
         "index": 289,
-        "pathIndex": 1455
+        "pathIndex": 628
       },
       {
         "index": 288,
-        "pathIndex": 1460
+        "pathIndex": 631
       },
       {
         "index": 287,
-        "pathIndex": 1465
+        "pathIndex": 634
       },
       {
         "index": 294,
-        "pathIndex": 1470
+        "pathIndex": 637
       },
       {
         "index": 295,
-        "pathIndex": 1475
+        "pathIndex": 640
       },
       {
         "index": 296,
-        "pathIndex": 1480
+        "pathIndex": 643
       },
       {
         "index": 297,
-        "pathIndex": 1485
+        "pathIndex": 646
       },
       {
         "index": 298,
-        "pathIndex": 1490
+        "pathIndex": 649
       },
       {
         "index": 299,
-        "pathIndex": 1495
+        "pathIndex": 652
       },
       {
         "index": 300,
-        "pathIndex": 1500
+        "pathIndex": 654
       },
       {
         "index": 307,
-        "pathIndex": 1505
+        "pathIndex": 656
       },
       {
         "index": 306,
-        "pathIndex": 1510
+        "pathIndex": 658
       },
       {
         "index": 305,
-        "pathIndex": 1515
+        "pathIndex": 660
       },
       {
         "index": 304,
-        "pathIndex": 1520
+        "pathIndex": 662
       },
       {
         "index": 303,
-        "pathIndex": 1525
+        "pathIndex": 664
       },
       {
         "index": 302,
-        "pathIndex": 1530
+        "pathIndex": 666
       },
       {
         "index": 301,
-        "pathIndex": 1535
+        "pathIndex": 668
       },
       {
         "index": 308,
-        "pathIndex": 1540
+        "pathIndex": 670
       },
       {
         "index": 309,
-        "pathIndex": 1545
+        "pathIndex": 672
       },
       {
         "index": 310,
-        "pathIndex": 1550
+        "pathIndex": 674
       },
       {
         "index": 311,
-        "pathIndex": 1555
+        "pathIndex": 676
       },
       {
         "index": 312,
-        "pathIndex": 1560
+        "pathIndex": 678
       },
       {
         "index": 313,
-        "pathIndex": 1565
+        "pathIndex": 680
       },
       {
         "index": 314,
-        "pathIndex": 1570
+        "pathIndex": 682
       },
       {
         "index": 321,
-        "pathIndex": 1575
+        "pathIndex": 684
       },
       {
         "index": 320,
-        "pathIndex": 1580
+        "pathIndex": 686
       },
       {
         "index": 319,
-        "pathIndex": 1585
+        "pathIndex": 688
       },
       {
         "index": 318,
-        "pathIndex": 1590
+        "pathIndex": 690
       },
       {
         "index": 317,
-        "pathIndex": 1595
+        "pathIndex": 693
       },
       {
         "index": 316,
-        "pathIndex": 1600
+        "pathIndex": 695
       },
       {
         "index": 315,
-        "pathIndex": 1605
+        "pathIndex": 698
       },
       {
         "index": 322,
-        "pathIndex": 1610
+        "pathIndex": 700
       },
       {
         "index": 323,
-        "pathIndex": 1615
+        "pathIndex": 702
       },
       {
         "index": 324,
-        "pathIndex": 1620
+        "pathIndex": 704
       },
       {
         "index": 325,
-        "pathIndex": 1625
+        "pathIndex": 706
       },
       {
         "index": 326,
-        "pathIndex": 1630
+        "pathIndex": 708
       },
       {
         "index": 327,
-        "pathIndex": 1635
+        "pathIndex": 710
       },
       {
         "index": 328,
-        "pathIndex": 1640
+        "pathIndex": 712
       },
       {
         "index": 335,
-        "pathIndex": 1645
+        "pathIndex": 714
       },
       {
         "index": 334,
-        "pathIndex": 1650
+        "pathIndex": 716
       },
       {
         "index": 333,
-        "pathIndex": 1655
+        "pathIndex": 718
       },
       {
         "index": 332,
-        "pathIndex": 1660
+        "pathIndex": 720
       },
       {
         "index": 331,
-        "pathIndex": 1665
+        "pathIndex": 722
       },
       {
         "index": 330,
-        "pathIndex": 1670
+        "pathIndex": 724
       },
       {
         "index": 329,
-        "pathIndex": 1675
+        "pathIndex": 726
       },
       {
         "index": 336,
-        "pathIndex": 1680
+        "pathIndex": 728
       },
       {
         "index": 337,
-        "pathIndex": 1685
+        "pathIndex": 730
       },
       {
         "index": 338,
-        "pathIndex": 1690
+        "pathIndex": 732
       },
       {
         "index": 339,
-        "pathIndex": 1695
+        "pathIndex": 734
       },
       {
         "index": 340,
-        "pathIndex": 1700
+        "pathIndex": 736
       },
       {
         "index": 341,
-        "pathIndex": 1705
+        "pathIndex": 738
       },
       {
         "index": 342,
-        "pathIndex": 1710
+        "pathIndex": 740
       },
       {
         "index": 349,
-        "pathIndex": 1715
+        "pathIndex": 742
       },
       {
         "index": 348,
-        "pathIndex": 1720
+        "pathIndex": 744
       },
       {
         "index": 347,
-        "pathIndex": 1725
+        "pathIndex": 746
       },
       {
         "index": 346,
-        "pathIndex": 1730
+        "pathIndex": 748
       },
       {
         "index": 345,
-        "pathIndex": 1735
+        "pathIndex": 750
       },
       {
         "index": 344,
-        "pathIndex": 1740
+        "pathIndex": 752
       },
       {
         "index": 343,
-        "pathIndex": 1745
+        "pathIndex": 754
       },
       {
         "index": 350,
-        "pathIndex": 1750
+        "pathIndex": 756
       },
       {
         "index": 351,
-        "pathIndex": 1755
+        "pathIndex": 758
       },
       {
         "index": 352,
-        "pathIndex": 1760
+        "pathIndex": 761
       },
       {
         "index": 353,
-        "pathIndex": 1765
+        "pathIndex": 764
       },
       {
         "index": 354,
-        "pathIndex": 1770
+        "pathIndex": 767
       },
       {
         "index": 355,
-        "pathIndex": 1775
+        "pathIndex": 769
       },
       {
         "index": 356,
-        "pathIndex": 1780
+        "pathIndex": 771
       },
       {
         "index": 363,
-        "pathIndex": 1785
+        "pathIndex": 773
       },
       {
         "index": 362,
-        "pathIndex": 1790
+        "pathIndex": 775
       },
       {
         "index": 361,
-        "pathIndex": 1795
+        "pathIndex": 777
       },
       {
         "index": 360,
-        "pathIndex": 1800
+        "pathIndex": 779
       },
       {
         "index": 359,
-        "pathIndex": 1805
+        "pathIndex": 781
       },
       {
         "index": 358,
-        "pathIndex": 1810
+        "pathIndex": 783
       },
       {
         "index": 357,
-        "pathIndex": 1815
+        "pathIndex": 785
       },
       {
         "index": 364,
-        "pathIndex": 1820
+        "pathIndex": 787
       },
       {
         "index": 365,
-        "pathIndex": 1825
+        "pathIndex": 789
       },
       {
         "index": 366,
-        "pathIndex": 1830
+        "pathIndex": 792
       },
       {
         "index": 367,
-        "pathIndex": 1835
+        "pathIndex": 795
       },
       {
         "index": 368,
-        "pathIndex": 1840
+        "pathIndex": 798
       },
       {
         "index": 369,
-        "pathIndex": 1845
+        "pathIndex": 800
       },
       {
         "index": 370,
-        "pathIndex": 1850
+        "pathIndex": 802
       }
     ],
     "worldPath": [
@@ -4418,23 +4418,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         0,
-        0.256,
-        0.739
-      ],
-      [
-        0,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        0,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        0,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         0,
@@ -4443,23 +4428,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         0,
-        1.536,
-        0.739
-      ],
-      [
-        0,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        0,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        0,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         0,
@@ -4468,23 +4438,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         0,
-        2.816,
-        0.739
-      ],
-      [
-        0,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        0,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        0,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         0,
@@ -4493,23 +4448,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         0,
-        4.096,
-        0.739
-      ],
-      [
-        0,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        0,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        0,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         0,
@@ -4518,23 +4458,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         0,
-        5.376,
-        0.739
-      ],
-      [
-        0,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        0,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        0,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         0,
@@ -4543,23 +4468,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         0,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        0,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        0,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        0,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         0,
@@ -4567,24 +4477,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        0.22400000000000003,
+        0.56,
         7.68,
-        0.739
-      ],
-      [
-        0.44800000000000006,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        0.672,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        0.8960000000000001,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         1.12,
@@ -4593,23 +4488,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         1.12,
-        7.4239999999999995,
-        0.739
-      ],
-      [
-        1.12,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        6.656000000000001,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         1.12,
@@ -4618,23 +4498,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         1.12,
-        6.144,
-        0.739
-      ],
-      [
-        1.12,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        5.376,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         1.12,
@@ -4643,23 +4508,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         1.12,
-        4.864,
-        0.739
-      ],
-      [
-        1.12,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        4.096,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         1.12,
@@ -4668,23 +4518,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         1.12,
-        3.584,
-        0.739
-      ],
-      [
-        1.12,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        2.816,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         1.12,
@@ -4693,23 +4528,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         1.12,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        1.12,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         1.12,
@@ -4718,23 +4538,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         1.12,
-        1.024,
-        0.739
-      ],
-      [
-        1.12,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         1.12,
@@ -4742,24 +4547,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        1.344,
+        1.6800000000000002,
         0,
-        0.739
-      ],
-      [
-        1.568,
-        0,
-        0.7709999999999999
-      ],
-      [
-        1.7920000000000003,
-        0,
-        0.7709999999999999
-      ],
-      [
-        2.016,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         2.24,
@@ -4768,23 +4558,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        0.256,
-        0.739
-      ],
-      [
-        2.24,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -4793,23 +4568,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        1.536,
-        0.739
-      ],
-      [
-        2.24,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -4818,23 +4578,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        2.816,
-        0.739
-      ],
-      [
-        2.24,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -4843,23 +4588,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        4.096,
-        0.739
-      ],
-      [
-        2.24,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -4868,23 +4598,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        5.376,
-        0.739
-      ],
-      [
-        2.24,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -4893,23 +4608,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        2.24,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -4917,24 +4617,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        2.4640000000000004,
+        2.8000000000000003,
         7.68,
-        0.739
-      ],
-      [
-        2.688,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        2.9120000000000004,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        3.136,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -4943,23 +4628,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        7.4239999999999995,
-        0.739
-      ],
-      [
-        3.3600000000000003,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        6.656000000000001,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -4968,23 +4638,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        6.144,
-        0.739
-      ],
-      [
-        3.3600000000000003,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        5.376,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -4993,23 +4648,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        4.864,
-        0.739
-      ],
-      [
-        3.3600000000000003,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        4.096,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -5018,23 +4658,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        3.584,
-        0.739
-      ],
-      [
-        3.3600000000000003,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        2.816,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -5043,23 +4668,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        3.3600000000000003,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -5068,23 +4678,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        1.024,
-        0.739
-      ],
-      [
-        3.3600000000000003,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -5092,24 +4687,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        3.5840000000000005,
+        3.9200000000000004,
         0,
-        0.739
-      ],
-      [
-        3.8080000000000003,
-        0,
-        0.7709999999999999
-      ],
-      [
-        4.032,
-        0,
-        0.7709999999999999
-      ],
-      [
-        4.256,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         4.48,
@@ -5118,23 +4698,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        0.256,
-        0.739
-      ],
-      [
-        4.48,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         4.48,
@@ -5143,23 +4708,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        1.536,
-        0.739
-      ],
-      [
-        4.48,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         4.48,
@@ -5168,23 +4718,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        2.816,
-        0.739
-      ],
-      [
-        4.48,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         4.48,
@@ -5193,23 +4728,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        4.096,
-        0.739
-      ],
-      [
         4.48,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        4.864,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         4.48,
@@ -5218,23 +4738,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        5.376,
-        0.739
-      ],
-      [
-        4.48,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         4.48,
@@ -5243,23 +4748,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        4.48,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         4.48,
@@ -5267,24 +4757,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        4.704000000000001,
+        5.040000000000001,
         7.68,
-        0.739
-      ],
-      [
-        4.928000000000001,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        5.152,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        5.376,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -5293,23 +4768,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        7.4239999999999995,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        6.656000000000001,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -5318,23 +4778,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        6.144,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        5.376,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -5343,23 +4788,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        4.864,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        4.096,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -5368,23 +4798,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        3.584,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        2.816,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -5393,23 +4808,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -5418,23 +4818,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        1.024,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -5442,24 +4827,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        5.824000000000001,
+        6.16,
         0,
-        0.739
-      ],
-      [
-        6.048000000000001,
-        0,
-        0.7709999999999999
-      ],
-      [
-        6.272,
-        0,
-        0.7709999999999999
-      ],
-      [
-        6.496,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -5468,23 +4838,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        0.256,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -5493,23 +4848,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        1.536,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -5518,23 +4858,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        2.816,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -5543,23 +4868,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        4.096,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -5568,23 +4878,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        5.376,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -5593,23 +4888,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -5617,24 +4897,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        6.944000000000001,
+        7.280000000000001,
         7.68,
-        0.739
-      ],
-      [
-        7.168000000000001,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        7.392,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        7.6160000000000005,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -5643,23 +4908,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        7.4239999999999995,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        6.656000000000001,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -5668,23 +4918,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        6.144,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        5.376,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -5693,23 +4928,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        4.864,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        4.096,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -5718,23 +4938,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        3.584,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        2.816,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -5743,23 +4948,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -5768,23 +4958,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        1.024,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -5792,24 +4967,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        8.064,
+        8.4,
         0,
-        0.739
-      ],
-      [
-        8.288,
-        0,
-        0.7709999999999999
-      ],
-      [
-        8.512,
-        0,
-        0.7709999999999999
-      ],
-      [
-        8.736,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         8.96,
@@ -5818,23 +4978,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        0.256,
-        0.739
-      ],
-      [
-        8.96,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         8.96,
@@ -5843,23 +4988,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        1.536,
-        0.739
-      ],
-      [
-        8.96,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         8.96,
@@ -5868,23 +4998,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        2.816,
-        0.739
-      ],
-      [
-        8.96,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         8.96,
@@ -5893,23 +5008,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        4.096,
-        0.739
-      ],
-      [
-        8.96,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         8.96,
@@ -5918,23 +5018,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        5.376,
-        0.739
-      ],
-      [
-        8.96,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         8.96,
@@ -5943,23 +5028,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        8.96,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         8.96,
@@ -5967,24 +5037,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        9.184000000000001,
+        9.520000000000001,
         7.68,
-        0.739
-      ],
-      [
-        9.408000000000001,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        9.632000000000001,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        9.856000000000002,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -5993,23 +5048,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        7.4239999999999995,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        6.656000000000001,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -6018,23 +5058,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        6.144,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        5.376,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -6043,23 +5068,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        4.864,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        4.096,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -6068,23 +5078,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        3.584,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        2.816,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -6093,23 +5088,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -6118,23 +5098,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        1.024,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -6142,24 +5107,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        10.304000000000002,
+        10.64,
         0,
-        0.739
-      ],
-      [
-        10.528000000000002,
-        0,
-        0.7709999999999999
-      ],
-      [
-        10.752,
-        0,
-        0.7709999999999999
-      ],
-      [
-        10.976,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -6168,23 +5118,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        0.256,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -6193,23 +5128,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        1.536,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -6218,23 +5138,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        2.816,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -6243,23 +5148,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        4.096,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -6268,23 +5158,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        5.376,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -6293,23 +5168,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -6317,24 +5177,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        11.424000000000001,
+        11.760000000000002,
         7.68,
-        0.739
-      ],
-      [
-        11.648000000000001,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        11.872,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        12.096,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         12.32,
@@ -6343,23 +5188,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        7.4239999999999995,
-        0.739
-      ],
-      [
-        12.32,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        6.656000000000001,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         12.32,
@@ -6368,23 +5198,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        6.144,
-        0.739
-      ],
-      [
-        12.32,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        5.376,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         12.32,
@@ -6393,23 +5208,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        4.864,
-        0.739
-      ],
-      [
-        12.32,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        4.096,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         12.32,
@@ -6418,23 +5218,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        3.584,
-        0.739
-      ],
-      [
-        12.32,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        2.816,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         12.32,
@@ -6443,23 +5228,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        12.32,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         12.32,
@@ -6468,23 +5238,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        1.024,
-        0.739
-      ],
-      [
-        12.32,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         12.32,
@@ -6492,24 +5247,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        12.544,
+        12.88,
         0,
-        0.739
-      ],
-      [
-        12.768,
-        0,
-        0.7709999999999999
-      ],
-      [
-        12.992,
-        0,
-        0.7709999999999999
-      ],
-      [
-        13.216000000000001,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         13.440000000000001,
@@ -6518,23 +5258,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        0.256,
-        0.739
-      ],
-      [
-        13.440000000000001,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         13.440000000000001,
@@ -6543,23 +5268,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        1.536,
-        0.739
-      ],
-      [
-        13.440000000000001,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         13.440000000000001,
@@ -6568,23 +5278,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        2.816,
-        0.739
-      ],
-      [
-        13.440000000000001,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         13.440000000000001,
@@ -6593,23 +5288,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        4.096,
-        0.739
-      ],
-      [
-        13.440000000000001,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         13.440000000000001,
@@ -6618,23 +5298,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        5.376,
-        0.739
-      ],
-      [
-        13.440000000000001,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         13.440000000000001,
@@ -6643,23 +5308,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        13.440000000000001,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        13.440000000000001,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         13.440000000000001,
@@ -6667,24 +5317,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        13.664000000000001,
+        14.000000000000002,
         7.68,
-        0.739
-      ],
-      [
-        13.888000000000002,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        14.112000000000002,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        14.336000000000002,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         14.560000000000002,
@@ -6693,23 +5328,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        7.4239999999999995,
-        0.739
-      ],
-      [
-        14.560000000000002,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        14.560000000000002,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        14.560000000000002,
-        6.656000000000001,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         14.560000000000002,
@@ -6718,23 +5338,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        6.144,
-        0.739
-      ],
-      [
-        14.560000000000002,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        14.560000000000002,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        14.560000000000002,
-        5.376,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         14.560000000000002,
@@ -6743,23 +5348,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        4.864,
-        0.7997442812094413
+        5.12,
+        1.3590796270138579
       ],
       [
         14.560000000000002,
-        4.608,
-        0.976596028708878
-      ],
-      [
-        14.560000000000002,
-        4.352,
-        1.14948359830498
-      ],
-      [
-        14.560000000000002,
-        4.096,
-        1.2623353458044166
+        4.48,
+        1.3590796270138579
       ],
       [
         14.560000000000002,
@@ -6768,23 +5363,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        3.584,
-        1.2623353458044166
+        3.2,
+        1.3590796270138579
       ],
       [
         14.560000000000002,
-        3.328,
-        1.1494835983049798
-      ],
-      [
-        14.560000000000002,
-        3.072,
-        0.976596028708878
-      ],
-      [
-        14.560000000000002,
-        2.816,
-        0.7997442812094411
+        2.56,
+        1.3590796270138579
       ],
       [
         14.560000000000002,
@@ -6793,23 +5378,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        14.560000000000002,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        14.560000000000002,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        14.560000000000002,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         14.560000000000002,
@@ -6818,23 +5388,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        1.024,
-        0.739
-      ],
-      [
-        14.560000000000002,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        14.560000000000002,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        14.560000000000002,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         14.560000000000002,
@@ -6842,24 +5397,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        14.784000000000002,
+        15.120000000000001,
         0,
-        0.739
-      ],
-      [
-        15.008000000000003,
-        0,
-        0.7709999999999999
-      ],
-      [
-        15.232000000000001,
-        0,
-        0.7709999999999999
-      ],
-      [
-        15.456000000000001,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         15.680000000000001,
@@ -6868,23 +5408,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        0.256,
-        0.739
-      ],
-      [
-        15.680000000000001,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         15.680000000000001,
@@ -6893,23 +5418,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        1.536,
-        0.739
-      ],
-      [
-        15.680000000000001,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         15.680000000000001,
@@ -6918,23 +5428,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        2.816,
-        0.739
-      ],
-      [
-        15.680000000000001,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         15.680000000000001,
@@ -6943,23 +5438,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        4.096,
-        0.739
-      ],
-      [
-        15.680000000000001,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         15.680000000000001,
@@ -6968,23 +5448,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        5.376,
-        0.739
-      ],
-      [
-        15.680000000000001,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         15.680000000000001,
@@ -6993,23 +5458,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        15.680000000000001,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        15.680000000000001,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         15.680000000000001,
@@ -7017,24 +5467,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        15.904000000000002,
+        16.240000000000002,
         7.68,
-        0.739
-      ],
-      [
-        16.128,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        16.352,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        16.576,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         16.8,
@@ -7043,23 +5478,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        7.4239999999999995,
-        0.7997442812094413
+        7.68,
+        1.3590796270138579
       ],
       [
         16.8,
-        7.168,
-        0.976596028708878
-      ],
-      [
-        16.8,
-        6.912,
-        1.14948359830498
-      ],
-      [
-        16.8,
-        6.656000000000001,
-        1.2623353458044166
+        7.04,
+        1.3590796270138579
       ],
       [
         16.8,
@@ -7068,23 +5493,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        6.144,
-        1.383823908223299
+        6.4,
+        1.9431592540277158
       ],
       [
         16.8,
-        5.888,
-        1.560675655722736
-      ],
-      [
-        16.8,
-        5.632000000000001,
-        1.7335632253188378
-      ],
-      [
-        16.8,
-        5.376,
-        1.8464149728182746
+        5.76,
+        1.9431592540277158
       ],
       [
         16.8,
@@ -7093,23 +5508,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        4.864,
-        1.7856706916088334
+        4.48,
+        1.9431592540277158
       ],
       [
         16.8,
-        4.608,
-        1.5279671966099597
-      ],
-      [
-        16.8,
-        4.352,
-        1.182192057417756
-      ],
-      [
-        16.8,
-        4.096,
-        0.8604885624188823
+        3.84,
+        1.9431592540277158
       ],
       [
         16.8,
@@ -7118,23 +5523,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        3.584,
-        0.739
-      ],
-      [
-        16.8,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        2.816,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         16.8,
@@ -7143,23 +5533,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        16.8,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         16.8,
@@ -7168,23 +5543,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        1.024,
-        0.739
-      ],
-      [
-        16.8,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         16.8,
@@ -7192,24 +5552,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        17.024,
+        17.36,
         0,
-        0.739
-      ],
-      [
-        17.248,
-        0,
-        0.7709999999999999
-      ],
-      [
-        17.472,
-        0,
-        0.7709999999999999
-      ],
-      [
-        17.696,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         17.92,
@@ -7218,23 +5563,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        0.256,
-        0.739
-      ],
-      [
-        17.92,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -7243,23 +5573,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        1.536,
-        0.739
-      ],
-      [
-        17.92,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -7268,23 +5583,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        2.816,
-        0.739
-      ],
-      [
-        17.92,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -7293,23 +5593,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        4.096,
-        0.739
-      ],
-      [
-        17.92,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -7318,23 +5603,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        5.376,
-        0.739
-      ],
-      [
-        17.92,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -7343,23 +5613,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        17.92,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -7367,24 +5622,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        18.144000000000002,
+        18.480000000000004,
         7.68,
-        0.739
-      ],
-      [
-        18.368000000000002,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        18.592000000000002,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        18.816000000000003,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -7393,23 +5633,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        7.4239999999999995,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        6.656000000000001,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -7418,23 +5643,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        6.144,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        5.376,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -7443,23 +5653,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        4.864,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        4.096,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -7468,23 +5663,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        3.584,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        2.816,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -7493,23 +5673,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -7518,23 +5683,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        1.024,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -7542,24 +5692,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        19.264000000000003,
+        19.6,
         0,
-        0.739
-      ],
-      [
-        19.488000000000003,
-        0,
-        0.7709999999999999
-      ],
-      [
-        19.712000000000003,
-        0,
-        0.7709999999999999
-      ],
-      [
-        19.936000000000003,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -7568,23 +5703,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        0.256,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -7593,23 +5713,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        1.536,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -7618,23 +5723,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        2.816,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -7643,23 +5733,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        4.096,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -7668,23 +5743,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        5.376,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -7693,23 +5753,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -7717,24 +5762,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        20.384000000000004,
+        20.720000000000002,
         7.68,
-        0.739
-      ],
-      [
-        20.608000000000004,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        20.832,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        21.056,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         21.28,
@@ -7743,23 +5773,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        7.4239999999999995,
-        0.739
-      ],
-      [
-        21.28,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        6.656000000000001,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -7768,23 +5783,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        6.144,
-        0.739
-      ],
-      [
-        21.28,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        5.376,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -7793,23 +5793,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        4.864,
-        0.739
-      ],
-      [
-        21.28,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        4.096,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -7818,23 +5803,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        3.584,
-        0.739
-      ],
-      [
-        21.28,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        2.816,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -7843,23 +5813,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        21.28,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -7868,23 +5823,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        1.024,
-        0.739
-      ],
-      [
-        21.28,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -7892,24 +5832,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        21.504,
+        21.840000000000003,
         0,
-        0.739
-      ],
-      [
-        21.728,
-        0,
-        0.7709999999999999
-      ],
-      [
-        21.952,
-        0,
-        0.7709999999999999
-      ],
-      [
-        22.176000000000002,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -7918,23 +5843,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        0.256,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -7943,23 +5853,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        1.536,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -7968,23 +5863,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        2.816,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -7993,23 +5873,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        4.096,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -8018,23 +5883,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        5.376,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -8043,23 +5893,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -8067,24 +5902,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        22.624000000000002,
+        22.96,
         7.68,
-        0.739
-      ],
-      [
-        22.848000000000003,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        23.072000000000003,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        23.296000000000003,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -8093,23 +5913,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        7.4239999999999995,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        6.656000000000001,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -8118,23 +5923,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        6.144,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        5.376,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -8143,23 +5933,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        4.864,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        4.096,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -8168,23 +5943,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        3.584,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        2.816,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -8193,23 +5953,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -8218,23 +5963,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        1.024,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -8242,24 +5972,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        23.744000000000003,
+        24.080000000000002,
         0,
-        0.739
-      ],
-      [
-        23.968000000000004,
-        0,
-        0.7709999999999999
-      ],
-      [
-        24.192,
-        0,
-        0.7709999999999999
-      ],
-      [
-        24.416,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         24.64,
@@ -8268,23 +5983,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        0.256,
-        0.739
-      ],
-      [
-        24.64,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         24.64,
@@ -8293,23 +5993,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        1.536,
-        0.739
-      ],
-      [
-        24.64,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         24.64,
@@ -8318,23 +6003,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        2.816,
-        0.739
-      ],
-      [
-        24.64,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         24.64,
@@ -8343,23 +6013,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        4.096,
-        0.739
-      ],
-      [
-        24.64,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         24.64,
@@ -8368,23 +6023,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        5.376,
-        0.739
-      ],
-      [
-        24.64,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         24.64,
@@ -8393,23 +6033,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        6.656000000000001,
-        0.7773253743743481
+        6.4,
+        1.1435132151379621
       ],
       [
         24.64,
-        6.912,
-        0.9007166517285627
-      ],
-      [
-        24.64,
-        7.168,
-        1.0097965634093993
-      ],
-      [
-        24.64,
-        7.4239999999999995,
-        1.069187840763614
+        7.04,
+        1.1435132151379621
       ],
       [
         24.64,
@@ -8417,24 +6047,14 @@ window.XALZEROPH_LIVE = Object.freeze({
         1.043513215137962
       ],
       [
-        24.864,
+        24.64,
         7.68,
-        1.2151061435274886
+        2.178060603498793
       ],
       [
-        25.088,
+        25.200000000000003,
         7.68,
-        1.5036738958409748
-      ],
-      [
-        25.312,
-        7.68,
-        1.8098999227957806
-      ],
-      [
-        25.536,
-        7.68,
-        2.0344676751092665
+        2.178060603498793
       ],
       [
         25.76,
@@ -8443,23 +6063,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        7.4239999999999995,
-        2.0952119563187077
+        7.04,
+        2.178060603498793
       ],
       [
         25.76,
-        7.168,
-        2.0154959515046587
-      ],
-      [
-        25.76,
-        6.912,
-        1.8821574941459545
-      ],
-      [
-        25.76,
-        6.656000000000001,
-        1.738441489331905
+        6.4,
+        2.178060603498793
       ],
       [
         25.76,
@@ -8468,23 +6078,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        6.144,
-        1.6308485609423788
+        5.76,
+        1.7275928421518199
       ],
       [
         25.76,
-        5.888,
-        1.5179968134429418
-      ],
-      [
-        25.76,
-        5.632000000000001,
-        1.34510924384684
-      ],
-      [
-        25.76,
-        5.376,
-        1.1682574963474033
+        5.12,
+        1.7275928421518199
       ],
       [
         25.76,
@@ -8493,23 +6093,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        4.864,
-        1.069187840763614
+        4.48,
+        1.1435132151379621
       ],
       [
         25.76,
-        4.608,
-        1.0097965634093993
-      ],
-      [
-        25.76,
-        4.352,
-        0.9007166517285626
-      ],
-      [
-        25.76,
-        4.096,
-        0.777325374374348
+        3.84,
+        1.1435132151379621
       ],
       [
         25.76,
@@ -8518,23 +6108,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        3.584,
-        0.8956535436321558
+        3.84,
+        2.2812840733861126
       ],
       [
         25.76,
-        3.328,
-        1.3012119938319118
-      ],
-      [
-        25.76,
-        3.072,
-        1.7470720795542012
-      ],
-      [
-        25.76,
-        2.816,
-        2.088630529753957
+        3.2,
+        2.2812840733861126
       ],
       [
         25.76,
@@ -8543,23 +6123,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        2.3040000000000003,
-        2.2911955485108626
+        2.56,
+        2.722740564970246
       ],
       [
         25.76,
-        2.048,
-        2.4326767584237277
-      ],
-      [
-        25.76,
-        1.792,
-        2.563347879932631
-      ],
-      [
-        25.76,
-        1.536,
-        2.6408290898454965
+        1.92,
+        2.722740564970246
       ],
       [
         25.76,
@@ -8568,23 +6138,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        1.024,
-        2.5731643097202155
+        0.64,
+        2.722740564970246
       ],
       [
         25.76,
-        0.768,
-        2.3343286241239882
-      ],
-      [
-        25.76,
-        0.512,
-        2.0110731284123626
-      ],
-      [
-        25.76,
-        0.256,
-        1.7082374428161358
+        0,
+        2.722740564970246
       ],
       [
         25.76,
@@ -8592,24 +6152,14 @@ window.XALZEROPH_LIVE = Object.freeze({
         1.5306611875661051
       ],
       [
-        25.984,
+        26.32,
         0,
-        1.5056724240592303
+        1.6306611875661052
       ],
       [
-        26.208000000000002,
+        26.880000000000003,
         0,
-        1.3254684495428362
-      ],
-      [
-        26.432000000000002,
-        0,
-        1.072192738023269
-      ],
-      [
-        26.656000000000002,
-        0,
-        0.8279887635068748
+        1.6306611875661052
       ],
       [
         26.880000000000003,
@@ -8618,23 +6168,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        0.256,
-        0.8663141378812231
+        0,
+        1.9991744027040674
       ],
       [
         26.880000000000003,
-        0.512,
-        1.2019093897518318
-      ],
-      [
-        26.880000000000003,
-        0.768,
-        1.5642650129522357
-      ],
-      [
-        26.880000000000003,
-        1.024,
-        1.8358602648228444
+        0.64,
+        1.9991744027040674
       ],
       [
         26.880000000000003,
@@ -8643,23 +6183,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        1.536,
-        1.8358602648228444
+        1.92,
+        1.9991744027040674
       ],
       [
         26.880000000000003,
-        1.792,
-        1.5642650129522355
-      ],
-      [
-        26.880000000000003,
-        2.048,
-        1.2019093897518318
-      ],
-      [
-        26.880000000000003,
-        2.3040000000000003,
-        0.8663141378812228
+        2.56,
+        1.9991744027040674
       ],
       [
         26.880000000000003,
@@ -8668,23 +6198,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        2.816,
-        0.739
-      ],
-      [
-        26.880000000000003,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         26.880000000000003,
@@ -8693,23 +6208,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        4.096,
-        0.8156507487486963
+        3.84,
+        1.5120264302759243
       ],
       [
         26.880000000000003,
-        4.352,
-        1.0304333034571254
-      ],
-      [
-        26.880000000000003,
-        4.608,
-        1.248593126818799
-      ],
-      [
-        26.880000000000003,
-        4.864,
-        1.3993756815272282
+        4.48,
+        1.5120264302759243
       ],
       [
         26.880000000000003,
@@ -8718,23 +6223,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        5.376,
-        1.5143518046502724
+        5.12,
+        1.8805396454138865
       ],
       [
         26.880000000000003,
-        5.632000000000001,
-        1.6377430820044871
-      ],
-      [
-        26.880000000000003,
-        5.888,
-        1.746822993685324
-      ],
-      [
-        26.880000000000003,
-        6.144,
-        1.8062142710395384
+        5.76,
+        1.8805396454138865
       ],
       [
         26.880000000000003,
@@ -8743,23 +6238,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        6.656000000000001,
-        1.7295635222908423
+        7.04,
+        1.8805396454138865
       ],
       [
         26.880000000000003,
-        6.912,
-        1.4873896902281984
-      ],
-      [
-        26.880000000000003,
-        7.168,
-        1.160149955185688
-      ],
-      [
-        26.880000000000003,
-        7.4239999999999995,
-        0.853976123123044
+        7.68,
+        1.8805396454138865
       ],
       [
         26.880000000000003,
@@ -8767,24 +6252,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        27.104000000000003,
+        27.440000000000005,
         7.68,
-        0.739
-      ],
-      [
-        27.328000000000003,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        27.552000000000003,
-        7.68,
-        0.7709999999999999
-      ],
-      [
-        27.776000000000003,
-        7.68,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -8793,23 +6263,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        7.4239999999999995,
-        0.739
-      ],
-      [
-        28.000000000000004,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        6.656000000000001,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -8818,23 +6273,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        6.144,
-        0.739
-      ],
-      [
-        28.000000000000004,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        5.376,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -8843,23 +6283,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        4.864,
-        0.739
-      ],
-      [
-        28.000000000000004,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        4.096,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -8868,23 +6293,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        3.584,
-        0.739
-      ],
-      [
-        28.000000000000004,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        2.816,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -8893,23 +6303,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        2.3040000000000003,
-        0.739
-      ],
-      [
-        28.000000000000004,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        1.536,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -8918,23 +6313,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        1.024,
-        0.739
-      ],
-      [
-        28.000000000000004,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        0.256,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -8942,24 +6322,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        28.224000000000004,
+        28.560000000000002,
         0,
-        0.739
-      ],
-      [
-        28.448000000000004,
-        0,
-        0.7709999999999999
-      ],
-      [
-        28.672000000000004,
-        0,
-        0.7709999999999999
-      ],
-      [
-        28.896000000000004,
-        0,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -8968,23 +6333,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        0.256,
-        0.739
-      ],
-      [
-        29.120000000000005,
-        0.512,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        0.768,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        1.024,
-        0.7389999999999999
+        0.64,
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -8993,23 +6343,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        1.536,
-        0.739
-      ],
-      [
-        29.120000000000005,
-        1.792,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        2.048,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        2.3040000000000003,
-        0.7389999999999999
+        1.92,
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -9018,23 +6353,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        2.816,
-        0.739
-      ],
-      [
-        29.120000000000005,
-        3.072,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        3.328,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        3.5839999999999996,
-        0.7389999999999999
+        3.2,
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -9043,23 +6363,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        4.096,
-        0.739
-      ],
-      [
-        29.120000000000005,
-        4.352,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        4.608,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        4.864,
-        0.7389999999999999
+        4.48,
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -9068,23 +6373,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        5.376,
-        0.739
-      ],
-      [
-        29.120000000000005,
-        5.632000000000001,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        5.888,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        6.144,
-        0.7389999999999999
+        5.76,
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -9093,23 +6383,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        6.656000000000001,
-        0.739
-      ],
-      [
-        29.120000000000005,
-        6.912,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        7.168,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        7.4239999999999995,
-        0.7389999999999999
+        7.04,
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -9118,23 +6393,18 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        9.972,
-        2.6694769166860524
+        7.68,
+        4.1
       ],
       [
         29.120000000000005,
-        12.264,
-        3.738943965196119
+        13.41,
+        4.1
       ],
       [
         29.120000000000005,
-        14.556000000000001,
-        3.848023876876955
-      ],
-      [
-        29.120000000000005,
-        16.848,
-        2.961339383075318
+        19.14,
+        4.1
       ],
       [
         29.120000000000005,
@@ -9143,23 +6413,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        18.884,
-        1.069187840763614
+        18.5,
+        1.1435132151379621
       ],
       [
         29.120000000000005,
-        18.628,
-        1.0097965634093993
-      ],
-      [
-        29.120000000000005,
-        18.372,
-        0.9007166517285626
-      ],
-      [
-        29.120000000000005,
-        18.116,
-        0.777325374374348
+        17.86,
+        1.1435132151379621
       ],
       [
         29.120000000000005,
@@ -9168,23 +6428,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        17.604,
-        0.739
-      ],
-      [
-        29.120000000000005,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        16.836000000000002,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -9193,23 +6438,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        16.324,
-        0.739
-      ],
-      [
-        29.120000000000005,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        15.556000000000001,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -9218,23 +6448,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        15.044,
-        0.739
-      ],
-      [
-        29.120000000000005,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        14.276000000000002,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -9243,23 +6458,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        13.764000000000001,
-        0.739
-      ],
-      [
-        29.120000000000005,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        12.996,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -9268,23 +6468,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        12.484,
-        0.739
-      ],
-      [
-        29.120000000000005,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        29.120000000000005,
-        11.716000000000001,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -9292,24 +6477,14 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        28.896000000000004,
+        29.120000000000005,
         11.46,
-        0.7773253743743481
+        1.1435132151379621
       ],
       [
-        28.672000000000004,
+        28.560000000000002,
         11.46,
-        0.9007166517285627
-      ],
-      [
-        28.448000000000004,
-        11.46,
-        1.0097965634093993
-      ],
-      [
-        28.224000000000004,
-        11.46,
-        1.069187840763614
+        1.1435132151379621
       ],
       [
         28.000000000000004,
@@ -9318,23 +6493,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        11.716000000000001,
-        1.069187840763614
+        12.100000000000001,
+        1.1435132151379621
       ],
       [
         28.000000000000004,
-        11.972000000000001,
-        1.0097965634093993
-      ],
-      [
-        28.000000000000004,
-        12.228,
-        0.9007166517285626
-      ],
-      [
-        28.000000000000004,
-        12.484,
-        0.777325374374348
+        12.74,
+        1.1435132151379621
       ],
       [
         28.000000000000004,
@@ -9343,23 +6508,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        12.996,
-        0.739
-      ],
-      [
-        28.000000000000004,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        13.764000000000001,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -9368,23 +6518,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        14.276000000000002,
-        0.7773253743743481
+        14.020000000000001,
+        1.1435132151379621
       ],
       [
         28.000000000000004,
-        14.532000000000002,
-        0.9007166517285627
-      ],
-      [
-        28.000000000000004,
-        14.788,
-        1.0097965634093993
-      ],
-      [
-        28.000000000000004,
-        15.044,
-        1.069187840763614
+        14.66,
+        1.1435132151379621
       ],
       [
         28.000000000000004,
@@ -9393,23 +6533,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        15.556000000000001,
-        1.069187840763614
+        15.940000000000001,
+        1.1435132151379621
       ],
       [
         28.000000000000004,
-        15.812000000000001,
-        1.0097965634093993
-      ],
-      [
-        28.000000000000004,
-        16.068,
-        0.9007166517285626
-      ],
-      [
-        28.000000000000004,
-        16.324,
-        0.777325374374348
+        16.580000000000002,
+        1.1435132151379621
       ],
       [
         28.000000000000004,
@@ -9418,23 +6548,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        16.836000000000002,
-        0.739
-      ],
-      [
-        28.000000000000004,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        17.604,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -9443,23 +6558,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        18.116,
-        0.739
-      ],
-      [
-        28.000000000000004,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        28.000000000000004,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -9467,24 +6567,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        27.776000000000003,
+        27.440000000000005,
         19.14,
-        0.739
-      ],
-      [
-        27.552000000000003,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        27.328000000000003,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        27.104000000000003,
-        19.14,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         26.880000000000003,
@@ -9493,23 +6578,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        18.884,
-        0.739
-      ],
-      [
-        26.880000000000003,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        18.116,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         26.880000000000003,
@@ -9518,23 +6588,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        17.604,
-        0.739
-      ],
-      [
-        26.880000000000003,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        16.836000000000002,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         26.880000000000003,
@@ -9543,23 +6598,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        16.324,
-        0.739
-      ],
-      [
-        26.880000000000003,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        15.556000000000001,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         26.880000000000003,
@@ -9568,23 +6608,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        15.044,
-        0.739
-      ],
-      [
-        26.880000000000003,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        14.276000000000002,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         26.880000000000003,
@@ -9593,23 +6618,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        13.764000000000001,
-        0.739
-      ],
-      [
-        26.880000000000003,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        12.996,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         26.880000000000003,
@@ -9618,23 +6628,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        12.484,
-        0.739
-      ],
-      [
-        26.880000000000003,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        26.880000000000003,
-        11.716000000000001,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         26.880000000000003,
@@ -9642,24 +6637,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        26.656000000000002,
+        26.32,
         11.46,
-        0.739
-      ],
-      [
-        26.432000000000002,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        26.208000000000002,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        25.984,
-        11.46,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         25.76,
@@ -9668,23 +6648,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        11.716000000000001,
-        0.739
-      ],
-      [
-        25.76,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        12.484,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         25.76,
@@ -9693,23 +6658,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        12.996,
-        0.739
-      ],
-      [
-        25.76,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        13.764000000000001,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         25.76,
@@ -9718,23 +6668,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        14.276000000000002,
-        0.739
-      ],
-      [
-        25.76,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        15.044,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         25.76,
@@ -9743,23 +6678,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        15.556000000000001,
-        0.739
-      ],
-      [
-        25.76,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        16.324,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         25.76,
@@ -9768,23 +6688,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        16.836000000000002,
-        0.739
-      ],
-      [
-        25.76,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        17.604,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         25.76,
@@ -9793,23 +6698,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         25.76,
-        18.116,
-        0.739
-      ],
-      [
-        25.76,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        25.76,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         25.76,
@@ -9817,24 +6707,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        25.536,
+        25.200000000000003,
         19.14,
-        0.739
-      ],
-      [
-        25.312,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        25.088,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        24.864,
-        19.14,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         24.64,
@@ -9843,23 +6718,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        18.884,
-        0.739
-      ],
-      [
-        24.64,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        18.116,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         24.64,
@@ -9868,23 +6728,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        17.604,
-        0.739
-      ],
-      [
-        24.64,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        16.836000000000002,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         24.64,
@@ -9893,23 +6738,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        16.324,
-        0.739
-      ],
-      [
-        24.64,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        15.556000000000001,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         24.64,
@@ -9918,23 +6748,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        15.044,
-        0.739
-      ],
-      [
-        24.64,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        14.276000000000002,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         24.64,
@@ -9943,23 +6758,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        13.764000000000001,
-        0.739
-      ],
-      [
-        24.64,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        12.996,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         24.64,
@@ -9968,23 +6768,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         24.64,
-        12.484,
-        0.739
-      ],
-      [
-        24.64,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        24.64,
-        11.716000000000001,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         24.64,
@@ -9992,24 +6777,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        24.416,
+        24.080000000000002,
         11.46,
-        0.739
-      ],
-      [
-        24.192,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        23.968000000000004,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        23.744000000000003,
-        11.46,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -10018,23 +6788,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        11.716000000000001,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        12.484,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -10043,23 +6798,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        12.996,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        13.764000000000001,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -10068,23 +6808,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        14.276000000000002,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        15.044,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -10093,23 +6818,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        15.556000000000001,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        16.324,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -10118,23 +6828,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        16.836000000000002,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        17.604,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -10143,23 +6838,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         23.520000000000003,
-        18.116,
-        0.739
-      ],
-      [
-        23.520000000000003,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        23.520000000000003,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         23.520000000000003,
@@ -10167,24 +6847,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        23.296000000000003,
+        22.96,
         19.14,
-        0.739
-      ],
-      [
-        23.072000000000003,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        22.848000000000003,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        22.624000000000002,
-        19.14,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -10193,23 +6858,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        18.884,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        18.116,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -10218,23 +6868,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        17.604,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        16.836000000000002,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -10243,23 +6878,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        16.324,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        15.556000000000001,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -10268,23 +6888,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        15.044,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        14.276000000000002,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -10293,23 +6898,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        13.764000000000001,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        12.996,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -10318,23 +6908,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         22.400000000000002,
-        12.484,
-        0.739
-      ],
-      [
-        22.400000000000002,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        22.400000000000002,
-        11.716000000000001,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         22.400000000000002,
@@ -10342,24 +6917,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        22.176000000000002,
+        21.840000000000003,
         11.46,
-        0.739
-      ],
-      [
-        21.952,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        21.728,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        21.504,
-        11.46,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         21.28,
@@ -10368,23 +6928,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        11.716000000000001,
-        0.739
-      ],
-      [
-        21.28,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        12.484,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -10393,23 +6938,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        12.996,
-        0.739
-      ],
-      [
-        21.28,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        13.764000000000001,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -10418,23 +6948,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        14.276000000000002,
-        0.739
-      ],
-      [
-        21.28,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        15.044,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -10443,23 +6958,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        15.556000000000001,
-        0.739
-      ],
-      [
-        21.28,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        16.324,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -10468,23 +6968,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        16.836000000000002,
-        0.739
-      ],
-      [
-        21.28,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        17.604,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -10493,23 +6978,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         21.28,
-        18.116,
-        0.739
-      ],
-      [
-        21.28,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        21.28,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         21.28,
@@ -10517,24 +6987,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        21.056,
+        20.720000000000002,
         19.14,
-        0.739
-      ],
-      [
-        20.832,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        20.608000000000004,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        20.384000000000004,
-        19.14,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -10543,23 +6998,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        18.884,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        18.116,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -10568,23 +7008,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        17.604,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        16.836000000000002,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -10593,23 +7018,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        16.324,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        15.556000000000001,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -10618,23 +7028,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        15.044,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        14.276000000000002,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -10643,23 +7038,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        13.764000000000001,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        12.996,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -10668,23 +7048,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         20.160000000000004,
-        12.484,
-        0.739
-      ],
-      [
-        20.160000000000004,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        20.160000000000004,
-        11.716000000000001,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         20.160000000000004,
@@ -10692,24 +7057,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        19.936000000000003,
+        19.6,
         11.46,
-        0.739
-      ],
-      [
-        19.712000000000003,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        19.488000000000003,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        19.264000000000003,
-        11.46,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -10718,23 +7068,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        11.716000000000001,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        12.484,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -10743,23 +7078,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        12.996,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        13.764000000000001,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -10768,23 +7088,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        14.276000000000002,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        15.044,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -10793,23 +7098,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        15.556000000000001,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        16.324,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -10818,23 +7108,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        16.836000000000002,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        17.604,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -10843,23 +7118,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         19.040000000000003,
-        18.116,
-        0.739
-      ],
-      [
-        19.040000000000003,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        19.040000000000003,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         19.040000000000003,
@@ -10867,24 +7127,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        18.816000000000003,
+        18.480000000000004,
         19.14,
-        0.739
-      ],
-      [
-        18.592000000000002,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        18.368000000000002,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        18.144000000000002,
-        19.14,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         17.92,
@@ -10893,23 +7138,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        18.884,
-        0.739
-      ],
-      [
-        17.92,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        18.116,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -10918,23 +7148,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        17.604,
-        0.739
-      ],
-      [
-        17.92,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        16.836000000000002,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -10943,23 +7158,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        16.324,
-        0.739
-      ],
-      [
-        17.92,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        15.556000000000001,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -10968,23 +7168,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        15.044,
-        0.739
-      ],
-      [
-        17.92,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        14.276000000000002,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -10993,23 +7178,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        13.764000000000001,
-        0.739
-      ],
-      [
-        17.92,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        12.996,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -11018,23 +7188,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         17.92,
-        12.484,
-        0.739
-      ],
-      [
-        17.92,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        17.92,
-        11.716000000000001,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         17.92,
@@ -11042,24 +7197,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        17.696,
+        17.36,
         11.46,
-        0.739
-      ],
-      [
-        17.472,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        17.248,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        17.024,
-        11.46,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         16.8,
@@ -11068,23 +7208,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        11.716000000000001,
-        0.739
-      ],
-      [
-        16.8,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        12.484,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         16.8,
@@ -11093,23 +7218,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        12.996,
-        0.739
-      ],
-      [
-        16.8,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        13.764000000000001,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         16.8,
@@ -11118,23 +7228,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        14.276000000000002,
-        0.739
-      ],
-      [
-        16.8,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        16.8,
-        15.044,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         16.8,
@@ -11143,23 +7238,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        15.556000000000001,
-        0.7773253743743481
+        15.3,
+        1.1435132151379621
       ],
       [
         16.8,
-        15.812000000000001,
-        0.9007166517285627
-      ],
-      [
-        16.8,
-        16.068,
-        1.0097965634093993
-      ],
-      [
-        16.8,
-        16.324,
-        1.069187840763614
+        15.940000000000001,
+        1.1435132151379621
       ],
       [
         16.8,
@@ -11168,23 +7253,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        16.836000000000002,
-        1.1299321219730554
+        16.580000000000002,
+        1.3590796270138579
       ],
       [
         16.8,
-        17.092000000000002,
-        1.2153925921182773
-      ],
-      [
-        16.8,
-        17.348,
-        1.2792002500335427
-      ],
-      [
-        16.8,
-        17.604,
-        1.3006607201787648
+        17.22,
+        1.3590796270138579
       ],
       [
         16.8,
@@ -11193,23 +7268,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        18.116,
-        1.4251387580722354
+        17.86,
+        2.3404174256521046
       ],
       [
         16.8,
-        18.372,
-        1.7005105321345209
-      ],
-      [
-        16.8,
-        18.628,
-        1.9909865205314417
-      ],
-      [
-        16.8,
-        18.884,
-        2.202358294593727
+        18.5,
+        2.3404174256521046
       ],
       [
         16.8,
@@ -11217,24 +7282,14 @@ window.XALZEROPH_LIVE = Object.freeze({
         2.2404174256521046
       ],
       [
-        16.576,
+        16.8,
         19.14,
-        2.3099512229832535
+        2.3936270153746886
       ],
       [
-        16.352,
+        16.240000000000002,
         19.14,
-        2.355147201234454
-      ],
-      [
-        16.128,
-        19.14,
-        2.370897239792339
-      ],
-      [
-        15.904000000000002,
-        19.14,
-        2.3520932180435397
+        2.3936270153746886
       ],
       [
         15.680000000000001,
@@ -11243,23 +7298,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        18.884,
-        2.375473746117453
+        19.14,
+        2.5652301955935783
       ],
       [
         15.680000000000001,
-        18.628,
-        2.450031334811738
-      ],
-      [
-        15.680000000000001,
-        18.372,
-        2.5008258761565294
-      ],
-      [
-        15.680000000000001,
-        18.116,
-        2.511383464850814
+        18.5,
+        2.5652301955935783
       ],
       [
         15.680000000000001,
@@ -11268,23 +7313,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        17.604,
-        2.4196970040005423
+        17.22,
+        2.5652301955935783
       ],
       [
         15.680000000000001,
-        17.348,
-        2.190502470201764
-      ],
-      [
-        15.680000000000001,
-        17.092000000000002,
-        1.8787541556677385
-      ],
-      [
-        15.680000000000001,
-        16.836000000000002,
-        1.5855596218689603
+        16.580000000000002,
+        2.5652301955935783
       ],
       [
         15.680000000000001,
@@ -11293,23 +7328,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        16.324,
-        1.556029225159384
+        16.580000000000002,
+        2.2812840733861126
       ],
       [
         15.680000000000001,
-        16.068,
-        1.7788051206507105
-      ],
-      [
-        15.680000000000001,
-        15.812000000000001,
-        2.0065053830113264
-      ],
-      [
-        15.680000000000001,
-        15.556000000000001,
-        2.165281278502653
+        15.940000000000001,
+        2.2812840733861126
       ],
       [
         15.680000000000001,
@@ -11318,23 +7343,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        15.044,
-        2.312178223231217
+        15.3,
+        2.924497052665963
       ],
       [
         15.680000000000001,
-        14.788,
-        2.5036950420926196
-      ],
-      [
-        15.680000000000001,
-        14.532000000000002,
-        2.6940860839594554
-      ],
-      [
-        15.680000000000001,
-        14.276000000000002,
-        2.8216029028208585
+        14.66,
+        2.924497052665963
       ],
       [
         15.680000000000001,
@@ -11343,23 +7358,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        13.764000000000001,
-        2.921746219859211
+        14.020000000000001,
+        3.244200583370275
       ],
       [
         15.680000000000001,
-        13.508000000000001,
-        3.0330326954738807
-      ],
-      [
-        15.680000000000001,
-        13.252,
-        3.127664940562357
-      ],
-      [
-        15.680000000000001,
-        12.996,
-        3.1749514161770267
+        13.38,
+        3.244200583370275
       ],
       [
         15.680000000000001,
@@ -11368,23 +7373,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
-        12.484,
-        3.1011367674160826
+        12.100000000000001,
+        3.244200583370275
       ],
       [
         15.680000000000001,
-        12.228,
-        2.8778307447560847
-      ],
-      [
-        15.680000000000001,
-        11.972000000000001,
-        2.5731106531941528
-      ],
-      [
-        15.680000000000001,
-        11.716000000000001,
-        2.2858046305341553
+        11.46,
+        3.244200583370275
       ],
       [
         15.680000000000001,
@@ -11392,24 +7387,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         2.114740814579963
       ],
       [
-        15.456000000000001,
+        15.120000000000001,
         11.46,
-        2.1749260726275215
-      ],
-      [
-        15.232000000000001,
-        11.46,
-        2.197829380279391
-      ],
-      [
-        15.008000000000003,
-        11.46,
-        2.186972037799365
-      ],
-      [
-        14.784000000000002,
-        11.46,
-        2.1458753454512345
+        2.214740814579963
       ],
       [
         14.560000000000002,
@@ -11418,23 +7398,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        11.716000000000001,
-        2.2750024925613843
+        11.46,
+        3.4563479983314025
       ],
       [
         14.560000000000002,
-        11.972000000000001,
-        2.624017766479872
-      ],
-      [
-        14.560000000000002,
-        12.228,
-        3.002390835350324
-      ],
-      [
-        14.560000000000002,
-        12.484,
-        3.287406109268811
+        12.100000000000001,
+        3.4563479983314025
       ],
       [
         14.560000000000002,
@@ -11443,23 +7413,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        12.996,
-        3.376394872775686
+        13.38,
+        3.4563479983314025
       ],
       [
         14.560000000000002,
-        13.252,
-        3.303583573373593
-      ],
-      [
-        14.560000000000002,
-        13.508000000000001,
-        3.178486216022708
-      ],
-      [
-        14.560000000000002,
-        13.764000000000001,
-        3.0416749166206154
+        14.020000000000001,
+        3.4563479983314025
       ],
       [
         14.560000000000002,
@@ -11468,23 +7428,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        14.276000000000002,
-        2.98732403951023
+        14.66,
+        3.033721791064899
       ],
       [
         14.560000000000002,
-        14.532000000000002,
-        2.994529401187557
-      ],
-      [
-        14.560000000000002,
-        14.788,
-        2.964935800608883
-      ],
-      [
-        14.560000000000002,
-        15.044,
-        2.9081411622862094
+        15.3,
+        3.033721791064899
       ],
       [
         14.560000000000002,
@@ -11493,23 +7443,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        15.556000000000001,
-        2.833048032808691
+        15.940000000000001,
+        2.9337434107315405
       ],
       [
         14.560000000000002,
-        15.812000000000001,
-        2.7107744393003568
-      ],
-      [
-        14.560000000000002,
-        16.068,
-        2.5266414405968614
-      ],
-      [
-        14.560000000000002,
-        16.324,
-        2.3403678470885274
+        16.580000000000002,
+        2.9337434107315405
       ],
       [
         14.560000000000002,
@@ -11518,23 +7458,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        16.836000000000002,
-        2.1158585323724473
+        17.22,
+        2.3116724691656776
       ],
       [
         14.560000000000002,
-        17.092000000000002,
-        1.7667637600193589
-      ],
-      [
-        14.560000000000002,
-        17.348,
-        1.3119087091463184
-      ],
-      [
-        14.560000000000002,
-        17.604,
-        0.8988139367932302
+        17.86,
+        2.3116724691656776
       ],
       [
         14.560000000000002,
@@ -11543,23 +7473,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        18.116,
-        0.739
-      ],
-      [
-        14.560000000000002,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        14.560000000000002,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        14.560000000000002,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         14.560000000000002,
@@ -11567,24 +7482,14 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        14.336000000000002,
+        14.560000000000002,
         19.14,
-        1.0616173490610494
+        3.8770898948177828
       ],
       [
-        14.112000000000002,
+        14.000000000000002,
         19.14,
-        1.86293564297586
-      ],
-      [
-        13.888000000000002,
-        19.14,
-        2.781154251841923
-      ],
-      [
-        13.664000000000001,
-        19.14,
-        3.5184725457567336
+        3.8770898948177828
       ],
       [
         13.440000000000001,
@@ -11593,23 +7498,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        18.884,
-        3.732518324463567
+        18.5,
+        3.8770898948177828
       ],
       [
         13.440000000000001,
-        18.628,
-        3.5056168874650515
-      ],
-      [
-        13.440000000000001,
-        18.372,
-        3.1966054949184373
-      ],
-      [
-        13.440000000000001,
-        18.116,
-        2.9057040579199223
+        17.86,
+        3.8770898948177828
       ],
       [
         13.440000000000001,
@@ -11618,23 +7513,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        17.604,
-        2.659737457607569
+        17.22,
+        2.8331324875657065
       ],
       [
         13.440000000000001,
-        17.348,
-        2.364103155399703
-      ],
-      [
-        13.440000000000001,
-        17.092000000000002,
-        1.9730557624419276
-      ],
-      [
-        13.440000000000001,
-        16.836000000000002,
-        1.6134214602340615
+        16.580000000000002,
+        2.8331324875657065
       ],
       [
         13.440000000000001,
@@ -11643,23 +7528,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        16.324,
-        1.3993756815272282
+        15.940000000000001,
+        1.5120264302759243
       ],
       [
         13.440000000000001,
-        16.068,
-        1.2485931268187989
-      ],
-      [
-        13.440000000000001,
-        15.812000000000001,
-        1.0304333034571254
-      ],
-      [
-        13.440000000000001,
-        15.556000000000001,
-        0.815650748748696
+        15.3,
+        1.5120264302759243
       ],
       [
         13.440000000000001,
@@ -11668,23 +7543,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        15.044,
-        0.7773253743743481
+        15.3,
+        1.1435132151379621
       ],
       [
         13.440000000000001,
-        14.788,
-        0.9007166517285627
-      ],
-      [
-        13.440000000000001,
-        14.532000000000002,
-        1.0097965634093993
-      ],
-      [
-        13.440000000000001,
-        14.276000000000002,
-        1.069187840763614
+        14.66,
+        1.1435132151379621
       ],
       [
         13.440000000000001,
@@ -11693,23 +7558,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        13.764000000000001,
-        1.1458385895123102
+        14.020000000000001,
+        1.5120264302759243
       ],
       [
         13.440000000000001,
-        13.508000000000001,
-        1.2692298668665247
-      ],
-      [
-        13.440000000000001,
-        13.252,
-        1.3783097785473617
-      ],
-      [
-        13.440000000000001,
-        12.996,
-        1.4377010559015764
+        13.38,
+        1.5120264302759243
       ],
       [
         13.440000000000001,
@@ -11718,23 +7573,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
-        12.484,
-        1.3993756815272282
+        12.100000000000001,
+        1.5120264302759243
       ],
       [
         13.440000000000001,
-        12.228,
-        1.2485931268187989
-      ],
-      [
-        13.440000000000001,
-        11.972000000000001,
-        1.0304333034571254
-      ],
-      [
-        13.440000000000001,
-        11.716000000000001,
-        0.815650748748696
+        11.46,
+        1.5120264302759243
       ],
       [
         13.440000000000001,
@@ -11742,24 +7587,14 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        13.216000000000001,
+        13.440000000000001,
         11.46,
-        1.0977999999999999
+        4.225
       ],
       [
-        12.992,
+        12.88,
         11.46,
-        1.9853999999999998
-      ],
-      [
-        12.768,
-        11.46,
-        3.0065999999999997
-      ],
-      [
-        12.544,
-        11.46,
-        3.8302
+        4.225
       ],
       [
         12.32,
@@ -11768,23 +7603,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        11.716000000000001,
-        4.1448303736464815
+        12.100000000000001,
+        4.225
       ],
       [
         12.32,
-        11.972000000000001,
-        4.0715028031111675
-      ],
-      [
-        12.32,
-        12.228,
-        3.945789251181921
-      ],
-      [
-        12.32,
-        12.484,
-        3.808461680646607
+        12.74,
+        4.225
       ],
       [
         12.32,
@@ -11793,23 +7618,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        12.996,
-        3.693317241327983
+        13.38,
+        3.800292054293089
       ],
       [
         12.32,
-        13.252,
-        3.5560696104111913
-      ],
-      [
-        12.32,
-        13.508000000000001,
-        3.3540643735105045
-      ],
-      [
-        12.32,
-        13.764000000000001,
-        3.152816742593713
+        14.020000000000001,
+        3.800292054293089
       ],
       [
         12.32,
@@ -11818,23 +7633,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        14.276000000000002,
-        2.9457792973367583
+        14.66,
+        3.117841929628607
       ],
       [
         12.32,
-        14.532000000000002,
-        2.6533222511023498
-      ],
-      [
-        12.32,
-        14.788,
-        2.266067066887088
-      ],
-      [
-        12.32,
-        15.044,
-        1.9096100206526794
+        15.3,
+        3.117841929628607
       ],
       [
         12.32,
@@ -11843,23 +7648,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        15.556000000000001,
-        1.7426052087200006
+        15.940000000000001,
+        1.8095473883608308
       ],
       [
         12.32,
-        15.812000000000001,
-        1.7008200111149439
-      ],
-      [
-        12.32,
-        16.068,
-        1.6127538075218113
-      ],
-      [
-        12.32,
-        16.324,
-        1.5069686099167545
+        16.580000000000002,
+        1.8095473883608308
       ],
       [
         12.32,
@@ -11868,23 +7663,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        16.836000000000002,
-        1.3993756815272282
+        17.22,
+        1.5120264302759243
       ],
       [
         12.32,
-        17.092000000000002,
-        1.2485931268187989
-      ],
-      [
-        12.32,
-        17.348,
-        1.0304333034571254
-      ],
-      [
-        12.32,
-        17.604,
-        0.815650748748696
+        17.86,
+        1.5120264302759243
       ],
       [
         12.32,
@@ -11893,23 +7678,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         12.32,
-        18.116,
-        0.739
-      ],
-      [
-        12.32,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        12.32,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         12.32,
@@ -11917,24 +7687,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        12.096,
+        11.760000000000002,
         19.14,
-        0.739
-      ],
-      [
-        11.872,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        11.648000000000001,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        11.424000000000001,
-        19.14,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -11943,23 +7698,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        18.884,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        18.116,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -11968,23 +7708,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        17.604,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        16.836000000000002,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -11993,23 +7718,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        16.324,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        15.556000000000001,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -12018,23 +7728,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        15.044,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        14.276000000000002,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -12043,23 +7738,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        13.764000000000001,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        12.996,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -12068,23 +7748,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         11.200000000000001,
-        12.484,
-        0.739
-      ],
-      [
-        11.200000000000001,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        11.200000000000001,
-        11.716000000000001,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         11.200000000000001,
@@ -12092,24 +7757,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        10.976,
+        10.64,
         11.46,
-        0.739
-      ],
-      [
-        10.752,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        10.528000000000002,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        10.304000000000002,
-        11.46,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -12118,23 +7768,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        11.716000000000001,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        12.484,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -12143,23 +7778,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        12.996,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        13.764000000000001,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -12168,23 +7788,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        14.276000000000002,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        15.044,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -12193,23 +7798,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        15.556000000000001,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        16.324,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -12218,23 +7808,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        16.836000000000002,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        17.604,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -12243,23 +7818,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
-        18.116,
-        0.739
-      ],
-      [
-        10.080000000000002,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        10.080000000000002,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         10.080000000000002,
@@ -12267,24 +7827,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        9.856000000000002,
+        9.520000000000001,
         19.14,
-        0.739
-      ],
-      [
-        9.632000000000001,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        9.408000000000001,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        9.184000000000001,
-        19.14,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         8.96,
@@ -12293,23 +7838,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        18.884,
-        0.739
-      ],
-      [
-        8.96,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        18.116,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         8.96,
@@ -12318,23 +7848,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        17.604,
-        0.739
-      ],
-      [
-        8.96,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        16.836000000000002,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         8.96,
@@ -12343,23 +7858,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        16.324,
-        0.739
-      ],
-      [
-        8.96,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        8.96,
-        15.556000000000001,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         8.96,
@@ -12368,23 +7868,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        15.044,
-        0.7997442812094413
+        15.3,
+        1.3590796270138579
       ],
       [
         8.96,
-        14.788,
-        0.976596028708878
-      ],
-      [
-        8.96,
-        14.532000000000002,
-        1.14948359830498
-      ],
-      [
-        8.96,
-        14.276000000000002,
-        1.2623353458044166
+        14.66,
+        1.3590796270138579
       ],
       [
         8.96,
@@ -12393,23 +7883,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        13.764000000000001,
-        1.3230796270138578
-      ],
-      [
-        8.96,
-        13.508000000000001,
-        1.3550796270138579
-      ],
-      [
-        8.96,
-        13.252,
-        1.3550796270138579
-      ],
-      [
-        8.96,
-        12.996,
-        1.3230796270138578
+        13.38,
+        1.3590796270138579
       ],
       [
         8.96,
@@ -12418,23 +7893,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        12.484,
-        1.2623353458044166
+        12.100000000000001,
+        1.3590796270138579
       ],
       [
         8.96,
-        12.228,
-        1.1494835983049798
-      ],
-      [
-        8.96,
-        11.972000000000001,
-        0.976596028708878
-      ],
-      [
-        8.96,
-        11.716000000000001,
-        0.7997442812094411
+        11.46,
+        1.3590796270138579
       ],
       [
         8.96,
@@ -12442,24 +7907,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        8.736,
+        8.4,
         11.46,
-        0.739
-      ],
-      [
-        8.512,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        8.288,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        8.064,
-        11.46,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -12468,23 +7918,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        11.716000000000001,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        12.484,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -12493,23 +7928,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        12.996,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        13.764000000000001,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -12518,23 +7938,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        14.276000000000002,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        15.044,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -12543,23 +7948,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        15.556000000000001,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        16.324,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -12568,23 +7958,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        16.836000000000002,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        17.604,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -12593,23 +7968,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         7.840000000000001,
-        18.116,
-        0.739
-      ],
-      [
-        7.840000000000001,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        7.840000000000001,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         7.840000000000001,
@@ -12617,24 +7977,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        7.6160000000000005,
+        7.280000000000001,
         19.14,
-        0.739
-      ],
-      [
-        7.392,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        7.168000000000001,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        6.944000000000001,
-        19.14,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -12643,23 +7988,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        18.884,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        18.116,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -12668,23 +7998,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        17.604,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        16.836000000000002,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -12693,23 +8008,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        16.324,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        15.556000000000001,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -12718,23 +8018,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        15.044,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        14.276000000000002,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -12743,23 +8028,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        13.764000000000001,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        12.996,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -12768,23 +8038,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         6.720000000000001,
-        12.484,
-        0.739
-      ],
-      [
-        6.720000000000001,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        6.720000000000001,
-        11.716000000000001,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         6.720000000000001,
@@ -12792,24 +8047,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        6.496,
+        6.16,
         11.46,
-        0.739
-      ],
-      [
-        6.272,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        6.048000000000001,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        5.824000000000001,
-        11.46,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -12818,23 +8058,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        11.716000000000001,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        12.484,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -12843,23 +8068,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        12.996,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        13.764000000000001,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -12868,23 +8078,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        14.276000000000002,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        15.044,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -12893,23 +8088,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        15.556000000000001,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        16.324,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -12918,23 +8098,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        16.836000000000002,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        17.604,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -12943,23 +8108,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         5.6000000000000005,
-        18.116,
-        0.739
-      ],
-      [
-        5.6000000000000005,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        5.6000000000000005,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         5.6000000000000005,
@@ -12967,24 +8117,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        5.376,
+        5.040000000000001,
         19.14,
-        0.739
-      ],
-      [
-        5.152,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        4.928000000000001,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        4.704000000000001,
-        19.14,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         4.48,
@@ -12993,23 +8128,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        18.884,
-        0.739
-      ],
-      [
-        4.48,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        18.116,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         4.48,
@@ -13018,23 +8138,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        17.604,
-        0.739
-      ],
-      [
-        4.48,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        16.836000000000002,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         4.48,
@@ -13043,23 +8148,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        16.324,
-        0.739
-      ],
-      [
-        4.48,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        15.556000000000001,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         4.48,
@@ -13068,23 +8158,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        15.044,
-        0.739
-      ],
-      [
-        4.48,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        14.276000000000002,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         4.48,
@@ -13093,23 +8168,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        13.764000000000001,
-        0.739
-      ],
-      [
-        4.48,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        12.996,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         4.48,
@@ -13118,23 +8178,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
-        12.484,
-        0.739
-      ],
-      [
-        4.48,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        4.48,
-        11.716000000000001,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         4.48,
@@ -13142,24 +8187,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        4.256,
+        3.9200000000000004,
         11.46,
-        0.739
-      ],
-      [
-        4.032,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        3.8080000000000003,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        3.5840000000000005,
-        11.46,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -13168,23 +8198,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        11.716000000000001,
-        0.739
-      ],
-      [
-        3.3600000000000003,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        12.484,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -13193,23 +8208,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        12.996,
-        0.8380696555837893
+        12.74,
+        1.7275928421518199
       ],
       [
         3.3600000000000003,
-        13.252,
-        1.1063126804374406
-      ],
-      [
-        3.3600000000000003,
-        13.508000000000001,
-        1.3882801617143794
-      ],
-      [
-        3.3600000000000003,
-        13.764000000000001,
-        1.5925231865680305
+        13.38,
+        1.7275928421518199
       ],
       [
         3.3600000000000003,
@@ -13218,23 +8223,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        14.276000000000002,
-        1.6691739353167268
+        14.66,
+        1.7275928421518199
       ],
       [
         3.3600000000000003,
-        14.532000000000002,
-        1.6477134651715046
-      ],
-      [
-        3.3600000000000003,
-        14.788,
-        1.5839058072562395
-      ],
-      [
-        3.3600000000000003,
-        15.044,
-        1.4984453371110176
+        15.3,
+        1.7275928421518199
       ],
       [
         3.3600000000000003,
@@ -13243,23 +8238,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        15.556000000000001,
-        1.3993756815272282
+        15.940000000000001,
+        1.5120264302759243
       ],
       [
         3.3600000000000003,
-        15.812000000000001,
-        1.2485931268187989
-      ],
-      [
-        3.3600000000000003,
-        16.068,
-        1.0304333034571254
-      ],
-      [
-        3.3600000000000003,
-        16.324,
-        0.815650748748696
+        16.580000000000002,
+        1.5120264302759243
       ],
       [
         3.3600000000000003,
@@ -13268,23 +8253,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        16.836000000000002,
-        0.739
-      ],
-      [
-        3.3600000000000003,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        17.604,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -13293,23 +8263,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        18.116,
-        0.739
-      ],
-      [
-        3.3600000000000003,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        3.3600000000000003,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -13317,24 +8272,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        3.136,
+        2.8000000000000003,
         19.14,
-        0.739
-      ],
-      [
-        2.9120000000000004,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        2.688,
-        19.14,
-        0.7709999999999999
-      ],
-      [
-        2.4640000000000004,
-        19.14,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         2.24,
@@ -13343,23 +8283,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        18.884,
-        0.739
-      ],
-      [
-        2.24,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        18.116,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -13368,23 +8293,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        17.604,
-        0.739
-      ],
-      [
-        2.24,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        16.836000000000002,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -13393,23 +8303,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        16.324,
-        0.739
-      ],
-      [
-        2.24,
-        16.068,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        15.812000000000001,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        15.556000000000001,
-        0.7389999999999999
+        15.940000000000001,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -13418,23 +8313,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        15.044,
-        0.739
-      ],
-      [
-        2.24,
-        14.788,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        14.532000000000002,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        14.276000000000002,
-        0.7389999999999999
+        14.66,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -13443,23 +8323,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        13.764000000000001,
-        0.739
-      ],
-      [
-        2.24,
-        13.508000000000001,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        13.252,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        12.996,
-        0.7389999999999999
+        13.38,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -13468,23 +8333,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         2.24,
-        12.484,
-        0.739
-      ],
-      [
-        2.24,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        2.24,
-        11.716000000000001,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         2.24,
@@ -13492,24 +8342,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
-        2.016,
+        1.6800000000000002,
         11.46,
-        0.739
-      ],
-      [
-        1.7920000000000003,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        1.568,
-        11.46,
-        0.7709999999999999
-      ],
-      [
-        1.344,
-        11.46,
-        0.7389999999999999
+        0.7749999999999999
       ],
       [
         1.12,
@@ -13518,23 +8353,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         1.12,
-        11.716000000000001,
-        0.739
-      ],
-      [
-        1.12,
-        11.972000000000001,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        12.228,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        12.484,
-        0.7389999999999999
+        12.100000000000001,
+        0.7749999999999999
       ],
       [
         1.12,
@@ -13543,23 +8363,13 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         1.12,
-        12.996,
-        0.9191461119218125
+        12.74,
+        2.5071741530943505
       ],
       [
         1.12,
-        13.252,
-        1.3807253018892116
-      ],
-      [
-        1.12,
-        13.508000000000001,
-        1.8934488512051393
-      ],
-      [
-        1.12,
-        13.764000000000001,
-        2.291028041172538
+        13.38,
+        2.5071741530943505
       ],
       [
         1.12,
@@ -13568,48 +8378,28 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         1.12,
-        14.276000000000002,
-        2.509499527468699
+        14.020000000000001,
+        2.8858143827655827
       ],
       [
         1.12,
-        14.532000000000002,
-        2.6328908048229134
-      ],
-      [
-        1.12,
-        14.788,
-        2.7419707165037503
-      ],
-      [
-        1.12,
-        15.044,
-        2.8013619938579652
+        14.66,
+        2.8858143827655827
       ],
       [
         1.12,
         15.3,
-        2.775687368232313
+        2.7858143827655826
       ],
       [
         1.12,
-        15.556000000000001,
-        2.6212158819361524
+        15.940000000000001,
+        2.8858143827655827
       ],
       [
         1.12,
-        15.812000000000001,
-        2.1322454146145384
-      ],
-      [
-        1.12,
-        16.068,
-        1.5104419536177742
-      ],
-      [
-        1.12,
-        16.324,
-        0.9574714862961602
+        16.580000000000002,
+        2.8858143827655827
       ],
       [
         1.12,
@@ -13618,23 +8408,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         1.12,
-        16.836000000000002,
-        0.739
-      ],
-      [
-        1.12,
-        17.092000000000002,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        17.348,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        17.604,
-        0.7389999999999999
+        17.22,
+        0.7749999999999999
       ],
       [
         1.12,
@@ -13643,23 +8418,8 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         1.12,
-        18.116,
-        0.739
-      ],
-      [
-        1.12,
-        18.372,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        18.628,
-        0.7709999999999999
-      ],
-      [
-        1.12,
-        18.884,
-        0.7389999999999999
+        18.5,
+        0.7749999999999999
       ],
       [
         1.12,
@@ -13672,389 +8432,503 @@ window.XALZEROPH_LIVE = Object.freeze({
     "offset": 3,
     "bands": 2,
     "bandWeeks": 27,
+    "monthMarkers": [
+      {
+        "month": "2025-12",
+        "world": [
+          0,
+          8.73,
+          0
+        ]
+      },
+      {
+        "month": "2026-01",
+        "world": [
+          4.48,
+          8.73,
+          0
+        ]
+      },
+      {
+        "month": "2026-02",
+        "world": [
+          8.96,
+          8.73,
+          0
+        ]
+      },
+      {
+        "month": "2026-03",
+        "world": [
+          13.440000000000001,
+          8.73,
+          0
+        ]
+      },
+      {
+        "month": "2026-04",
+        "world": [
+          19.040000000000003,
+          8.73,
+          0
+        ]
+      },
+      {
+        "month": "2026-05",
+        "world": [
+          23.520000000000003,
+          8.73,
+          0
+        ]
+      },
+      {
+        "month": "2026-06",
+        "world": [
+          29.120000000000005,
+          8.73,
+          0
+        ]
+      },
+      {
+        "month": "2026-07",
+        "world": [
+          25.76,
+          20.19,
+          0
+        ]
+      },
+      {
+        "month": "2026-08",
+        "world": [
+          21.28,
+          20.19,
+          0
+        ]
+      },
+      {
+        "month": "2026-09",
+        "world": [
+          15.680000000000001,
+          20.19,
+          0
+        ]
+      },
+      {
+        "month": "2026-10",
+        "world": [
+          11.200000000000001,
+          20.19,
+          0
+        ]
+      },
+      {
+        "month": "2026-11",
+        "world": [
+          6.720000000000001,
+          20.19,
+          0
+        ]
+      },
+      {
+        "month": "2026-12",
+        "world": [
+          1.12,
+          20.19,
+          0
+        ]
+      }
+    ],
     "phases": [
       0,
-      0.0012052968327779616,
-      0.0024105936655559224,
-      0.0036158904983338833,
-      0.004821187331111845,
-      0.006026484163889806,
-      0.007231780996667767,
-      0.008291238897952285,
-      0.009496535730730246,
-      0.010701832563508205,
-      0.011907129396286164,
-      0.013112426229064127,
-      0.014317723061842086,
-      0.015523019894620049,
-      0.016582477795904566,
-      0.01778777462868253,
-      0.018993071461460495,
-      0.020198368294238458,
-      0.021403665127016427,
-      0.022608961959794397,
-      0.02381425879257236,
-      0.024873716693856882,
-      0.02607901352663484,
-      0.027284310359412808,
-      0.028489607192190777,
-      0.029694904024968747,
-      0.030900200857746706,
-      0.03210549769052467,
-      0.03316495559180918,
-      0.03437025242458715,
-      0.035575549257365106,
-      0.036780846090143066,
-      0.037986142922921025,
-      0.03919143975569899,
-      0.04039673658847695,
-      0.04145619448976147,
-      0.04266149132253943,
-      0.04386678815531739,
-      0.04507208498809535,
-      0.04627738182087331,
-      0.04748267865365127,
-      0.04868797548642923,
-      0.04974743338771375,
-      0.05095273022049171,
-      0.052158027053269676,
-      0.05336332388604763,
-      0.054568620718825595,
-      0.05577391755160356,
-      0.05697921438438151,
-      0.05803867228566604,
-      0.05924396911844399,
-      0.06044926595122196,
-      0.06165456278399991,
-      0.06285985961677788,
-      0.06406515644955584,
-      0.0652704532823338,
-      0.0663299111836183,
-      0.06753520801639626,
-      0.06874050484917422,
-      0.06994580168195219,
-      0.07115109851473014,
-      0.07235639534750811,
-      0.07356169218028606,
-      0.07462115008157058,
-      0.07582644691434853,
-      0.0770317437471265,
-      0.07823704057990447,
-      0.07944233741268242,
-      0.08064763424546038,
-      0.08185293107823834,
-      0.08291238897952287,
-      0.08411768581230084,
-      0.0853229826450788,
-      0.08652827947785677,
-      0.08773357631063475,
-      0.08893887314341271,
-      0.09014416997619067,
-      0.0912036278774752,
-      0.09240892471025317,
-      0.09361422154303113,
-      0.0948195183758091,
-      0.09602481520858708,
-      0.09723011204136504,
-      0.09843540887414301,
-      0.09949486677542753,
-      0.10070016360820551,
-      0.10190546044098348,
-      0.10311075727376144,
-      0.10431605410653942,
-      0.10552135093931739,
-      0.10672664777209535,
-      0.10778610567337987,
-      0.10899140250615785,
-      0.11019669933893582,
-      0.11761860312342284,
-      0.1250405069079099,
-      0.12624580374068786,
-      0.12745110057346584,
-      0.12851055847475035,
-      0.12971585530752833,
-      0.13092115214030628,
-      0.13212644897308426,
-      0.1333317458058622,
-      0.1345370426386402,
-      0.13574233947141817,
-      0.13680179737270265,
-      0.1442237011571897,
-      0.15164560494167675,
-      0.16083197908135474,
-      0.1620372759141327,
-      0.16324257274691067,
-      0.16444786957968865,
-      0.16550732748097313,
-      0.16671262431375108,
-      0.16791792114652906,
-      0.16912321797930704,
-      0.170328514812085,
-      0.17153381164486298,
-      0.17273910847764096,
-      0.17379856637892543,
-      0.1750038632117034,
-      0.1762091600444814,
-      0.17741445687725932,
-      0.1786197537100373,
-      0.1798250505428153,
-      0.18103034737559323,
-      0.1820898052768777,
-      0.1832951021096557,
-      0.1845003989424337,
-      0.18570569577521162,
-      0.1869109926079896,
-      0.1881162894407676,
-      0.18932158627354553,
-      0.19038104417483,
-      0.191586341007608,
-      0.192791637840386,
-      0.19399693467316392,
-      0.1952022315059419,
-      0.1964075283387199,
-      0.19761282517149784,
-      0.1986722830727823,
-      0.1998775799055603,
-      0.2010828767383383,
-      0.20228817357111623,
-      0.2034934704038942,
-      0.2046987672366722,
-      0.20590406406945014,
-      0.20696352197073462,
-      0.2081688188035126,
-      0.2093741156362906,
-      0.21057941246906853,
-      0.2117847093018465,
-      0.21299000613462446,
-      0.21419530296740244,
-      0.21525476086868692,
-      0.2164600577014649,
-      0.2176653545342429,
-      0.21887065136702083,
-      0.2200759481997988,
-      0.22128124503257676,
-      0.22827867064637214,
-      0.23637879506540926,
-      0.24351872237751337,
-      0.2509406261620004,
-      0.25793805177579576,
-      0.26840042187223506,
-      0.27552348940846394,
-      0.2844429972010977,
-      0.29193192352654884,
-      0.3013200893094334,
-      0.310708255092318,
-      0.31191355192509596,
-      0.3197239082592369,
-      0.32672133387303226,
-      0.33568742115323197,
-      0.3367468790545165,
-      0.3379521758872944,
-      0.3391574727200724,
-      0.3403627695528504,
-      0.34156806638562837,
-      0.34277336321840635,
-      0.34397866005118427,
-      0.3450381179524688,
-      0.3462434147852468,
-      0.34744871161802476,
-      0.3486540084508027,
-      0.34985930528358067,
-      0.35106460211635865,
-      0.3522698989491367,
-      0.4208318417246764,
-      0.42782926733847165,
-      0.4290345641712495,
-      0.43023986100402745,
-      0.4314451578368054,
-      0.4326504546695833,
-      0.43385575150236116,
-      0.440081035842846,
-      0.4470784614566412,
-      0.4482837582894192,
-      0.45528118390321437,
-      0.4622786095170096,
-      0.4634839063497875,
-      0.4646892031825654,
-      0.46574866108385,
-      0.46695395791662797,
-      0.46815925474940584,
-      0.4693645515821837,
-      0.4705698484149617,
-      0.47177514524773956,
-      0.4729804420805174,
-      0.474039899981802,
-      0.4752451968145799,
-      0.4764504936473579,
-      0.4776557904801358,
-      0.47886108731291366,
-      0.4800663841456916,
-      0.48127168097846945,
-      0.4823311388797541,
-      0.4835364357125321,
-      0.48474173254530994,
-      0.48594702937808787,
-      0.48715232621086574,
-      0.4883576230436436,
-      0.48956291987642153,
-      0.4906223777777061,
-      0.49182767461048404,
-      0.49303297144326197,
-      0.49423826827603984,
-      0.4954435651088178,
-      0.4966488619415957,
-      0.4978541587743736,
-      0.49891361667565814,
-      0.5001189135084361,
-      0.5013242103412141,
-      0.5025295071739919,
-      0.5037348040067698,
-      0.5049401008395478,
-      0.5061453976723256,
-      0.5072048555736103,
-      0.5084101524063881,
-      0.509615449239166,
-      0.5108207460719439,
-      0.5120260429047219,
-      0.5132313397374998,
-      0.5144366365702777,
-      0.5154960944715622,
-      0.5167013913043402,
-      0.5179066881371182,
-      0.519111984969896,
-      0.5203172818026739,
-      0.5215225786354518,
-      0.5227278754682297,
-      0.5237873333695143,
-      0.5249926302022921,
-      0.5261979270350702,
-      0.5274032238678481,
-      0.528608520700626,
-      0.5298138175334038,
-      0.5310191143661818,
-      0.5320785722674664,
-      0.5332838691002443,
-      0.5344891659330222,
-      0.5356944627658001,
-      0.5368997595985779,
-      0.538105056431356,
-      0.5393103532641338,
-      0.5403698111654184,
-      0.5415751079981963,
-      0.5427804048309742,
-      0.5439857016637522,
-      0.5509831272775473,
-      0.5577844420160114,
-      0.5663319600974329,
-      0.5722251949677623,
-      0.5789882366461048,
-      0.5877748249349831,
-      0.5956748722235288,
-      0.6032392891028959,
-      0.6101638765910293,
-      0.6188704976647719,
-      0.6247598729344811,
-      0.6343469318736024,
-      0.6414357012538072,
-      0.6481546258228692,
-      0.6556669250127666,
-      0.6662499873599187,
-      0.6674552841926967,
-      0.6846456993729094,
-      0.6934010350292994,
-      0.7031480607410001,
-      0.710958417075141,
-      0.7179558426889362,
-      0.7249532683027313,
-      0.7327636246368723,
-      0.7516356476405402,
-      0.758728146195003,
-      0.7663925857139822,
-      0.7760915172803122,
-      0.7829861101866997,
-      0.7907964665208407,
-      0.7920017633536184,
-      0.7930612212549031,
-      0.7942665180876811,
-      0.7954718149204588,
-      0.7966771117532366,
-      0.7978824085860146,
-      0.7990877054187924,
-      0.8002930022515701,
-      0.8013524601528548,
-      0.8025577569856326,
-      0.8037630538184105,
-      0.8049683506511883,
-      0.8061736474839661,
-      0.8073789443167441,
-      0.8085842411495218,
-      0.8096436990508064,
-      0.8108489958835844,
-      0.8120542927163621,
-      0.81325958954914,
-      0.8206814933336269,
-      0.8273775868490599,
-      0.8347994906335467,
-      0.8358589485348313,
-      0.8370642453676093,
-      0.8382695422003871,
-      0.839474839033165,
-      0.8406801358659428,
-      0.8418854326987205,
-      0.8430907295314984,
-      0.844150187432783,
-      0.8453554842655611,
-      0.8465607810983388,
-      0.8477660779311167,
-      0.8489713747638945,
-      0.8501766715966722,
-      0.8513819684294501,
-      0.8524414263307347,
-      0.8536467231635126,
-      0.8548520199962905,
-      0.8560573168290684,
-      0.8572626136618462,
-      0.8584679104946239,
-      0.8596732073274018,
-      0.8607326652286864,
-      0.8619379620614644,
-      0.8631432588942421,
-      0.8643485557270201,
-      0.8655538525597979,
-      0.8667591493925756,
-      0.8679644462253535,
-      0.8690239041266381,
-      0.8702292009594159,
-      0.8786836612520542,
-      0.8854849759905183,
-      0.8932953323246592,
-      0.8945006291574371,
-      0.8957059259902151,
-      0.8967653838914997,
-      0.8979706807242775,
-      0.8991759775570555,
-      0.9003812743898333,
-      0.901586571222611,
-      0.9027918680553889,
-      0.9039971648881667,
-      0.9050566227894514,
-      0.9062619196222291,
-      0.9176405255120174,
-      0.9246379511258127,
-      0.9375894063344443,
-      0.9387947031672221,
-      0.9400000000000001
+      0.000991056599089749,
+      0.001982113198179498,
+      0.002973169797269247,
+      0.0039642263963589955,
+      0.004955282995448744,
+      0.005946339594538494,
+      0.00681667163987248,
+      0.007807728238962229,
+      0.008798784838051979,
+      0.009789841437141731,
+      0.01078089803623148,
+      0.011771954635321233,
+      0.012763011234410983,
+      0.013633343279744966,
+      0.014624399878834718,
+      0.015615456477924469,
+      0.016606513077014218,
+      0.017597569676103972,
+      0.018588626275193722,
+      0.019579682874283473,
+      0.020450014919617454,
+      0.021441071518707208,
+      0.02243212811779696,
+      0.023423184716886706,
+      0.02441424131597646,
+      0.025405297915066207,
+      0.02639635451415595,
+      0.02726668655948994,
+      0.028257743158579682,
+      0.029248799757669426,
+      0.03023985635675917,
+      0.031230912955848917,
+      0.03222196955493866,
+      0.03321302615402841,
+      0.0340833581993624,
+      0.03507441479845214,
+      0.03606547139754188,
+      0.03705652799663162,
+      0.03804758459572137,
+      0.03903864119481111,
+      0.04002969779390086,
+      0.040900029839234846,
+      0.041891086438324586,
+      0.04288214303741433,
+      0.04387319963650407,
+      0.04486425623559382,
+      0.04585531283468356,
+      0.0468463694337733,
+      0.047716701479107296,
+      0.048707758078197036,
+      0.04969881467728678,
+      0.05068987127637652,
+      0.051680927875466263,
+      0.05267198447455601,
+      0.05366304107364575,
+      0.05453337311897973,
+      0.05552442971806948,
+      0.05651548631715922,
+      0.057506542916248966,
+      0.05849759951533871,
+      0.05948865611442845,
+      0.060479712713518194,
+      0.061350044758852175,
+      0.06234110135794192,
+      0.06333215795703166,
+      0.0643232145561214,
+      0.06531427115521114,
+      0.06630532775430088,
+      0.06729638435339064,
+      0.06816671639872461,
+      0.06915777299781435,
+      0.0701488295969041,
+      0.07113988619599385,
+      0.07213094279508359,
+      0.07312199939417333,
+      0.07411305599326307,
+      0.07498338803859705,
+      0.0759744446376868,
+      0.07696550123677653,
+      0.07795655783586629,
+      0.07894761443495603,
+      0.07993867103404577,
+      0.08092972763313551,
+      0.08180005967846948,
+      0.08279111627755922,
+      0.08378217287664896,
+      0.0847732294757387,
+      0.08576428607482846,
+      0.0867553426739182,
+      0.08774639927300794,
+      0.08861673131834191,
+      0.08960778791743165,
+      0.09059884451652139,
+      0.09897897911898948,
+      0.10735911372145754,
+      0.10835017032054728,
+      0.10934122691963703,
+      0.11021155896497101,
+      0.11120261556406075,
+      0.11219367216315052,
+      0.11318472876224026,
+      0.11417578536133,
+      0.11516684196041974,
+      0.11615789855950948,
+      0.11702823060484348,
+      0.1254083652073115,
+      0.13378849980977964,
+      0.14465091159510213,
+      0.14564196819419187,
+      0.1466330247932816,
+      0.14762408139237135,
+      0.14849441343770534,
+      0.14948547003679508,
+      0.15047652663588482,
+      0.15146758323497456,
+      0.1524586398340643,
+      0.15344969643315406,
+      0.1544407530322438,
+      0.1553110850775778,
+      0.15630214167666753,
+      0.15729319827575727,
+      0.158284254874847,
+      0.15927531147393675,
+      0.1602663680730265,
+      0.16125742467211623,
+      0.16212775671745025,
+      0.16311881331654,
+      0.16410986991562973,
+      0.16510092651471947,
+      0.1660919831138092,
+      0.16708303971289895,
+      0.16807409631198872,
+      0.16894442835732268,
+      0.16993548495641242,
+      0.1709265415555022,
+      0.17191759815459193,
+      0.17290865475368167,
+      0.1738997113527714,
+      0.17489076795186115,
+      0.17576109999719514,
+      0.17675215659628488,
+      0.17774321319537462,
+      0.17873426979446436,
+      0.1797253263935541,
+      0.18071638299264384,
+      0.18170743959173358,
+      0.18257777163706757,
+      0.1835688282361573,
+      0.18455988483524705,
+      0.1855509414343368,
+      0.18654199803342655,
+      0.1875330546325163,
+      0.18852411123160603,
+      0.18939444327694005,
+      0.1903854998760298,
+      0.19137655647511953,
+      0.19236761307420927,
+      0.193358669673299,
+      0.19434972627238875,
+      0.2018137262232767,
+      0.2114329639908479,
+      0.21924526217142395,
+      0.22762539677389196,
+      0.23508939672477994,
+      0.24738880354507942,
+      0.2551628047738594,
+      0.26570188505936115,
+      0.27456087522707945,
+      0.2856613455219315,
+      0.2967618158167835,
+      0.29775287241587334,
+      0.30678301489803583,
+      0.3142470148489238,
+      0.32484329986236066,
+      0.3257136319076946,
+      0.3267046885067844,
+      0.3276957451058741,
+      0.32868680170496395,
+      0.32967785830405366,
+      0.3306689149031435,
+      0.33165997150223325,
+      0.33253030354756724,
+      0.333521360146657,
+      0.3345124167457468,
+      0.33550347334483654,
+      0.33649452994392637,
+      0.3374855865430161,
+      0.3384766431421059,
+      0.41472608108302383,
+      0.422190081033912,
+      0.4231811376330018,
+      0.4241721942320915,
+      0.42516325083118134,
+      0.42615430743027105,
+      0.4271453640293609,
+      0.4339340263843895,
+      0.4413980263352777,
+      0.4423890829343675,
+      0.44985308288525566,
+      0.4573170828361439,
+      0.4583081394352337,
+      0.45929919603432345,
+      0.4601695280796574,
+      0.46116058467874715,
+      0.462151641277837,
+      0.4631426978769267,
+      0.4641337544760165,
+      0.4651248110751062,
+      0.46611586767419605,
+      0.4669861997195299,
+      0.46797725631861975,
+      0.46896831291770946,
+      0.4699593695167993,
+      0.47095042611588905,
+      0.4719414827149788,
+      0.4729325393140686,
+      0.4738028713594025,
+      0.4747939279584923,
+      0.47578498455758206,
+      0.4767760411566718,
+      0.47776709775576165,
+      0.47875815435485136,
+      0.4797492109539412,
+      0.48061954299927506,
+      0.4816105995983649,
+      0.4826016561974546,
+      0.4835927127965444,
+      0.48458376939563413,
+      0.48557482599472396,
+      0.4865658825938137,
+      0.48743621463914766,
+      0.4884272712382374,
+      0.4894183278373272,
+      0.49040938443641696,
+      0.49140044103550673,
+      0.4923914976345965,
+      0.4933825542336863,
+      0.4942528862790202,
+      0.49524394287811,
+      0.4962349994771998,
+      0.49722605607628956,
+      0.4982171126753793,
+      0.4992081692744691,
+      0.5001992258735589,
+      0.5010695579188927,
+      0.5020606145179826,
+      0.5030516711170724,
+      0.5040427277161621,
+      0.5050337843152519,
+      0.5060248409143416,
+      0.5070158975134315,
+      0.5078862295587654,
+      0.5088772861578551,
+      0.5098683427569449,
+      0.5108593993560346,
+      0.5118504559551245,
+      0.5128415125542142,
+      0.513832569153304,
+      0.5147029011986379,
+      0.5156939577977278,
+      0.5166850143968175,
+      0.5176760709959073,
+      0.518667127594997,
+      0.5196581841940868,
+      0.5206492407931765,
+      0.5215195728385105,
+      0.5225106294376003,
+      0.52350168603669,
+      0.5244927426357798,
+      0.531956742586668,
+      0.5387707346578618,
+      0.5488391748431958,
+      0.5542878298450465,
+      0.5609149827905808,
+      0.5712888458002378,
+      0.5804559675579885,
+      0.5890874127083455,
+      0.5963439766173512,
+      0.6066169301309674,
+      0.6114843228405611,
+      0.6228147676790271,
+      0.630508742173529,
+      0.6368314972283317,
+      0.6453730909348285,
+      0.6578016452514254,
+      0.6587927018505151,
+      0.6771987785198273,
+      0.6875333454770468,
+      0.6990457651420637,
+      0.708075907624226,
+      0.7155399075751143,
+      0.7230039075260025,
+      0.7320340500081649,
+      0.7519187081513655,
+      0.7596215298160001,
+      0.7684197287208178,
+      0.7798777007858358,
+      0.7870399910867176,
+      0.7960701335688799,
+      0.7970611901679697,
+      0.7979315222133037,
+      0.7989225788123934,
+      0.7999136354114832,
+      0.800904692010573,
+      0.8018957486096627,
+      0.8028868052087526,
+      0.8038778618078423,
+      0.8047481938531763,
+      0.805739250452266,
+      0.8067303070513557,
+      0.8077213636504454,
+      0.8087124202495354,
+      0.8097034768486251,
+      0.8106945334477148,
+      0.8115648654930487,
+      0.8125559220921386,
+      0.8135469786912284,
+      0.8145380352903181,
+      0.8229181698927861,
+      0.8284240398877294,
+      0.8368041744901975,
+      0.8376745065355313,
+      0.838665563134621,
+      0.8396566197337109,
+      0.8406476763328007,
+      0.8416387329318904,
+      0.8426297895309802,
+      0.8436208461300699,
+      0.844491178175404,
+      0.8454822347744937,
+      0.8464732913735834,
+      0.8474643479726731,
+      0.848455404571763,
+      0.8494464611708528,
+      0.8504375177699425,
+      0.8513078498152764,
+      0.8522989064143662,
+      0.853289963013456,
+      0.8542810196125458,
+      0.8552720762116355,
+      0.8562631328107254,
+      0.8572541894098151,
+      0.8581245214551491,
+      0.8591155780542389,
+      0.8601066346533286,
+      0.8610976912524183,
+      0.8620887478515081,
+      0.863079804450598,
+      0.8640708610496877,
+      0.8649411930950216,
+      0.8659322496941113,
+      0.8758785268278538,
+      0.8826925188990474,
+      0.8917226613812098,
+      0.8927137179802995,
+      0.8937047745793891,
+      0.8945751066247231,
+      0.8955661632238127,
+      0.8965572198229024,
+      0.897548276421992,
+      0.8985393330210816,
+      0.8995303896201713,
+      0.9005214462192609,
+      0.9013917782645948,
+      0.9023828348636845,
+      0.9156422508415701,
+      0.9231492895425594,
+      0.9380178868018206,
+      0.9390089434009103,
+      0.94
     ],
     "travel": 0.94,
     "duration": 21.42
   },
-  "sceneBlobSha": "a6afb582d241440b2241e81306218b5466afc397",
+  "sceneBlobSha": "d2bb2fc1fad54cb8a1eadceb287f88bc5231cb27",
+  "meshSignature": "ad0615b5f0bc20d60fb31051cc93cd2df49d3cda:e9fd637ba5c2f08f4607ee6bb7427cb2f9bc2729:1dc24630f2b977f37788021f4646682244668ad5:701116ddbfd53675f32dcae704e0726b541f3887",
+  "meshes": {
+    "theory-dark.mesh.gz": "ad0615b5f0bc20d60fb31051cc93cd2df49d3cda",
+    "theory-light.mesh.gz": "e9fd637ba5c2f08f4607ee6bb7427cb2f9bc2729",
+    "works-dark.mesh.gz": "1dc24630f2b977f37788021f4646682244668ad5",
+    "works-light.mesh.gz": "701116ddbfd53675f32dcae704e0726b541f3887"
+  },
   "version": 2,
   "sourceSchemaVersion": 14,
-  "snapshotHash": "99550935b49844e5be45528b53af8dca8a6112fbde9c4ef41dd7cb6a492ce12d",
+  "snapshotHash": "a4119da1c9e4f22308b18a35125a6900eb93b24573becf1550fd38b08359ff16",
   "source": {
     "repository": "Xalzeroph/Xalzeroph",
     "ref": "main",
+    "revision": "cf9f87d2fd99e5007efe57494b14e825df3f67a5",
     "path": "profile-data.json"
   },
   "identity": {
@@ -14395,8 +9269,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-12-02T15:14:16Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.989513,
-          "orbitRadius": 0.535175,
+          "luminosity": 0.98943,
+          "orbitRadius": 0.535184,
           "orbitPhase": 0.10905,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -14473,8 +9347,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-11-26T09:13:25Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.93929,
-          "orbitRadius": 0.540679,
+          "luminosity": 0.939212,
+          "orbitRadius": 0.540687,
           "orbitPhase": 0.24143,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -14812,8 +9686,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-10-13T17:59:08Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.65295,
-          "orbitRadius": 0.575626,
+          "luminosity": 0.652895,
+          "orbitRadius": 0.575634,
           "orbitPhase": 0.46828,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -14951,8 +9825,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-09-21T03:05:43Z",
         "physics": {
           "mass": 2.94591,
-          "luminosity": 0.540771,
-          "orbitRadius": 0.524806,
+          "luminosity": 0.540726,
+          "orbitRadius": 0.524812,
           "orbitPhase": 0.39077,
           "spectralClass": "Rust",
           "halo": 0.333333
@@ -15069,8 +9943,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-09-21T03:03:11Z",
         "physics": {
           "mass": 3.564949,
-          "luminosity": 0.540763,
-          "orbitRadius": 0.476869,
+          "luminosity": 0.540718,
+          "orbitRadius": 0.476874,
           "orbitPhase": 0.60238,
           "spectralClass": "TypeScript",
           "halo": 0.477592
@@ -15177,8 +10051,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-05-23T10:05:48Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.197768,
-          "orbitRadius": 0.652539,
+          "luminosity": 0.197751,
+          "orbitRadius": 0.652543,
           "orbitPhase": 0.84223,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -16463,7 +11337,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "license": "",
         "homepage": "",
         "createdAt": "2026-09-02T01:04:59Z",
-        "pushedAt": "2026-12-03T21:35:18Z",
+        "pushedAt": "2026-12-03T21:49:18Z",
         "stars": 1,
         "forks": 0,
         "archived": false,
@@ -16480,7 +11354,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "license": "",
         "homepage": "",
         "createdAt": "2026-09-19T17:17:16Z",
-        "pushedAt": "2026-12-03T21:31:22Z",
+        "pushedAt": "2026-12-03T21:43:35Z",
         "stars": 1,
         "forks": 0,
         "archived": false,
@@ -16630,7 +11504,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "from": "2025-12-04T00:00:00.000Z",
       "to": "2026-12-03T23:59:59.000Z",
       "summary": {
-        "total": 2208,
+        "total": 2209,
         "activeDays": 47,
         "maxDay": 657,
         "longestStreak": 15
@@ -18094,7 +12968,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         ],
         [
           "2026-12-03",
-          51
+          52
         ]
       ]
     },
@@ -18161,7 +13035,7 @@ window.XALZEROPH_LIVE = Object.freeze({
             "lastPullRequestUrl": "https://github.com/HKUDS/nanobot/pull/5867",
             "lastPullRequestTitle": "fix(files): decode BOM-marked text correctly",
             "adoptionSignal": 59327,
-            "impactScore": 624.941577
+            "impactScore": 624.938355
           },
           {
             "repository": "OpenHands/OpenHands",
@@ -18171,7 +13045,7 @@ window.XALZEROPH_LIVE = Object.freeze({
             "description": "🙌 OpenHands: AI-Driven Development",
             "language": "TypeScript",
             "stars": 94828,
-            "forks": 12728,
+            "forks": 12727,
             "topics": [
               "agent",
               "artificial-intelligence",
@@ -18191,8 +13065,8 @@ window.XALZEROPH_LIVE = Object.freeze({
             "lastPullRequestNumber": 17544,
             "lastPullRequestUrl": "https://github.com/OpenHands/OpenHands/pull/17544",
             "lastPullRequestTitle": "ci(docker): verify agent server version in image",
-            "adoptionSignal": 107556,
-            "impactScore": 545.251267
+            "adoptionSignal": 107555,
+            "impactScore": 545.247471
           },
           {
             "repository": "isaac-sim/IsaacLab",
@@ -18218,7 +13092,7 @@ window.XALZEROPH_LIVE = Object.freeze({
             "lastPullRequestUrl": "https://github.com/isaac-sim/IsaacLab/pull/7893",
             "lastPullRequestTitle": "Fix DelayBuffer state mutation on invalid lag",
             "adoptionSignal": 12833,
-            "impactScore": 462.876178
+            "impactScore": 462.873793
           },
           {
             "repository": "00zero-zero/pair-engineering-lab",
@@ -18389,7 +13263,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/huggingface/lerobot",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 29226,
+          "stars": 29227,
           "commits": 0,
           "pullRequests": 4,
           "reviews": 0,
