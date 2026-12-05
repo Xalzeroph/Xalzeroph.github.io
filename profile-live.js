@@ -1,7 +1,7 @@
 // Generated from Xalzeroph/Xalzeroph profile-data.json. Do not edit by hand.
 window.XALZEROPH_LIVE = Object.freeze({
   "contributionScene": {
-    "snapshotHash": "56dfe0c73a88d69d4da0427c25b3f3220e876dcb127941b73b68ba21256d8e61",
+    "snapshotHash": "0ff407a65e0fdd5886ba477ed9cf9343f1d416f4919a0648e5342af5a4139708",
     "cells": [
       {
         "dt": "2025-12-06",
@@ -2917,11 +2917,11 @@ window.XALZEROPH_LIVE = Object.freeze({
       },
       {
         "dt": "2026-12-05",
-        "count": 55,
+        "count": 80,
         "index": 369,
         "x": 1.12,
         "z": 17.86,
-        "h": 2.315463179471095
+        "h": 2.520898465906063
       }
     ],
     "route": [
@@ -8419,17 +8419,17 @@ window.XALZEROPH_LIVE = Object.freeze({
       [
         1.12,
         17.86,
-        2.9154631794710952
+        3.120898465906063
       ],
       [
         1.12,
         18.5,
-        3.0154631794710953
+        3.220898465906063
       ],
       [
         1.12,
         19.14,
-        3.0154631794710953
+        3.220898465906063
       ],
       [
         1.12,
@@ -8918,27 +8918,27 @@ window.XALZEROPH_LIVE = Object.freeze({
       0.900694806623233,
       0.9082997369545969,
       0.9165883120090212,
-      0.924957861628539,
+      0.9241061550874313,
       0.9400000000000001
     ],
     "travel": 0.94,
     "duration": 21.7
   },
-  "sceneBlobSha": "59a2568609a52d835cba1f92fe2072b3f8f16308",
-  "meshSignature": "ad0615b5f0bc20d60fb31051cc93cd2df49d3cda:e9fd637ba5c2f08f4607ee6bb7427cb2f9bc2729:19544c959bf94efdae61428c3297bf9b2396bcd8:0fe05ff173676985c669c449d351777260ae88ed",
+  "sceneBlobSha": "29b9289ba16c804810bd83a23b6db9bdf29f26f4",
+  "meshSignature": "ad0615b5f0bc20d60fb31051cc93cd2df49d3cda:e9fd637ba5c2f08f4607ee6bb7427cb2f9bc2729:f8b0d839f3efa2fe156bacef8b8f8f5aa1d5a0b0:4f3ed8f85bd81b20dd13fc8820972200e5974253",
   "meshes": {
     "theory-dark.mesh.gz": "ad0615b5f0bc20d60fb31051cc93cd2df49d3cda",
     "theory-light.mesh.gz": "e9fd637ba5c2f08f4607ee6bb7427cb2f9bc2729",
-    "works-dark.mesh.gz": "19544c959bf94efdae61428c3297bf9b2396bcd8",
-    "works-light.mesh.gz": "0fe05ff173676985c669c449d351777260ae88ed"
+    "works-dark.mesh.gz": "f8b0d839f3efa2fe156bacef8b8f8f5aa1d5a0b0",
+    "works-light.mesh.gz": "4f3ed8f85bd81b20dd13fc8820972200e5974253"
   },
   "version": 2,
   "sourceSchemaVersion": 14,
-  "snapshotHash": "56dfe0c73a88d69d4da0427c25b3f3220e876dcb127941b73b68ba21256d8e61",
+  "snapshotHash": "0ff407a65e0fdd5886ba477ed9cf9343f1d416f4919a0648e5342af5a4139708",
   "source": {
     "repository": "Xalzeroph/Xalzeroph",
     "ref": "main",
-    "revision": "2066f2ca92466c96f4c145d6adb6620aa1da5915",
+    "revision": "b67be14f5e6bf08c00e6995c4e060b7e870063e2",
     "path": "profile-data.json"
   },
   "identity": {
@@ -8946,16 +8946,16 @@ window.XALZEROPH_LIVE = Object.freeze({
     "name": "Zihan Xu",
     "bio": "Finding structure. Building systems.",
     "blog": "https://xalzeroph.github.io/",
-    "location": "Chengdu Sichuan",
+    "location": "Chengdu,Sichuan,China",
     "company": "",
     "hireable": true,
     "avatarUrl": "https://avatars.githubusercontent.com/u/203086430?v=4",
     "profileUrl": "https://github.com/Xalzeroph",
-    "followers": 4,
+    "followers": 5,
     "following": 6,
-    "publicRepos": 13,
+    "publicRepos": 14,
     "createdAt": "2025-03-13T09:21:31Z",
-    "updatedAt": "2026-12-04T15:59:36Z",
+    "updatedAt": "2026-12-05T19:36:14Z",
     "social": [
       {
         "provider": "generic",
@@ -8989,7 +8989,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "isFork": false,
         "archived": false,
         "stars": 5,
-        "forks": 2,
+        "forks": 3,
         "language": "TypeScript",
         "license": "Apache-2.0"
       },
@@ -9025,7 +9025,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "isFork": false,
         "archived": false,
         "stars": 1,
-        "forks": 0,
+        "forks": 1,
         "language": "Python",
         "license": "GPL-3.0"
       },
@@ -9045,6 +9045,22 @@ window.XALZEROPH_LIVE = Object.freeze({
   },
   "works": {
     "items": [
+      {
+        "kind": "project",
+        "repositoryClass": "infrastructure",
+        "upstream": null,
+        "title": "Xalzeroph",
+        "url": "https://github.com/Xalzeroph/Xalzeroph",
+        "description": "Research and engineering portfolio with automatically updated GitHub, ORCID and Hugging Face data.",
+        "date": "2026-12-05T19:46:04Z",
+        "homepage": "https://xalzeroph.github.io/",
+        "archived": false,
+        "language": "JavaScript",
+        "license": "",
+        "stars": 0,
+        "forks": 0,
+        "metadata": []
+      },
       {
         "kind": "project",
         "repositoryClass": "original",
@@ -9074,7 +9090,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "language": "Python",
         "license": "GPL-3.0",
         "stars": 1,
-        "forks": 0,
+        "forks": 1,
         "metadata": []
       },
       {
@@ -9202,7 +9218,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "url": "https://huggingface.co/datasets/Xalzeroph/vehicle-window-restoration-dataset",
         "description": "\n\t\n\t\t\n\t\n\t\n\t\tVehicle Window Restoration Dataset\n\t\n\nResearch data for vehicle-window and windshield image restoration, focused on two degradation factors:\n\nreflection contamination caused by glass surfaces;\nlow-light exposure and sensor degradation.\n\nThe project has two evaluation lines:\n\nSingle-frame restoration: recover the transmitted scene from one degraded image.\nMulti-frame/video restoration: use neighboring frames while preserving layer-aware temporal consistency.\n\n\n\t\n\t\t\n\t\n\t\n\t\tCurrent… See the full description on the dataset page: https://huggingface.co/datasets/Xalzeroph/vehicle-window-restoration-dataset.",
         "date": "2026-09-10T08:47:44.000Z",
-        "downloads": 38,
+        "downloads": 37,
         "likes": 0,
         "license": "",
         "metadata": []
@@ -9225,18 +9241,18 @@ window.XALZEROPH_LIVE = Object.freeze({
       },
       {
         "kind": "project",
-        "repositoryClass": "infrastructure",
+        "repositoryClass": "original",
         "upstream": null,
-        "title": "Xalzeroph",
-        "url": "https://github.com/Xalzeroph/Xalzeroph",
+        "title": "Xalzeroph-old",
+        "url": "https://github.com/Xalzeroph/Xalzeroph-old",
         "description": "Research and engineering portfolio with automatically updated GitHub, ORCID and Hugging Face data.",
         "date": "2026-09-02T01:04:59Z",
         "homepage": "https://xalzeroph.github.io/",
-        "archived": false,
+        "archived": true,
         "language": "JavaScript",
         "license": "",
-        "stars": 1,
-        "forks": 0,
+        "stars": null,
+        "forks": null,
         "metadata": []
       },
       {
@@ -9268,7 +9284,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "language": "TypeScript",
         "license": "Apache-2.0",
         "stars": 5,
-        "forks": 2,
+        "forks": 3,
         "metadata": []
       },
       {
@@ -9365,8 +9381,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-12-04T19:20:31Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.994669,
-          "orbitRadius": 0.534619,
+          "luminosity": 0.99143,
+          "orbitRadius": 0.534968,
           "orbitPhase": 0.29166,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -9432,7 +9448,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "references": null,
         "manifests": [],
         "stars": 1,
-        "forks": 0,
+        "forks": 1,
         "subscribers": 0,
         "openIssues": 0,
         "workflowHealth": {
@@ -9449,12 +9465,12 @@ window.XALZEROPH_LIVE = Object.freeze({
         "createdAt": "2026-12-02T14:03:09Z",
         "pushedAt": "2026-12-02T15:14:16Z",
         "physics": {
-          "mass": 2.098612,
-          "luminosity": 0.976835,
-          "orbitRadius": 0.536549,
+          "mass": 2.386294,
+          "luminosity": 0.973655,
+          "orbitRadius": 0.510454,
           "orbitPhase": 0.10905,
           "spectralClass": "Python",
-          "halo": 0.171573
+          "halo": 0.267949
         }
       },
       {
@@ -9538,8 +9554,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-11-26T09:13:25Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.927256,
-          "orbitRadius": 0.542022,
+          "luminosity": 0.924237,
+          "orbitRadius": 0.54236,
           "orbitPhase": 0.24143,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -9877,8 +9893,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-10-13T17:59:08Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.644584,
-          "orbitRadius": 0.576756,
+          "luminosity": 0.642485,
+          "orbitRadius": 0.57704,
           "orbitPhase": 0.46828,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -10014,8 +10030,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-09-21T03:05:43Z",
         "physics": {
           "mass": 2.94591,
-          "luminosity": 0.533843,
-          "orbitRadius": 0.525703,
+          "luminosity": 0.532105,
+          "orbitRadius": 0.525929,
           "orbitPhase": 0.39077,
           "spectralClass": "Rust",
           "halo": 0.333333
@@ -10114,7 +10130,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           }
         ],
         "stars": 5,
-        "forks": 2,
+        "forks": 3,
         "subscribers": 0,
         "openIssues": 1,
         "workflowHealth": {
@@ -10131,12 +10147,12 @@ window.XALZEROPH_LIVE = Object.freeze({
         "createdAt": "2026-08-29T16:31:53Z",
         "pushedAt": "2026-09-21T03:03:11Z",
         "physics": {
-          "mass": 3.564949,
-          "luminosity": 0.533835,
-          "orbitRadius": 0.477659,
+          "mass": 3.639057,
+          "luminosity": 0.532097,
+          "orbitRadius": 0.471581,
           "orbitPhase": 0.60238,
           "spectralClass": "TypeScript",
-          "halo": 0.477592
+          "halo": 0.5
         }
       },
       {
@@ -10250,8 +10266,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-05-23T10:05:48Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.195234,
-          "orbitRadius": 0.653111,
+          "luminosity": 0.194598,
+          "orbitRadius": 0.653255,
           "orbitPhase": 0.84223,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -11562,22 +11578,15 @@ window.XALZEROPH_LIVE = Object.freeze({
       "publishedAt": "2026-10-13T18:03:33Z",
       "prerelease": false
     },
-    "contributing": {
-      "repository": "isaac-sim/IsaacLab",
-      "number": 7901,
-      "title": "fix(physx): handle collection deletion events safely",
-      "url": "https://github.com/isaac-sim/IsaacLab/pull/7901",
-      "occurredAt": "2026-12-04T21:08:59Z",
-      "state": "CLOSED"
-    }
+    "contributing": null
   },
   "repositories": {
-    "checked": 13,
+    "checked": 14,
     "selected": [
       "Charterion",
       "AnchorBell",
-      "Structologics",
       "MCFig",
+      "Structologics",
       "vehicle-window-restoration",
       "Noetrium"
     ],
@@ -11592,7 +11601,7 @@ window.XALZEROPH_LIVE = Object.freeze({
     "totals": {
       "repos": 7,
       "stars": 13,
-      "forks": 2,
+      "forks": 4,
       "active30": 3
     },
     "inventory": [
@@ -11647,7 +11656,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         ],
         "language": "Python",
         "stars": 1,
-        "forks": 0,
+        "forks": 1,
         "subscribers": 0,
         "openIssues": 0,
         "sizeKiB": 252,
@@ -11796,7 +11805,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         ],
         "language": "TypeScript",
         "stars": 5,
-        "forks": 2,
+        "forks": 3,
         "subscribers": 0,
         "openIssues": 1,
         "sizeKiB": 908,
@@ -11842,6 +11851,17 @@ window.XALZEROPH_LIVE = Object.freeze({
         "updatedAt": "2026-12-04T04:00:14Z",
         "homepage": "",
         "license": "",
+        "repositoryClass": "original"
+      },
+      {
+        "name": "Xalzeroph-old",
+        "url": "https://github.com/Xalzeroph/Xalzeroph-old",
+        "description": "Research and engineering portfolio with automatically updated GitHub, ORCID and Hugging Face data.",
+        "language": "JavaScript",
+        "license": "",
+        "homepage": "https://xalzeroph.github.io/",
+        "createdAt": "2026-09-02T01:04:59Z",
+        "archived": true,
         "repositoryClass": "original"
       },
       {
@@ -11932,9 +11952,9 @@ window.XALZEROPH_LIVE = Object.freeze({
         "language": "JavaScript",
         "license": "",
         "homepage": "https://xalzeroph.github.io/",
-        "createdAt": "2026-09-02T01:04:59Z",
-        "pushedAt": "2026-12-05T09:19:14Z",
-        "stars": 1,
+        "createdAt": "2026-12-05T19:46:04Z",
+        "pushedAt": "2026-12-05T20:07:19Z",
+        "stars": 0,
         "forks": 0,
         "archived": false,
         "defaultBranch": "main",
@@ -11950,7 +11970,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "license": "",
         "homepage": "https://xalzeroph.github.io/",
         "createdAt": "2026-09-19T17:17:16Z",
-        "pushedAt": "2026-12-05T02:39:31Z",
+        "pushedAt": "2026-12-05T12:33:56Z",
         "stars": 1,
         "forks": 0,
         "archived": false,
@@ -12002,7 +12022,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         ],
         "language": "Python",
         "stars": 1,
-        "forks": 0,
+        "forks": 1,
         "pushedAt": "2026-12-02T15:14:16Z",
         "updatedAt": "2026-12-04T04:00:14Z",
         "homepage": "",
@@ -12115,7 +12135,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         ],
         "language": "TypeScript",
         "stars": 5,
-        "forks": 2,
+        "forks": 3,
         "pushedAt": "2026-09-21T03:03:11Z",
         "updatedAt": "2026-12-04T04:00:13Z",
         "homepage": "",
@@ -12152,7 +12172,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "from": "2025-12-06T00:00:00.000Z",
       "to": "2026-12-05T23:59:59.000Z",
       "summary": {
-        "total": 2127,
+        "total": 2152,
         "activeDays": 49,
         "maxDay": 491,
         "longestStreak": 15
@@ -13616,7 +13636,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         ],
         [
           "2026-12-05",
-          55
+          80
         ]
       ]
     },
@@ -13633,116 +13653,16 @@ window.XALZEROPH_LIVE = Object.freeze({
     "collaboration": {
       "contributorPortfolio": {
         "query": "author:Xalzeroph is:pr is:merged",
-        "searchTotal": 232,
-        "indexedMergedPullRequests": 232,
+        "searchTotal": 0,
+        "indexedMergedPullRequests": 0,
         "truncated": false,
         "internalNamespaces": [
           "xalzeroph"
         ],
         "namespacePolicy": "profile-root-derived-v1",
         "namespaceRoot": "xalzeroph",
-        "selectionBasis": "merged-prs+public-adoption",
-        "projects": [
-          {
-            "repository": "HKUDS/nanobot",
-            "owner": "HKUDS",
-            "name": "nanobot",
-            "url": "https://github.com/HKUDS/nanobot",
-            "description": "Your lightweight open-source personal agent.",
-            "language": "Python",
-            "stars": 50558,
-            "forks": 8803,
-            "topics": [
-              "agent-framework",
-              "ai-agent",
-              "ai-agents",
-              "chatbot",
-              "chatops",
-              "discord-bot",
-              "llm-agents",
-              "llms",
-              "local-llm",
-              "mcp",
-              "model-context-protocol",
-              "multi-agent",
-              "openai-compatible",
-              "openclaw",
-              "personal-ai-assistant",
-              "python",
-              "self-hosted",
-              "telegram-bot-ai-assistant",
-              "webui",
-              "workflow-automation"
-            ],
-            "archived": false,
-            "pushedAt": "2026-12-05T09:12:20Z",
-            "mergedPullRequests": 2,
-            "firstMergedAt": "2026-09-22T16:04:20Z",
-            "lastMergedAt": "2026-09-22T16:29:52Z",
-            "lastPullRequestNumber": 5867,
-            "lastPullRequestUrl": "https://github.com/HKUDS/nanobot/pull/5867",
-            "lastPullRequestTitle": "fix(files): decode BOM-marked text correctly",
-            "adoptionSignal": 59361,
-            "impactScore": 624.507885
-          },
-          {
-            "repository": "OpenHands/OpenHands",
-            "owner": "OpenHands",
-            "name": "OpenHands",
-            "url": "https://github.com/OpenHands/OpenHands",
-            "description": "🙌 OpenHands: AI-Driven Development",
-            "language": "TypeScript",
-            "stars": 94922,
-            "forks": 12741,
-            "topics": [
-              "agent",
-              "artificial-intelligence",
-              "chatgpt",
-              "claude-ai",
-              "cli",
-              "developer-tools",
-              "gpt",
-              "llm",
-              "openai"
-            ],
-            "archived": false,
-            "pushedAt": "2026-12-05T09:28:03Z",
-            "mergedPullRequests": 1,
-            "firstMergedAt": "2026-10-20T15:19:54Z",
-            "lastMergedAt": "2026-10-20T15:19:54Z",
-            "lastPullRequestNumber": 17544,
-            "lastPullRequestUrl": "https://github.com/OpenHands/OpenHands/pull/17544",
-            "lastPullRequestTitle": "ci(docker): verify agent server version in image",
-            "adoptionSignal": 107663,
-            "impactScore": 544.892575
-          },
-          {
-            "repository": "isaac-sim/IsaacLab",
-            "owner": "isaac-sim",
-            "name": "IsaacLab",
-            "url": "https://github.com/isaac-sim/IsaacLab",
-            "description": "Unified framework for robot learning with multi-physics/renderer support",
-            "language": "Python",
-            "stars": 8797,
-            "forks": 4044,
-            "topics": [
-              "isaac-sim",
-              "omniverse-kit-extension",
-              "robot-learning",
-              "robotics"
-            ],
-            "archived": false,
-            "pushedAt": "2026-12-05T05:07:35Z",
-            "mergedPullRequests": 2,
-            "firstMergedAt": "2026-09-21T07:06:59Z",
-            "lastMergedAt": "2026-09-22T07:44:12Z",
-            "lastPullRequestNumber": 7893,
-            "lastPullRequestUrl": "https://github.com/isaac-sim/IsaacLab/pull/7893",
-            "lastPullRequestTitle": "Fix DelayBuffer state mutation on invalid lag",
-            "adoptionSignal": 12841,
-            "impactScore": 462.567857
-          }
-        ]
+        "selectionBasis": "merged-prs-only",
+        "projects": []
       },
       "repositories": [
         {
@@ -13750,7 +13670,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/PrismarineJS/mineflayer",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 7840,
+          "stars": 7841,
           "commits": 0,
           "pullRequests": 10,
           "reviews": 0,
@@ -13761,7 +13681,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/isaac-sim/IsaacLab",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 8797,
+          "stars": 8798,
           "commits": 3,
           "pullRequests": 5,
           "reviews": 0,
@@ -13772,7 +13692,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/HKUDS/nanobot",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 50558,
+          "stars": 50563,
           "commits": 6,
           "pullRequests": 2,
           "reviews": 0,
@@ -13783,7 +13703,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/huggingface/lerobot",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 29247,
+          "stars": 29250,
           "commits": 0,
           "pullRequests": 4,
           "reviews": 0,
@@ -13794,7 +13714,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/browser-use/browser-harness",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 19385,
+          "stars": 19390,
           "commits": 0,
           "pullRequests": 3,
           "reviews": 0,
@@ -13805,7 +13725,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/OpenHands/OpenHands",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 94922,
+          "stars": 94946,
           "commits": 0,
           "pullRequests": 2,
           "reviews": 0,
@@ -13816,7 +13736,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/zai-org/Open-AutoGLM",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 26719,
+          "stars": 26722,
           "commits": 0,
           "pullRequests": 2,
           "reviews": 0,
@@ -13827,327 +13747,14 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/browser-use/jev-ultrafast",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 24864,
+          "stars": 24867,
           "commits": 0,
           "pullRequests": 1,
           "reviews": 0,
           "total": 1
         }
       ],
-      "recentPullRequests": [
-        {
-          "occurredAt": "2026-12-04T21:08:59Z",
-          "createdAt": "2026-09-19T11:17:08Z",
-          "url": "https://github.com/isaac-sim/IsaacLab/pull/7901",
-          "title": "fix(physx): handle collection deletion events safely",
-          "number": 7901,
-          "state": "CLOSED",
-          "mergedAt": "",
-          "repository": "isaac-sim/IsaacLab",
-          "repositoryUrl": "https://github.com/isaac-sim/IsaacLab",
-          "owner": "isaac-sim"
-        },
-        {
-          "occurredAt": "2026-12-02T16:16:08Z",
-          "createdAt": "2026-09-23T02:22:34Z",
-          "url": "https://github.com/browser-use/browser-harness/pull/835",
-          "title": "fix(ipc): preserve live Unix daemon endpoints",
-          "number": 835,
-          "state": "CLOSED",
-          "mergedAt": "",
-          "repository": "browser-use/browser-harness",
-          "repositoryUrl": "https://github.com/browser-use/browser-harness",
-          "owner": "browser-use"
-        },
-        {
-          "occurredAt": "2026-12-02T16:16:07Z",
-          "createdAt": "2026-09-23T02:22:12Z",
-          "url": "https://github.com/browser-use/browser-harness/pull/834",
-          "title": "fix(recorder): use event activity for idle rollover",
-          "number": 834,
-          "state": "CLOSED",
-          "mergedAt": "",
-          "repository": "browser-use/browser-harness",
-          "repositoryUrl": "https://github.com/browser-use/browser-harness",
-          "owner": "browser-use"
-        },
-        {
-          "occurredAt": "2026-12-02T16:16:06Z",
-          "createdAt": "2026-09-22T11:52:59Z",
-          "url": "https://github.com/browser-use/browser-harness/pull/832",
-          "title": "fix(paths): harden private directories on Windows",
-          "number": 832,
-          "state": "CLOSED",
-          "mergedAt": "",
-          "repository": "browser-use/browser-harness",
-          "repositoryUrl": "https://github.com/browser-use/browser-harness",
-          "owner": "browser-use"
-        },
-        {
-          "occurredAt": "2026-12-02T16:15:41Z",
-          "createdAt": "2026-09-23T02:15:21Z",
-          "url": "https://github.com/zai-org/Open-AutoGLM/pull/427",
-          "title": "fix(hdc): isolate screenshot temp files",
-          "number": 427,
-          "state": "CLOSED",
-          "mergedAt": "",
-          "repository": "zai-org/Open-AutoGLM",
-          "repositoryUrl": "https://github.com/zai-org/Open-AutoGLM",
-          "owner": "zai-org"
-        },
-        {
-          "occurredAt": "2026-12-02T16:15:40Z",
-          "createdAt": "2026-09-22T14:21:26Z",
-          "url": "https://github.com/zai-org/Open-AutoGLM/pull/425",
-          "title": "fix(adb): report failed app launches",
-          "number": 425,
-          "state": "CLOSED",
-          "mergedAt": "",
-          "repository": "zai-org/Open-AutoGLM",
-          "repositoryUrl": "https://github.com/zai-org/Open-AutoGLM",
-          "owner": "zai-org"
-        },
-        {
-          "occurredAt": "2026-12-02T16:15:15Z",
-          "createdAt": "2026-09-19T10:48:24Z",
-          "url": "https://github.com/OpenHands/OpenHands/pull/17542",
-          "title": "fix(cloud): retry failed sandbox resumes",
-          "number": 17542,
-          "state": "CLOSED",
-          "mergedAt": "",
-          "repository": "OpenHands/OpenHands",
-          "repositoryUrl": "https://github.com/OpenHands/OpenHands",
-          "owner": "OpenHands"
-        },
-        {
-          "occurredAt": "2026-11-17T12:10:56Z",
-          "createdAt": "2026-09-23T04:45:48Z",
-          "url": "https://github.com/PrismarineJS/mineflayer/pull/4150",
-          "title": "fix: remove stale sleep listener after bed timeout",
-          "number": 4150,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "PrismarineJS/mineflayer",
-          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
-          "owner": "PrismarineJS"
-        },
-        {
-          "occurredAt": "2026-10-20T22:23:39Z",
-          "createdAt": "2026-09-19T11:27:58Z",
-          "url": "https://github.com/OpenHands/OpenHands/pull/17544",
-          "title": "ci(docker): verify agent server version in image",
-          "number": 17544,
-          "state": "MERGED",
-          "mergedAt": "2026-10-20T15:19:54Z",
-          "repository": "OpenHands/OpenHands",
-          "repositoryUrl": "https://github.com/OpenHands/OpenHands",
-          "owner": "OpenHands"
-        },
-        {
-          "occurredAt": "2026-10-10T16:41:08Z",
-          "createdAt": "2026-09-23T07:08:52Z",
-          "url": "https://github.com/PrismarineJS/mineflayer/pull/4156",
-          "title": "fix(bed): remove sleep listener after timeout",
-          "number": 4156,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "PrismarineJS/mineflayer",
-          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
-          "owner": "PrismarineJS"
-        },
-        {
-          "occurredAt": "2026-10-10T16:41:02Z",
-          "createdAt": "2026-09-23T05:56:19Z",
-          "url": "https://github.com/PrismarineJS/mineflayer/pull/4153",
-          "title": "Fix empty title text components",
-          "number": 4153,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "PrismarineJS/mineflayer",
-          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
-          "owner": "PrismarineJS"
-        },
-        {
-          "occurredAt": "2026-10-10T16:41:01Z",
-          "createdAt": "2026-09-23T06:12:09Z",
-          "url": "https://github.com/PrismarineJS/mineflayer/pull/4155",
-          "title": "Restore book state after write failures",
-          "number": 4155,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "PrismarineJS/mineflayer",
-          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
-          "owner": "PrismarineJS"
-        },
-        {
-          "occurredAt": "2026-10-10T16:40:56Z",
-          "createdAt": "2026-09-23T06:07:59Z",
-          "url": "https://github.com/PrismarineJS/mineflayer/pull/4154",
-          "title": "Clear stale scoreboard display slots",
-          "number": 4154,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "PrismarineJS/mineflayer",
-          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
-          "owner": "PrismarineJS"
-        },
-        {
-          "occurredAt": "2026-10-10T16:40:48Z",
-          "createdAt": "2026-09-23T02:40:17Z",
-          "url": "https://github.com/PrismarineJS/mineflayer/pull/4149",
-          "title": "Fix overlapping chat patterns after partial pattern sets",
-          "number": 4149,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "PrismarineJS/mineflayer",
-          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
-          "owner": "PrismarineJS"
-        },
-        {
-          "occurredAt": "2026-10-10T16:40:34Z",
-          "createdAt": "2026-09-23T02:38:07Z",
-          "url": "https://github.com/PrismarineJS/mineflayer/pull/4148",
-          "title": "Fix entity placement wait after unrelated spawns",
-          "number": 4148,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "PrismarineJS/mineflayer",
-          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
-          "owner": "PrismarineJS"
-        },
-        {
-          "occurredAt": "2026-10-03T18:46:54Z",
-          "createdAt": "2026-09-23T04:48:02Z",
-          "url": "https://github.com/PrismarineJS/mineflayer/pull/4151",
-          "title": "fix: keep waiting for the placed entity",
-          "number": 4151,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "PrismarineJS/mineflayer",
-          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
-          "owner": "PrismarineJS"
-        },
-        {
-          "occurredAt": "2026-10-03T18:46:43Z",
-          "createdAt": "2026-09-18T10:46:51Z",
-          "url": "https://github.com/PrismarineJS/mineflayer/pull/4133",
-          "title": "Fix explosion damage calculations for non-player entity sizes",
-          "number": 4133,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "PrismarineJS/mineflayer",
-          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
-          "owner": "PrismarineJS"
-        },
-        {
-          "occurredAt": "2026-10-03T16:04:38Z",
-          "createdAt": "2026-09-23T04:54:31Z",
-          "url": "https://github.com/PrismarineJS/mineflayer/pull/4152",
-          "title": "fix: handle rejected creative slot clears",
-          "number": 4152,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "PrismarineJS/mineflayer",
-          "repositoryUrl": "https://github.com/PrismarineJS/mineflayer",
-          "owner": "PrismarineJS"
-        },
-        {
-          "occurredAt": "2026-10-02T22:42:38Z",
-          "createdAt": "2026-09-19T01:05:14Z",
-          "url": "https://github.com/huggingface/lerobot/pull/4680",
-          "title": "Fix programmatic policy loading of checkpoint processors",
-          "number": 4680,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "huggingface/lerobot",
-          "repositoryUrl": "https://github.com/huggingface/lerobot",
-          "owner": "huggingface"
-        },
-        {
-          "occurredAt": "2026-09-25T09:56:14Z",
-          "createdAt": "2026-09-19T11:24:24Z",
-          "url": "https://github.com/isaac-sim/IsaacLab/pull/7902",
-          "title": "fix(frame-transformer): keep duplicate implicit offsets distinct",
-          "number": 7902,
-          "state": "MERGED",
-          "mergedAt": "2026-09-21T07:06:59Z",
-          "repository": "isaac-sim/IsaacLab",
-          "repositoryUrl": "https://github.com/isaac-sim/IsaacLab",
-          "owner": "isaac-sim"
-        },
-        {
-          "occurredAt": "2026-09-23T02:04:06Z",
-          "createdAt": "2026-09-19T10:48:45Z",
-          "url": "https://github.com/huggingface/lerobot/pull/4683",
-          "title": "fix(record): persist action returned by robot",
-          "number": 4683,
-          "state": "OPEN",
-          "mergedAt": "",
-          "repository": "huggingface/lerobot",
-          "repositoryUrl": "https://github.com/huggingface/lerobot",
-          "owner": "huggingface"
-        },
-        {
-          "occurredAt": "2026-09-22T16:29:53Z",
-          "createdAt": "2026-09-22T13:50:58Z",
-          "url": "https://github.com/HKUDS/nanobot/pull/5867",
-          "title": "fix(files): decode BOM-marked text correctly",
-          "number": 5867,
-          "state": "MERGED",
-          "mergedAt": "2026-09-22T16:29:52Z",
-          "repository": "HKUDS/nanobot",
-          "repositoryUrl": "https://github.com/HKUDS/nanobot",
-          "owner": "HKUDS"
-        },
-        {
-          "occurredAt": "2026-09-22T16:04:20Z",
-          "createdAt": "2026-09-22T13:59:00Z",
-          "url": "https://github.com/HKUDS/nanobot/pull/5868",
-          "title": "fix(exec): invoke quoted Windows executable without arguments",
-          "number": 5868,
-          "state": "MERGED",
-          "mergedAt": "2026-09-22T16:04:20Z",
-          "repository": "HKUDS/nanobot",
-          "repositoryUrl": "https://github.com/HKUDS/nanobot",
-          "owner": "HKUDS"
-        },
-        {
-          "occurredAt": "2026-09-22T13:28:17Z",
-          "createdAt": "2026-09-22T13:26:17Z",
-          "url": "https://github.com/browser-use/jev-ultrafast/pull/121",
-          "title": "fix(browser): close target when initialization fails",
-          "number": 121,
-          "state": "CLOSED",
-          "mergedAt": "",
-          "repository": "browser-use/jev-ultrafast",
-          "repositoryUrl": "https://github.com/browser-use/jev-ultrafast",
-          "owner": "browser-use"
-        },
-        {
-          "occurredAt": "2026-09-22T07:44:12Z",
-          "createdAt": "2026-09-19T01:44:22Z",
-          "url": "https://github.com/isaac-sim/IsaacLab/pull/7893",
-          "title": "Fix DelayBuffer state mutation on invalid lag",
-          "number": 7893,
-          "state": "MERGED",
-          "mergedAt": "2026-09-22T07:44:12Z",
-          "repository": "isaac-sim/IsaacLab",
-          "repositoryUrl": "https://github.com/isaac-sim/IsaacLab",
-          "owner": "isaac-sim"
-        },
-        {
-          "occurredAt": "2026-09-22T04:47:28Z",
-          "createdAt": "2026-09-19T10:47:58Z",
-          "url": "https://github.com/isaac-sim/IsaacLab/pull/7898",
-          "title": "fix(camera): reject intrinsic matrix batch mismatches",
-          "number": 7898,
-          "state": "CLOSED",
-          "mergedAt": "",
-          "repository": "isaac-sim/IsaacLab",
-          "repositoryUrl": "https://github.com/isaac-sim/IsaacLab",
-          "owner": "isaac-sim"
-        }
-      ]
+      "recentPullRequests": []
     }
   },
   "languages": [
