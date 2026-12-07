@@ -8963,7 +8963,7 @@ window.XALZEROPH_LIVE = Object.freeze({
   "source": {
     "repository": "Xalzeroph/Xalzeroph",
     "ref": "main",
-    "revision": "cc5ed5d341adadcce033852c22d9b519fdb4e9c3",
+    "revision": "e56d01fe405fc9a47587c11f8ba80ccc098dbed4",
     "path": "profile-data.json"
   },
   "identity": {
