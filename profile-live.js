@@ -1,10 +1,58 @@
 // Generated from Xalzeroph/Xalzeroph profile-data.json. Do not edit by hand.
 window.XALZEROPH_LIVE = Object.freeze({
   "contributionScene": {
-    "snapshotHash": "8b691c327fbd73051ad98cc0020bce23c461118c1b2c9fc9baa5e393ced8618e",
+    "snapshotHash": "cf62dcd8dc851417df36006148ba42198f659d080752c9b6920a4f60fb5302b8",
     "cells": [
       {
-        "dt": "2025-12-07",
+        "dt": "2025-12-08",
+        "count": 0,
+        "index": 0,
+        "x": 0,
+        "z": 0,
+        "h": 0.075
+      },
+      {
+        "dt": "2025-12-09",
+        "count": 0,
+        "index": 1,
+        "x": 0,
+        "z": 1.28,
+        "h": 0.075
+      },
+      {
+        "dt": "2025-12-10",
+        "count": 0,
+        "index": 2,
+        "x": 0,
+        "z": 2.56,
+        "h": 0.075
+      },
+      {
+        "dt": "2025-12-11",
+        "count": 0,
+        "index": 3,
+        "x": 0,
+        "z": 3.84,
+        "h": 0.075
+      },
+      {
+        "dt": "2025-12-12",
+        "count": 0,
+        "index": 4,
+        "x": 0,
+        "z": 5.12,
+        "h": 0.075
+      },
+      {
+        "dt": "2025-12-13",
+        "count": 0,
+        "index": 5,
+        "x": 0,
+        "z": 6.4,
+        "h": 0.075
+      },
+      {
+        "dt": "2025-12-14",
         "count": 0,
         "index": 6,
         "x": 0,
@@ -12,7 +60,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-08",
+        "dt": "2025-12-15",
         "count": 0,
         "index": 7,
         "x": 1.12,
@@ -20,7 +68,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-09",
+        "dt": "2025-12-16",
         "count": 0,
         "index": 8,
         "x": 1.12,
@@ -28,7 +76,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-10",
+        "dt": "2025-12-17",
         "count": 0,
         "index": 9,
         "x": 1.12,
@@ -36,7 +84,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-11",
+        "dt": "2025-12-18",
         "count": 0,
         "index": 10,
         "x": 1.12,
@@ -44,7 +92,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-12",
+        "dt": "2025-12-19",
         "count": 0,
         "index": 11,
         "x": 1.12,
@@ -52,7 +100,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-13",
+        "dt": "2025-12-20",
         "count": 0,
         "index": 12,
         "x": 1.12,
@@ -60,7 +108,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-14",
+        "dt": "2025-12-21",
         "count": 0,
         "index": 13,
         "x": 1.12,
@@ -68,7 +116,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-15",
+        "dt": "2025-12-22",
         "count": 0,
         "index": 14,
         "x": 2.24,
@@ -76,7 +124,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-16",
+        "dt": "2025-12-23",
         "count": 0,
         "index": 15,
         "x": 2.24,
@@ -84,7 +132,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-17",
+        "dt": "2025-12-24",
         "count": 0,
         "index": 16,
         "x": 2.24,
@@ -92,7 +140,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-18",
+        "dt": "2025-12-25",
         "count": 0,
         "index": 17,
         "x": 2.24,
@@ -100,7 +148,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-19",
+        "dt": "2025-12-26",
         "count": 0,
         "index": 18,
         "x": 2.24,
@@ -108,7 +156,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-20",
+        "dt": "2025-12-27",
         "count": 0,
         "index": 19,
         "x": 2.24,
@@ -116,7 +164,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-21",
+        "dt": "2025-12-28",
         "count": 0,
         "index": 20,
         "x": 2.24,
@@ -124,7 +172,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-22",
+        "dt": "2025-12-29",
         "count": 0,
         "index": 21,
         "x": 3.3600000000000003,
@@ -132,7 +180,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-23",
+        "dt": "2025-12-30",
         "count": 0,
         "index": 22,
         "x": 3.3600000000000003,
@@ -140,7 +188,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-24",
+        "dt": "2025-12-31",
         "count": 0,
         "index": 23,
         "x": 3.3600000000000003,
@@ -148,7 +196,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-25",
+        "dt": "2026-01-01",
         "count": 0,
         "index": 24,
         "x": 3.3600000000000003,
@@ -156,7 +204,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-26",
+        "dt": "2026-01-02",
         "count": 0,
         "index": 25,
         "x": 3.3600000000000003,
@@ -164,7 +212,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-27",
+        "dt": "2026-01-03",
         "count": 0,
         "index": 26,
         "x": 3.3600000000000003,
@@ -172,7 +220,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-28",
+        "dt": "2026-01-04",
         "count": 0,
         "index": 27,
         "x": 3.3600000000000003,
@@ -180,7 +228,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-29",
+        "dt": "2026-01-05",
         "count": 0,
         "index": 28,
         "x": 4.48,
@@ -188,7 +236,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-30",
+        "dt": "2026-01-06",
         "count": 0,
         "index": 29,
         "x": 4.48,
@@ -196,7 +244,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2025-12-31",
+        "dt": "2026-01-07",
         "count": 0,
         "index": 30,
         "x": 4.48,
@@ -204,7 +252,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-01",
+        "dt": "2026-01-08",
         "count": 0,
         "index": 31,
         "x": 4.48,
@@ -212,7 +260,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-02",
+        "dt": "2026-01-09",
         "count": 0,
         "index": 32,
         "x": 4.48,
@@ -220,7 +268,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-03",
+        "dt": "2026-01-10",
         "count": 0,
         "index": 33,
         "x": 4.48,
@@ -228,7 +276,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-04",
+        "dt": "2026-01-11",
         "count": 0,
         "index": 34,
         "x": 4.48,
@@ -236,7 +284,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-05",
+        "dt": "2026-01-12",
         "count": 0,
         "index": 35,
         "x": 5.6000000000000005,
@@ -244,7 +292,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-06",
+        "dt": "2026-01-13",
         "count": 0,
         "index": 36,
         "x": 5.6000000000000005,
@@ -252,7 +300,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-07",
+        "dt": "2026-01-14",
         "count": 0,
         "index": 37,
         "x": 5.6000000000000005,
@@ -260,7 +308,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-08",
+        "dt": "2026-01-15",
         "count": 0,
         "index": 38,
         "x": 5.6000000000000005,
@@ -268,7 +316,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-09",
+        "dt": "2026-01-16",
         "count": 0,
         "index": 39,
         "x": 5.6000000000000005,
@@ -276,7 +324,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-10",
+        "dt": "2026-01-17",
         "count": 0,
         "index": 40,
         "x": 5.6000000000000005,
@@ -284,7 +332,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-11",
+        "dt": "2026-01-18",
         "count": 0,
         "index": 41,
         "x": 5.6000000000000005,
@@ -292,7 +340,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-12",
+        "dt": "2026-01-19",
         "count": 0,
         "index": 42,
         "x": 6.720000000000001,
@@ -300,7 +348,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-13",
+        "dt": "2026-01-20",
         "count": 0,
         "index": 43,
         "x": 6.720000000000001,
@@ -308,7 +356,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-14",
+        "dt": "2026-01-21",
         "count": 0,
         "index": 44,
         "x": 6.720000000000001,
@@ -316,7 +364,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-15",
+        "dt": "2026-01-22",
         "count": 0,
         "index": 45,
         "x": 6.720000000000001,
@@ -324,7 +372,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-16",
+        "dt": "2026-01-23",
         "count": 0,
         "index": 46,
         "x": 6.720000000000001,
@@ -332,7 +380,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-17",
+        "dt": "2026-01-24",
         "count": 0,
         "index": 47,
         "x": 6.720000000000001,
@@ -340,7 +388,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-18",
+        "dt": "2026-01-25",
         "count": 0,
         "index": 48,
         "x": 6.720000000000001,
@@ -348,7 +396,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-19",
+        "dt": "2026-01-26",
         "count": 0,
         "index": 49,
         "x": 7.840000000000001,
@@ -356,7 +404,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-20",
+        "dt": "2026-01-27",
         "count": 0,
         "index": 50,
         "x": 7.840000000000001,
@@ -364,7 +412,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-21",
+        "dt": "2026-01-28",
         "count": 0,
         "index": 51,
         "x": 7.840000000000001,
@@ -372,7 +420,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-22",
+        "dt": "2026-01-29",
         "count": 0,
         "index": 52,
         "x": 7.840000000000001,
@@ -380,7 +428,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-23",
+        "dt": "2026-01-30",
         "count": 0,
         "index": 53,
         "x": 7.840000000000001,
@@ -388,7 +436,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-24",
+        "dt": "2026-01-31",
         "count": 0,
         "index": 54,
         "x": 7.840000000000001,
@@ -396,7 +444,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-25",
+        "dt": "2026-02-01",
         "count": 0,
         "index": 55,
         "x": 7.840000000000001,
@@ -404,7 +452,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-26",
+        "dt": "2026-02-02",
         "count": 0,
         "index": 56,
         "x": 8.96,
@@ -412,7 +460,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-27",
+        "dt": "2026-02-03",
         "count": 0,
         "index": 57,
         "x": 8.96,
@@ -420,7 +468,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-28",
+        "dt": "2026-02-04",
         "count": 0,
         "index": 58,
         "x": 8.96,
@@ -428,7 +476,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-29",
+        "dt": "2026-02-05",
         "count": 0,
         "index": 59,
         "x": 8.96,
@@ -436,7 +484,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-30",
+        "dt": "2026-02-06",
         "count": 0,
         "index": 60,
         "x": 8.96,
@@ -444,7 +492,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-01-31",
+        "dt": "2026-02-07",
         "count": 0,
         "index": 61,
         "x": 8.96,
@@ -452,7 +500,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-01",
+        "dt": "2026-02-08",
         "count": 0,
         "index": 62,
         "x": 8.96,
@@ -460,7 +508,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-02",
+        "dt": "2026-02-09",
         "count": 0,
         "index": 63,
         "x": 10.080000000000002,
@@ -468,7 +516,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-03",
+        "dt": "2026-02-10",
         "count": 0,
         "index": 64,
         "x": 10.080000000000002,
@@ -476,7 +524,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-04",
+        "dt": "2026-02-11",
         "count": 0,
         "index": 65,
         "x": 10.080000000000002,
@@ -484,7 +532,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-05",
+        "dt": "2026-02-12",
         "count": 0,
         "index": 66,
         "x": 10.080000000000002,
@@ -492,7 +540,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-06",
+        "dt": "2026-02-13",
         "count": 0,
         "index": 67,
         "x": 10.080000000000002,
@@ -500,7 +548,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-07",
+        "dt": "2026-02-14",
         "count": 0,
         "index": 68,
         "x": 10.080000000000002,
@@ -508,7 +556,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-08",
+        "dt": "2026-02-15",
         "count": 0,
         "index": 69,
         "x": 10.080000000000002,
@@ -516,7 +564,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-09",
+        "dt": "2026-02-16",
         "count": 0,
         "index": 70,
         "x": 11.200000000000001,
@@ -524,7 +572,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-10",
+        "dt": "2026-02-17",
         "count": 0,
         "index": 71,
         "x": 11.200000000000001,
@@ -532,7 +580,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-11",
+        "dt": "2026-02-18",
         "count": 0,
         "index": 72,
         "x": 11.200000000000001,
@@ -540,7 +588,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-12",
+        "dt": "2026-02-19",
         "count": 0,
         "index": 73,
         "x": 11.200000000000001,
@@ -548,7 +596,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-13",
+        "dt": "2026-02-20",
         "count": 0,
         "index": 74,
         "x": 11.200000000000001,
@@ -556,7 +604,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-14",
+        "dt": "2026-02-21",
         "count": 0,
         "index": 75,
         "x": 11.200000000000001,
@@ -564,7 +612,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-15",
+        "dt": "2026-02-22",
         "count": 0,
         "index": 76,
         "x": 11.200000000000001,
@@ -572,7 +620,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-16",
+        "dt": "2026-02-23",
         "count": 0,
         "index": 77,
         "x": 12.32,
@@ -580,7 +628,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-17",
+        "dt": "2026-02-24",
         "count": 0,
         "index": 78,
         "x": 12.32,
@@ -588,7 +636,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-18",
+        "dt": "2026-02-25",
         "count": 0,
         "index": 79,
         "x": 12.32,
@@ -596,7 +644,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-19",
+        "dt": "2026-02-26",
         "count": 0,
         "index": 80,
         "x": 12.32,
@@ -604,7 +652,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-20",
+        "dt": "2026-02-27",
         "count": 0,
         "index": 81,
         "x": 12.32,
@@ -612,7 +660,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-21",
+        "dt": "2026-02-28",
         "count": 0,
         "index": 82,
         "x": 12.32,
@@ -620,7 +668,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-22",
+        "dt": "2026-03-01",
         "count": 0,
         "index": 83,
         "x": 12.32,
@@ -628,7 +676,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-23",
+        "dt": "2026-03-02",
         "count": 0,
         "index": 84,
         "x": 13.440000000000001,
@@ -636,7 +684,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-24",
+        "dt": "2026-03-03",
         "count": 0,
         "index": 85,
         "x": 13.440000000000001,
@@ -644,7 +692,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-25",
+        "dt": "2026-03-04",
         "count": 0,
         "index": 86,
         "x": 13.440000000000001,
@@ -652,15 +700,15 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-26",
-        "count": 0,
+        "dt": "2026-03-05",
+        "count": 2,
         "index": 87,
         "x": 13.440000000000001,
         "z": 3.84,
-        "h": 0.075
+        "h": 0.6864746164765154
       },
       {
-        "dt": "2026-02-27",
+        "dt": "2026-03-06",
         "count": 0,
         "index": 88,
         "x": 13.440000000000001,
@@ -668,7 +716,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-02-28",
+        "dt": "2026-03-07",
         "count": 0,
         "index": 89,
         "x": 13.440000000000001,
@@ -676,7 +724,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-01",
+        "dt": "2026-03-08",
         "count": 0,
         "index": 90,
         "x": 13.440000000000001,
@@ -684,7 +732,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-02",
+        "dt": "2026-03-09",
         "count": 0,
         "index": 91,
         "x": 14.560000000000002,
@@ -692,7 +740,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-03",
+        "dt": "2026-03-10",
         "count": 0,
         "index": 92,
         "x": 14.560000000000002,
@@ -700,7 +748,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-04",
+        "dt": "2026-03-11",
         "count": 0,
         "index": 93,
         "x": 14.560000000000002,
@@ -708,15 +756,15 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-05",
-        "count": 2,
+        "dt": "2026-03-12",
+        "count": 0,
         "index": 94,
         "x": 14.560000000000002,
         "z": 3.84,
-        "h": 0.6864746164765154
+        "h": 0.075
       },
       {
-        "dt": "2026-03-06",
+        "dt": "2026-03-13",
         "count": 0,
         "index": 95,
         "x": 14.560000000000002,
@@ -724,7 +772,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-07",
+        "dt": "2026-03-14",
         "count": 0,
         "index": 96,
         "x": 14.560000000000002,
@@ -732,7 +780,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-08",
+        "dt": "2026-03-15",
         "count": 0,
         "index": 97,
         "x": 14.560000000000002,
@@ -740,7 +788,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-09",
+        "dt": "2026-03-16",
         "count": 0,
         "index": 98,
         "x": 15.680000000000001,
@@ -748,7 +796,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-10",
+        "dt": "2026-03-17",
         "count": 0,
         "index": 99,
         "x": 15.680000000000001,
@@ -756,7 +804,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-11",
+        "dt": "2026-03-18",
         "count": 0,
         "index": 100,
         "x": 15.680000000000001,
@@ -764,7 +812,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-12",
+        "dt": "2026-03-19",
         "count": 0,
         "index": 101,
         "x": 15.680000000000001,
@@ -772,23 +820,23 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-13",
-        "count": 0,
+        "dt": "2026-03-20",
+        "count": 8,
         "index": 102,
         "x": 15.680000000000001,
         "z": 5.12,
-        "h": 0.075
+        "h": 1.2979492329530313
       },
       {
-        "dt": "2026-03-14",
-        "count": 0,
+        "dt": "2026-03-21",
+        "count": 2,
         "index": 103,
         "x": 15.680000000000001,
         "z": 6.4,
-        "h": 0.075
+        "h": 0.6864746164765154
       },
       {
-        "dt": "2026-03-15",
+        "dt": "2026-03-22",
         "count": 0,
         "index": 104,
         "x": 15.680000000000001,
@@ -796,7 +844,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-16",
+        "dt": "2026-03-23",
         "count": 0,
         "index": 105,
         "x": 16.8,
@@ -804,7 +852,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-17",
+        "dt": "2026-03-24",
         "count": 0,
         "index": 106,
         "x": 16.8,
@@ -812,7 +860,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-18",
+        "dt": "2026-03-25",
         "count": 0,
         "index": 107,
         "x": 16.8,
@@ -820,7 +868,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-19",
+        "dt": "2026-03-26",
         "count": 0,
         "index": 108,
         "x": 16.8,
@@ -828,23 +876,23 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-20",
-        "count": 8,
+        "dt": "2026-03-27",
+        "count": 0,
         "index": 109,
         "x": 16.8,
         "z": 5.12,
-        "h": 1.2979492329530313
+        "h": 0.075
       },
       {
-        "dt": "2026-03-21",
-        "count": 2,
+        "dt": "2026-03-28",
+        "count": 0,
         "index": 110,
         "x": 16.8,
         "z": 6.4,
-        "h": 0.6864746164765154
+        "h": 0.075
       },
       {
-        "dt": "2026-03-22",
+        "dt": "2026-03-29",
         "count": 0,
         "index": 111,
         "x": 16.8,
@@ -852,7 +900,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-23",
+        "dt": "2026-03-30",
         "count": 0,
         "index": 112,
         "x": 17.92,
@@ -860,7 +908,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-24",
+        "dt": "2026-03-31",
         "count": 0,
         "index": 113,
         "x": 17.92,
@@ -868,7 +916,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-25",
+        "dt": "2026-04-01",
         "count": 0,
         "index": 114,
         "x": 17.92,
@@ -876,7 +924,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-26",
+        "dt": "2026-04-02",
         "count": 0,
         "index": 115,
         "x": 17.92,
@@ -884,7 +932,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-27",
+        "dt": "2026-04-03",
         "count": 0,
         "index": 116,
         "x": 17.92,
@@ -892,7 +940,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-28",
+        "dt": "2026-04-04",
         "count": 0,
         "index": 117,
         "x": 17.92,
@@ -900,7 +948,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-29",
+        "dt": "2026-04-05",
         "count": 0,
         "index": 118,
         "x": 17.92,
@@ -908,7 +956,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-30",
+        "dt": "2026-04-06",
         "count": 0,
         "index": 119,
         "x": 19.040000000000003,
@@ -916,7 +964,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-03-31",
+        "dt": "2026-04-07",
         "count": 0,
         "index": 120,
         "x": 19.040000000000003,
@@ -924,7 +972,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-01",
+        "dt": "2026-04-08",
         "count": 0,
         "index": 121,
         "x": 19.040000000000003,
@@ -932,7 +980,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-02",
+        "dt": "2026-04-09",
         "count": 0,
         "index": 122,
         "x": 19.040000000000003,
@@ -940,7 +988,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-03",
+        "dt": "2026-04-10",
         "count": 0,
         "index": 123,
         "x": 19.040000000000003,
@@ -948,7 +996,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-04",
+        "dt": "2026-04-11",
         "count": 0,
         "index": 124,
         "x": 19.040000000000003,
@@ -956,7 +1004,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-05",
+        "dt": "2026-04-12",
         "count": 0,
         "index": 125,
         "x": 19.040000000000003,
@@ -964,7 +1012,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-06",
+        "dt": "2026-04-13",
         "count": 0,
         "index": 126,
         "x": 20.160000000000004,
@@ -972,7 +1020,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-07",
+        "dt": "2026-04-14",
         "count": 0,
         "index": 127,
         "x": 20.160000000000004,
@@ -980,7 +1028,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-08",
+        "dt": "2026-04-15",
         "count": 0,
         "index": 128,
         "x": 20.160000000000004,
@@ -988,7 +1036,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-09",
+        "dt": "2026-04-16",
         "count": 0,
         "index": 129,
         "x": 20.160000000000004,
@@ -996,7 +1044,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-10",
+        "dt": "2026-04-17",
         "count": 0,
         "index": 130,
         "x": 20.160000000000004,
@@ -1004,7 +1052,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-11",
+        "dt": "2026-04-18",
         "count": 0,
         "index": 131,
         "x": 20.160000000000004,
@@ -1012,7 +1060,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-12",
+        "dt": "2026-04-19",
         "count": 0,
         "index": 132,
         "x": 20.160000000000004,
@@ -1020,7 +1068,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-13",
+        "dt": "2026-04-20",
         "count": 0,
         "index": 133,
         "x": 21.28,
@@ -1028,7 +1076,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-14",
+        "dt": "2026-04-21",
         "count": 0,
         "index": 134,
         "x": 21.28,
@@ -1036,7 +1084,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-15",
+        "dt": "2026-04-22",
         "count": 0,
         "index": 135,
         "x": 21.28,
@@ -1044,7 +1092,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-16",
+        "dt": "2026-04-23",
         "count": 0,
         "index": 136,
         "x": 21.28,
@@ -1052,7 +1100,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-17",
+        "dt": "2026-04-24",
         "count": 0,
         "index": 137,
         "x": 21.28,
@@ -1060,7 +1108,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-18",
+        "dt": "2026-04-25",
         "count": 0,
         "index": 138,
         "x": 21.28,
@@ -1068,7 +1116,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-19",
+        "dt": "2026-04-26",
         "count": 0,
         "index": 139,
         "x": 21.28,
@@ -1076,7 +1124,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-20",
+        "dt": "2026-04-27",
         "count": 0,
         "index": 140,
         "x": 22.400000000000002,
@@ -1084,7 +1132,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-21",
+        "dt": "2026-04-28",
         "count": 0,
         "index": 141,
         "x": 22.400000000000002,
@@ -1092,7 +1140,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-22",
+        "dt": "2026-04-29",
         "count": 0,
         "index": 142,
         "x": 22.400000000000002,
@@ -1100,7 +1148,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-23",
+        "dt": "2026-04-30",
         "count": 0,
         "index": 143,
         "x": 22.400000000000002,
@@ -1108,7 +1156,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-24",
+        "dt": "2026-05-01",
         "count": 0,
         "index": 144,
         "x": 22.400000000000002,
@@ -1116,7 +1164,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-25",
+        "dt": "2026-05-02",
         "count": 0,
         "index": 145,
         "x": 22.400000000000002,
@@ -1124,7 +1172,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-26",
+        "dt": "2026-05-03",
         "count": 0,
         "index": 146,
         "x": 22.400000000000002,
@@ -1132,7 +1180,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-27",
+        "dt": "2026-05-04",
         "count": 0,
         "index": 147,
         "x": 23.520000000000003,
@@ -1140,7 +1188,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-28",
+        "dt": "2026-05-05",
         "count": 0,
         "index": 148,
         "x": 23.520000000000003,
@@ -1148,7 +1196,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-29",
+        "dt": "2026-05-06",
         "count": 0,
         "index": 149,
         "x": 23.520000000000003,
@@ -1156,7 +1204,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-04-30",
+        "dt": "2026-05-07",
         "count": 0,
         "index": 150,
         "x": 23.520000000000003,
@@ -1164,7 +1212,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-01",
+        "dt": "2026-05-08",
         "count": 0,
         "index": 151,
         "x": 23.520000000000003,
@@ -1172,7 +1220,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-02",
+        "dt": "2026-05-09",
         "count": 0,
         "index": 152,
         "x": 23.520000000000003,
@@ -1180,39 +1228,39 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-03",
-        "count": 0,
+        "dt": "2026-05-10",
+        "count": 1,
         "index": 153,
         "x": 23.520000000000003,
         "z": 7.68,
-        "h": 0.075
+        "h": 0.4607975290887294
       },
       {
-        "dt": "2026-05-04",
-        "count": 0,
+        "dt": "2026-05-11",
+        "count": 4,
         "index": 154,
         "x": 24.64,
         "z": 0,
-        "h": 0.075
+        "h": 0.9707941217292452
       },
       {
-        "dt": "2026-05-05",
-        "count": 0,
+        "dt": "2026-05-12",
+        "count": 38,
         "index": 155,
         "x": 24.64,
         "z": 1.28,
-        "h": 0.075
+        "h": 2.1140951162771433
       },
       {
-        "dt": "2026-05-06",
-        "count": 0,
+        "dt": "2026-05-13",
+        "count": 16,
         "index": 156,
         "x": 24.64,
         "z": 2.56,
-        "h": 0.075
+        "h": 1.6519330643963785
       },
       {
-        "dt": "2026-05-07",
+        "dt": "2026-05-14",
         "count": 0,
         "index": 157,
         "x": 24.64,
@@ -1220,55 +1268,55 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-08",
-        "count": 0,
+        "dt": "2026-05-15",
+        "count": 1,
         "index": 158,
         "x": 24.64,
         "z": 5.12,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-05-09",
-        "count": 0,
-        "index": 159,
-        "x": 24.64,
-        "z": 6.4,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-05-10",
-        "count": 1,
-        "index": 160,
-        "x": 24.64,
-        "z": 7.68,
         "h": 0.4607975290887294
       },
       {
-        "dt": "2026-05-11",
-        "count": 4,
+        "dt": "2026-05-16",
+        "count": 5,
+        "index": 159,
+        "x": 24.64,
+        "z": 6.4,
+        "h": 1.072272145565245
+      },
+      {
+        "dt": "2026-05-17",
+        "count": 13,
+        "index": 160,
+        "x": 24.64,
+        "z": 7.68,
+        "h": 1.5438681212936358
+      },
+      {
+        "dt": "2026-05-18",
+        "count": 0,
         "index": 161,
         "x": 25.76,
         "z": 0,
-        "h": 0.9707941217292452
+        "h": 0.075
       },
       {
-        "dt": "2026-05-12",
-        "count": 38,
+        "dt": "2026-05-19",
+        "count": 9,
         "index": 162,
         "x": 25.76,
         "z": 1.28,
-        "h": 2.1140951162771433
+        "h": 1.3565916508179747
       },
       {
-        "dt": "2026-05-13",
-        "count": 16,
+        "dt": "2026-05-20",
+        "count": 0,
         "index": 163,
         "x": 25.76,
         "z": 2.56,
-        "h": 1.6519330643963785
+        "h": 0.075
       },
       {
-        "dt": "2026-05-14",
+        "dt": "2026-05-21",
         "count": 0,
         "index": 164,
         "x": 25.76,
@@ -1276,31 +1324,31 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-15",
-        "count": 1,
+        "dt": "2026-05-22",
+        "count": 3,
         "index": 165,
         "x": 25.76,
         "z": 5.12,
-        "h": 0.4607975290887294
+        "h": 0.8465950581774587
       },
       {
-        "dt": "2026-05-16",
-        "count": 5,
+        "dt": "2026-05-23",
+        "count": 7,
         "index": 166,
         "x": 25.76,
         "z": 6.4,
-        "h": 1.072272145565245
+        "h": 1.232392587266188
       },
       {
-        "dt": "2026-05-17",
-        "count": 13,
+        "dt": "2026-05-24",
+        "count": 0,
         "index": 167,
         "x": 25.76,
         "z": 7.68,
-        "h": 1.5438681212936358
+        "h": 0.075
       },
       {
-        "dt": "2026-05-18",
+        "dt": "2026-05-25",
         "count": 0,
         "index": 168,
         "x": 26.880000000000003,
@@ -1308,15 +1356,15 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-19",
-        "count": 9,
+        "dt": "2026-05-26",
+        "count": 0,
         "index": 169,
         "x": 26.880000000000003,
         "z": 1.28,
-        "h": 1.3565916508179747
+        "h": 0.075
       },
       {
-        "dt": "2026-05-20",
+        "dt": "2026-05-27",
         "count": 0,
         "index": 170,
         "x": 26.880000000000003,
@@ -1324,7 +1372,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-21",
+        "dt": "2026-05-28",
         "count": 0,
         "index": 171,
         "x": 26.880000000000003,
@@ -1332,23 +1380,23 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-22",
-        "count": 3,
+        "dt": "2026-05-29",
+        "count": 0,
         "index": 172,
         "x": 26.880000000000003,
         "z": 5.12,
-        "h": 0.8465950581774587
+        "h": 0.075
       },
       {
-        "dt": "2026-05-23",
-        "count": 7,
+        "dt": "2026-05-30",
+        "count": 0,
         "index": 173,
         "x": 26.880000000000003,
         "z": 6.4,
-        "h": 1.232392587266188
+        "h": 0.075
       },
       {
-        "dt": "2026-05-24",
+        "dt": "2026-05-31",
         "count": 0,
         "index": 174,
         "x": 26.880000000000003,
@@ -1356,7 +1404,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-25",
+        "dt": "2026-06-01",
         "count": 0,
         "index": 175,
         "x": 28.000000000000004,
@@ -1364,7 +1412,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-26",
+        "dt": "2026-06-02",
         "count": 0,
         "index": 176,
         "x": 28.000000000000004,
@@ -1372,7 +1420,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-27",
+        "dt": "2026-06-03",
         "count": 0,
         "index": 177,
         "x": 28.000000000000004,
@@ -1380,7 +1428,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-28",
+        "dt": "2026-06-04",
         "count": 0,
         "index": 178,
         "x": 28.000000000000004,
@@ -1388,7 +1436,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-29",
+        "dt": "2026-06-05",
         "count": 0,
         "index": 179,
         "x": 28.000000000000004,
@@ -1396,7 +1444,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-30",
+        "dt": "2026-06-06",
         "count": 0,
         "index": 180,
         "x": 28.000000000000004,
@@ -1404,7 +1452,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-05-31",
+        "dt": "2026-06-07",
         "count": 0,
         "index": 181,
         "x": 28.000000000000004,
@@ -1412,7 +1460,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-01",
+        "dt": "2026-06-08",
         "count": 0,
         "index": 182,
         "x": 29.120000000000005,
@@ -1420,7 +1468,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-02",
+        "dt": "2026-06-09",
         "count": 0,
         "index": 183,
         "x": 29.120000000000005,
@@ -1428,7 +1476,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-03",
+        "dt": "2026-06-10",
         "count": 0,
         "index": 184,
         "x": 29.120000000000005,
@@ -1436,7 +1484,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-04",
+        "dt": "2026-06-11",
         "count": 0,
         "index": 185,
         "x": 29.120000000000005,
@@ -1444,7 +1492,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-05",
+        "dt": "2026-06-12",
         "count": 0,
         "index": 186,
         "x": 29.120000000000005,
@@ -1452,7 +1500,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-06",
+        "dt": "2026-06-13",
         "count": 0,
         "index": 187,
         "x": 29.120000000000005,
@@ -1460,23 +1508,23 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-07",
-        "count": 0,
+        "dt": "2026-06-14",
+        "count": 1,
         "index": 188,
         "x": 29.120000000000005,
         "z": 7.68,
-        "h": 0.075
+        "h": 0.4607975290887294
       },
       {
-        "dt": "2026-06-08",
-        "count": 0,
+        "dt": "2026-06-15",
+        "count": 1,
         "index": 189,
         "x": 29.120000000000005,
         "z": 11.46,
-        "h": 0.075
+        "h": 0.4607975290887294
       },
       {
-        "dt": "2026-06-09",
+        "dt": "2026-06-16",
         "count": 0,
         "index": 190,
         "x": 29.120000000000005,
@@ -1484,7 +1532,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-10",
+        "dt": "2026-06-17",
         "count": 0,
         "index": 191,
         "x": 29.120000000000005,
@@ -1492,15 +1540,15 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-11",
-        "count": 0,
+        "dt": "2026-06-18",
+        "count": 1,
         "index": 192,
         "x": 29.120000000000005,
         "z": 15.3,
-        "h": 0.075
+        "h": 0.4607975290887294
       },
       {
-        "dt": "2026-06-12",
+        "dt": "2026-06-19",
         "count": 0,
         "index": 193,
         "x": 29.120000000000005,
@@ -1508,7 +1556,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-13",
+        "dt": "2026-06-20",
         "count": 0,
         "index": 194,
         "x": 29.120000000000005,
@@ -1516,23 +1564,23 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-14",
-        "count": 1,
+        "dt": "2026-06-21",
+        "count": 0,
         "index": 195,
         "x": 29.120000000000005,
         "z": 19.14,
-        "h": 0.4607975290887294
+        "h": 0.075
       },
       {
-        "dt": "2026-06-15",
-        "count": 1,
+        "dt": "2026-06-22",
+        "count": 0,
         "index": 196,
         "x": 28.000000000000004,
         "z": 11.46,
-        "h": 0.4607975290887294
+        "h": 0.075
       },
       {
-        "dt": "2026-06-16",
+        "dt": "2026-06-23",
         "count": 0,
         "index": 197,
         "x": 28.000000000000004,
@@ -1540,7 +1588,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-17",
+        "dt": "2026-06-24",
         "count": 0,
         "index": 198,
         "x": 28.000000000000004,
@@ -1548,15 +1596,15 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-18",
-        "count": 1,
+        "dt": "2026-06-25",
+        "count": 0,
         "index": 199,
         "x": 28.000000000000004,
         "z": 15.3,
-        "h": 0.4607975290887294
+        "h": 0.075
       },
       {
-        "dt": "2026-06-19",
+        "dt": "2026-06-26",
         "count": 0,
         "index": 200,
         "x": 28.000000000000004,
@@ -1564,7 +1612,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-20",
+        "dt": "2026-06-27",
         "count": 0,
         "index": 201,
         "x": 28.000000000000004,
@@ -1572,7 +1620,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-21",
+        "dt": "2026-06-28",
         "count": 0,
         "index": 202,
         "x": 28.000000000000004,
@@ -1580,7 +1628,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-22",
+        "dt": "2026-06-29",
         "count": 0,
         "index": 203,
         "x": 26.880000000000003,
@@ -1588,7 +1636,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-23",
+        "dt": "2026-06-30",
         "count": 0,
         "index": 204,
         "x": 26.880000000000003,
@@ -1596,7 +1644,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-24",
+        "dt": "2026-07-01",
         "count": 0,
         "index": 205,
         "x": 26.880000000000003,
@@ -1604,7 +1652,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-25",
+        "dt": "2026-07-02",
         "count": 0,
         "index": 206,
         "x": 26.880000000000003,
@@ -1612,7 +1660,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-26",
+        "dt": "2026-07-03",
         "count": 0,
         "index": 207,
         "x": 26.880000000000003,
@@ -1620,7 +1668,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-27",
+        "dt": "2026-07-04",
         "count": 0,
         "index": 208,
         "x": 26.880000000000003,
@@ -1628,7 +1676,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-28",
+        "dt": "2026-07-05",
         "count": 0,
         "index": 209,
         "x": 26.880000000000003,
@@ -1636,7 +1684,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-29",
+        "dt": "2026-07-06",
         "count": 0,
         "index": 210,
         "x": 25.76,
@@ -1644,7 +1692,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-06-30",
+        "dt": "2026-07-07",
         "count": 0,
         "index": 211,
         "x": 25.76,
@@ -1652,7 +1700,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-01",
+        "dt": "2026-07-08",
         "count": 0,
         "index": 212,
         "x": 25.76,
@@ -1660,7 +1708,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-02",
+        "dt": "2026-07-09",
         "count": 0,
         "index": 213,
         "x": 25.76,
@@ -1668,7 +1716,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-03",
+        "dt": "2026-07-10",
         "count": 0,
         "index": 214,
         "x": 25.76,
@@ -1676,7 +1724,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-04",
+        "dt": "2026-07-11",
         "count": 0,
         "index": 215,
         "x": 25.76,
@@ -1684,7 +1732,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-05",
+        "dt": "2026-07-12",
         "count": 0,
         "index": 216,
         "x": 25.76,
@@ -1692,7 +1740,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-06",
+        "dt": "2026-07-13",
         "count": 0,
         "index": 217,
         "x": 24.64,
@@ -1700,7 +1748,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-07",
+        "dt": "2026-07-14",
         "count": 0,
         "index": 218,
         "x": 24.64,
@@ -1708,7 +1756,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-08",
+        "dt": "2026-07-15",
         "count": 0,
         "index": 219,
         "x": 24.64,
@@ -1716,7 +1764,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-09",
+        "dt": "2026-07-16",
         "count": 0,
         "index": 220,
         "x": 24.64,
@@ -1724,7 +1772,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-10",
+        "dt": "2026-07-17",
         "count": 0,
         "index": 221,
         "x": 24.64,
@@ -1732,7 +1780,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-11",
+        "dt": "2026-07-18",
         "count": 0,
         "index": 222,
         "x": 24.64,
@@ -1740,7 +1788,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-12",
+        "dt": "2026-07-19",
         "count": 0,
         "index": 223,
         "x": 24.64,
@@ -1748,7 +1796,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-13",
+        "dt": "2026-07-20",
         "count": 0,
         "index": 224,
         "x": 23.520000000000003,
@@ -1756,7 +1804,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-14",
+        "dt": "2026-07-21",
         "count": 0,
         "index": 225,
         "x": 23.520000000000003,
@@ -1764,7 +1812,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-15",
+        "dt": "2026-07-22",
         "count": 0,
         "index": 226,
         "x": 23.520000000000003,
@@ -1772,7 +1820,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-16",
+        "dt": "2026-07-23",
         "count": 0,
         "index": 227,
         "x": 23.520000000000003,
@@ -1780,7 +1828,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-17",
+        "dt": "2026-07-24",
         "count": 0,
         "index": 228,
         "x": 23.520000000000003,
@@ -1788,7 +1836,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-18",
+        "dt": "2026-07-25",
         "count": 0,
         "index": 229,
         "x": 23.520000000000003,
@@ -1796,7 +1844,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-19",
+        "dt": "2026-07-26",
         "count": 0,
         "index": 230,
         "x": 23.520000000000003,
@@ -1804,7 +1852,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-20",
+        "dt": "2026-07-27",
         "count": 0,
         "index": 231,
         "x": 22.400000000000002,
@@ -1812,7 +1860,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-21",
+        "dt": "2026-07-28",
         "count": 0,
         "index": 232,
         "x": 22.400000000000002,
@@ -1820,7 +1868,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-22",
+        "dt": "2026-07-29",
         "count": 0,
         "index": 233,
         "x": 22.400000000000002,
@@ -1828,7 +1876,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-23",
+        "dt": "2026-07-30",
         "count": 0,
         "index": 234,
         "x": 22.400000000000002,
@@ -1836,7 +1884,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-24",
+        "dt": "2026-07-31",
         "count": 0,
         "index": 235,
         "x": 22.400000000000002,
@@ -1844,7 +1892,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-25",
+        "dt": "2026-08-01",
         "count": 0,
         "index": 236,
         "x": 22.400000000000002,
@@ -1852,7 +1900,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-26",
+        "dt": "2026-08-02",
         "count": 0,
         "index": 237,
         "x": 22.400000000000002,
@@ -1860,7 +1908,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-27",
+        "dt": "2026-08-03",
         "count": 0,
         "index": 238,
         "x": 21.28,
@@ -1868,7 +1916,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-28",
+        "dt": "2026-08-04",
         "count": 0,
         "index": 239,
         "x": 21.28,
@@ -1876,7 +1924,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-29",
+        "dt": "2026-08-05",
         "count": 0,
         "index": 240,
         "x": 21.28,
@@ -1884,7 +1932,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-30",
+        "dt": "2026-08-06",
         "count": 0,
         "index": 241,
         "x": 21.28,
@@ -1892,7 +1940,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-07-31",
+        "dt": "2026-08-07",
         "count": 0,
         "index": 242,
         "x": 21.28,
@@ -1900,7 +1948,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-01",
+        "dt": "2026-08-08",
         "count": 0,
         "index": 243,
         "x": 21.28,
@@ -1908,7 +1956,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-02",
+        "dt": "2026-08-09",
         "count": 0,
         "index": 244,
         "x": 21.28,
@@ -1916,7 +1964,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-03",
+        "dt": "2026-08-10",
         "count": 0,
         "index": 245,
         "x": 20.160000000000004,
@@ -1924,7 +1972,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-04",
+        "dt": "2026-08-11",
         "count": 0,
         "index": 246,
         "x": 20.160000000000004,
@@ -1932,7 +1980,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-05",
+        "dt": "2026-08-12",
         "count": 0,
         "index": 247,
         "x": 20.160000000000004,
@@ -1940,7 +1988,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-06",
+        "dt": "2026-08-13",
         "count": 0,
         "index": 248,
         "x": 20.160000000000004,
@@ -1948,7 +1996,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-07",
+        "dt": "2026-08-14",
         "count": 0,
         "index": 249,
         "x": 20.160000000000004,
@@ -1956,7 +2004,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-08",
+        "dt": "2026-08-15",
         "count": 0,
         "index": 250,
         "x": 20.160000000000004,
@@ -1964,7 +2012,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-09",
+        "dt": "2026-08-16",
         "count": 0,
         "index": 251,
         "x": 20.160000000000004,
@@ -1972,7 +2020,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-10",
+        "dt": "2026-08-17",
         "count": 0,
         "index": 252,
         "x": 19.040000000000003,
@@ -1980,7 +2028,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-11",
+        "dt": "2026-08-18",
         "count": 0,
         "index": 253,
         "x": 19.040000000000003,
@@ -1988,7 +2036,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-12",
+        "dt": "2026-08-19",
         "count": 0,
         "index": 254,
         "x": 19.040000000000003,
@@ -1996,7 +2044,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-13",
+        "dt": "2026-08-20",
         "count": 0,
         "index": 255,
         "x": 19.040000000000003,
@@ -2004,7 +2052,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-14",
+        "dt": "2026-08-21",
         "count": 0,
         "index": 256,
         "x": 19.040000000000003,
@@ -2012,7 +2060,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-15",
+        "dt": "2026-08-22",
         "count": 0,
         "index": 257,
         "x": 19.040000000000003,
@@ -2020,7 +2068,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-16",
+        "dt": "2026-08-23",
         "count": 0,
         "index": 258,
         "x": 19.040000000000003,
@@ -2028,7 +2076,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-17",
+        "dt": "2026-08-24",
         "count": 0,
         "index": 259,
         "x": 17.92,
@@ -2036,7 +2084,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-18",
+        "dt": "2026-08-25",
         "count": 0,
         "index": 260,
         "x": 17.92,
@@ -2044,7 +2092,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-19",
+        "dt": "2026-08-26",
         "count": 0,
         "index": 261,
         "x": 17.92,
@@ -2052,7 +2100,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-20",
+        "dt": "2026-08-27",
         "count": 0,
         "index": 262,
         "x": 17.92,
@@ -2060,231 +2108,231 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-08-21",
-        "count": 0,
-        "index": 263,
-        "x": 17.92,
-        "z": 16.580000000000002,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-08-22",
-        "count": 0,
-        "index": 264,
-        "x": 17.92,
-        "z": 17.86,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-08-23",
-        "count": 0,
-        "index": 265,
-        "x": 17.92,
-        "z": 19.14,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-08-24",
-        "count": 0,
-        "index": 266,
-        "x": 16.8,
-        "z": 11.46,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-08-25",
-        "count": 0,
-        "index": 267,
-        "x": 16.8,
-        "z": 12.74,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-08-26",
-        "count": 0,
-        "index": 268,
-        "x": 16.8,
-        "z": 14.020000000000001,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-08-27",
-        "count": 0,
-        "index": 269,
-        "x": 16.8,
-        "z": 15.3,
-        "h": 0.075
-      },
-      {
         "dt": "2026-08-28",
         "count": 1,
-        "index": 270,
-        "x": 16.8,
+        "index": 263,
+        "x": 17.92,
         "z": 16.580000000000002,
         "h": 0.4607975290887294
       },
       {
         "dt": "2026-08-29",
         "count": 2,
-        "index": 271,
-        "x": 16.8,
+        "index": 264,
+        "x": 17.92,
         "z": 17.86,
         "h": 0.6864746164765154
       },
       {
         "dt": "2026-08-30",
         "count": 18,
-        "index": 272,
-        "x": 16.8,
+        "index": 265,
+        "x": 17.92,
         "z": 19.14,
         "h": 1.7138399384345657
       },
       {
         "dt": "2026-08-31",
         "count": 14,
-        "index": 273,
-        "x": 15.680000000000001,
+        "index": 266,
+        "x": 16.8,
         "z": 11.46,
         "h": 1.5822687382057607
       },
       {
         "dt": "2026-09-01",
         "count": 103,
-        "index": 274,
-        "x": 15.680000000000001,
+        "index": 267,
+        "x": 16.8,
         "z": 12.74,
         "h": 2.660013087066816
       },
       {
         "dt": "2026-09-02",
         "count": 56,
-        "index": 275,
-        "x": 15.680000000000001,
+        "index": 268,
+        "x": 16.8,
         "z": 14.020000000000001,
         "h": 2.3253145549110816
       },
       {
         "dt": "2026-09-03",
         "count": 16,
-        "index": 276,
-        "x": 15.680000000000001,
+        "index": 269,
+        "x": 16.8,
         "z": 15.3,
         "h": 1.6519330643963785
       },
       {
         "dt": "2026-09-04",
         "count": 3,
-        "index": 277,
-        "x": 15.680000000000001,
+        "index": 270,
+        "x": 16.8,
         "z": 16.580000000000002,
         "h": 0.8465950581774587
       },
       {
         "dt": "2026-09-05",
         "count": 28,
-        "index": 278,
-        "x": 15.680000000000001,
+        "index": 271,
+        "x": 16.8,
         "z": 17.86,
         "h": 1.9491970642802243
       },
       {
         "dt": "2026-09-06",
         "count": 20,
-        "index": 279,
-        "x": 15.680000000000001,
+        "index": 272,
+        "x": 16.8,
         "z": 19.14,
         "h": 1.7695452086814218
       },
       {
         "dt": "2026-09-07",
         "count": 13,
-        "index": 280,
-        "x": 14.560000000000002,
+        "index": 273,
+        "x": 15.680000000000001,
         "z": 11.46,
         "h": 1.5438681212936358
       },
       {
         "dt": "2026-09-08",
         "count": 154,
-        "index": 281,
-        "x": 14.560000000000002,
+        "index": 274,
+        "x": 15.680000000000001,
         "z": 12.74,
         "h": 2.882110816897002
       },
       {
         "dt": "2026-09-09",
         "count": 69,
-        "index": 282,
-        "x": 14.560000000000002,
+        "index": 275,
+        "x": 15.680000000000001,
         "z": 14.020000000000001,
         "h": 2.4396622430228816
       },
       {
         "dt": "2026-09-10",
         "count": 57,
-        "index": 283,
-        "x": 14.560000000000002,
+        "index": 276,
+        "x": 15.680000000000001,
         "z": 15.3,
         "h": 2.3349945933689535
       },
       {
         "dt": "2026-09-11",
         "count": 17,
-        "index": 284,
-        "x": 14.560000000000002,
+        "index": 277,
+        "x": 15.680000000000001,
         "z": 16.580000000000002,
         "h": 1.6837467620417603
       },
       {
         "dt": "2026-09-12",
         "count": 0,
-        "index": 285,
-        "x": 14.560000000000002,
+        "index": 278,
+        "x": 15.680000000000001,
         "z": 17.86,
         "h": 0.075
       },
       {
         "dt": "2026-09-13",
         "count": 0,
-        "index": 286,
-        "x": 14.560000000000002,
+        "index": 279,
+        "x": 15.680000000000001,
         "z": 19.14,
         "h": 0.075
       },
       {
         "dt": "2026-09-14",
         "count": 0,
-        "index": 287,
-        "x": 13.440000000000001,
+        "index": 280,
+        "x": 14.560000000000002,
         "z": 11.46,
         "h": 0.075
       },
       {
         "dt": "2026-09-15",
         "count": 3,
-        "index": 288,
-        "x": 13.440000000000001,
+        "index": 281,
+        "x": 14.560000000000002,
         "z": 12.74,
         "h": 0.8465950581774587
       },
       {
         "dt": "2026-09-16",
         "count": 1,
-        "index": 289,
-        "x": 13.440000000000001,
+        "index": 282,
+        "x": 14.560000000000002,
         "z": 14.020000000000001,
         "h": 0.4607975290887294
       },
       {
         "dt": "2026-09-17",
         "count": 0,
-        "index": 290,
-        "x": 13.440000000000001,
+        "index": 283,
+        "x": 14.560000000000002,
         "z": 15.3,
         "h": 0.075
       },
       {
         "dt": "2026-09-18",
+        "count": 3,
+        "index": 284,
+        "x": 14.560000000000002,
+        "z": 16.580000000000002,
+        "h": 0.8465950581774587
+      },
+      {
+        "dt": "2026-09-19",
+        "count": 47,
+        "index": 285,
+        "x": 14.560000000000002,
+        "z": 17.86,
+        "h": 2.2296647328314334
+      },
+      {
+        "dt": "2026-09-20",
+        "count": 341,
+        "index": 286,
+        "x": 14.560000000000002,
+        "z": 19.14,
+        "h": 3.3225867004763265
+      },
+      {
+        "dt": "2026-09-21",
+        "count": 491,
+        "index": 287,
+        "x": 13.440000000000001,
+        "z": 11.46,
+        "h": 3.5250000000000004
+      },
+      {
+        "dt": "2026-09-22",
+        "count": 146,
+        "index": 288,
+        "x": 13.440000000000001,
+        "z": 12.74,
+        "h": 2.852615800886328
+      },
+      {
+        "dt": "2026-09-23",
+        "count": 81,
+        "index": 289,
+        "x": 13.440000000000001,
+        "z": 14.020000000000001,
+        "h": 2.527727854434756
+      },
+      {
+        "dt": "2026-09-24",
+        "count": 6,
+        "index": 290,
+        "x": 13.440000000000001,
+        "z": 15.3,
+        "h": 1.1580705922049062
+      },
+      {
+        "dt": "2026-09-25",
         "count": 3,
         "index": 291,
         "x": 13.440000000000001,
@@ -2292,63 +2340,63 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.8465950581774587
       },
       {
-        "dt": "2026-09-19",
-        "count": 47,
+        "dt": "2026-09-26",
+        "count": 0,
         "index": 292,
         "x": 13.440000000000001,
         "z": 17.86,
-        "h": 2.2296647328314334
+        "h": 0.075
       },
       {
-        "dt": "2026-09-20",
-        "count": 341,
+        "dt": "2026-09-27",
+        "count": 0,
         "index": 293,
         "x": 13.440000000000001,
         "z": 19.14,
-        "h": 3.3225867004763265
+        "h": 0.075
       },
       {
-        "dt": "2026-09-21",
-        "count": 491,
+        "dt": "2026-09-28",
+        "count": 0,
         "index": 294,
         "x": 12.32,
         "z": 11.46,
-        "h": 3.5250000000000004
+        "h": 0.075
       },
       {
-        "dt": "2026-09-22",
-        "count": 146,
+        "dt": "2026-09-29",
+        "count": 0,
         "index": 295,
         "x": 12.32,
         "z": 12.74,
-        "h": 2.852615800886328
+        "h": 0.075
       },
       {
-        "dt": "2026-09-23",
-        "count": 81,
+        "dt": "2026-09-30",
+        "count": 0,
         "index": 296,
         "x": 12.32,
         "z": 14.020000000000001,
-        "h": 2.527727854434756
+        "h": 0.075
       },
       {
-        "dt": "2026-09-24",
-        "count": 6,
+        "dt": "2026-10-01",
+        "count": 0,
         "index": 297,
         "x": 12.32,
         "z": 15.3,
-        "h": 1.1580705922049062
+        "h": 0.075
       },
       {
-        "dt": "2026-09-25",
-        "count": 3,
+        "dt": "2026-10-02",
+        "count": 0,
         "index": 298,
         "x": 12.32,
         "z": 16.580000000000002,
-        "h": 0.8465950581774587
+        "h": 0.075
       },
       {
-        "dt": "2026-09-26",
+        "dt": "2026-10-03",
         "count": 0,
         "index": 299,
         "x": 12.32,
@@ -2356,7 +2404,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-09-27",
+        "dt": "2026-10-04",
         "count": 0,
         "index": 300,
         "x": 12.32,
@@ -2364,7 +2412,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-09-28",
+        "dt": "2026-10-05",
         "count": 0,
         "index": 301,
         "x": 11.200000000000001,
@@ -2372,7 +2420,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-09-29",
+        "dt": "2026-10-06",
         "count": 0,
         "index": 302,
         "x": 11.200000000000001,
@@ -2380,7 +2428,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-09-30",
+        "dt": "2026-10-07",
         "count": 0,
         "index": 303,
         "x": 11.200000000000001,
@@ -2388,7 +2436,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-01",
+        "dt": "2026-10-08",
         "count": 0,
         "index": 304,
         "x": 11.200000000000001,
@@ -2396,7 +2444,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-02",
+        "dt": "2026-10-09",
         "count": 0,
         "index": 305,
         "x": 11.200000000000001,
@@ -2404,7 +2452,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-03",
+        "dt": "2026-10-10",
         "count": 0,
         "index": 306,
         "x": 11.200000000000001,
@@ -2412,7 +2460,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-04",
+        "dt": "2026-10-11",
         "count": 0,
         "index": 307,
         "x": 11.200000000000001,
@@ -2420,7 +2468,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-05",
+        "dt": "2026-10-12",
         "count": 0,
         "index": 308,
         "x": 10.080000000000002,
@@ -2428,23 +2476,23 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-06",
-        "count": 0,
+        "dt": "2026-10-13",
+        "count": 2,
         "index": 309,
         "x": 10.080000000000002,
         "z": 12.74,
-        "h": 0.075
+        "h": 0.6864746164765154
       },
       {
-        "dt": "2026-10-07",
-        "count": 0,
+        "dt": "2026-10-14",
+        "count": 2,
         "index": 310,
         "x": 10.080000000000002,
         "z": 14.020000000000001,
-        "h": 0.075
+        "h": 0.6864746164765154
       },
       {
-        "dt": "2026-10-08",
+        "dt": "2026-10-15",
         "count": 0,
         "index": 311,
         "x": 10.080000000000002,
@@ -2452,7 +2500,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-09",
+        "dt": "2026-10-16",
         "count": 0,
         "index": 312,
         "x": 10.080000000000002,
@@ -2460,7 +2508,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-10",
+        "dt": "2026-10-17",
         "count": 0,
         "index": 313,
         "x": 10.080000000000002,
@@ -2468,7 +2516,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-11",
+        "dt": "2026-10-18",
         "count": 0,
         "index": 314,
         "x": 10.080000000000002,
@@ -2476,7 +2524,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-12",
+        "dt": "2026-10-19",
         "count": 0,
         "index": 315,
         "x": 8.96,
@@ -2484,23 +2532,23 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-13",
-        "count": 2,
+        "dt": "2026-10-20",
+        "count": 0,
         "index": 316,
         "x": 8.96,
         "z": 12.74,
-        "h": 0.6864746164765154
+        "h": 0.075
       },
       {
-        "dt": "2026-10-14",
-        "count": 2,
+        "dt": "2026-10-21",
+        "count": 0,
         "index": 317,
         "x": 8.96,
         "z": 14.020000000000001,
-        "h": 0.6864746164765154
+        "h": 0.075
       },
       {
-        "dt": "2026-10-15",
+        "dt": "2026-10-22",
         "count": 0,
         "index": 318,
         "x": 8.96,
@@ -2508,7 +2556,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-16",
+        "dt": "2026-10-23",
         "count": 0,
         "index": 319,
         "x": 8.96,
@@ -2516,7 +2564,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-17",
+        "dt": "2026-10-24",
         "count": 0,
         "index": 320,
         "x": 8.96,
@@ -2524,7 +2572,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-18",
+        "dt": "2026-10-25",
         "count": 0,
         "index": 321,
         "x": 8.96,
@@ -2532,7 +2580,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-19",
+        "dt": "2026-10-26",
         "count": 0,
         "index": 322,
         "x": 7.840000000000001,
@@ -2540,7 +2588,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-20",
+        "dt": "2026-10-27",
         "count": 0,
         "index": 323,
         "x": 7.840000000000001,
@@ -2548,7 +2596,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-21",
+        "dt": "2026-10-28",
         "count": 0,
         "index": 324,
         "x": 7.840000000000001,
@@ -2556,7 +2604,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-22",
+        "dt": "2026-10-29",
         "count": 0,
         "index": 325,
         "x": 7.840000000000001,
@@ -2564,7 +2612,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-23",
+        "dt": "2026-10-30",
         "count": 0,
         "index": 326,
         "x": 7.840000000000001,
@@ -2572,7 +2620,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-24",
+        "dt": "2026-10-31",
         "count": 0,
         "index": 327,
         "x": 7.840000000000001,
@@ -2580,7 +2628,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-25",
+        "dt": "2026-11-01",
         "count": 0,
         "index": 328,
         "x": 7.840000000000001,
@@ -2588,7 +2636,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-26",
+        "dt": "2026-11-02",
         "count": 0,
         "index": 329,
         "x": 6.720000000000001,
@@ -2596,7 +2644,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-27",
+        "dt": "2026-11-03",
         "count": 0,
         "index": 330,
         "x": 6.720000000000001,
@@ -2604,7 +2652,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-28",
+        "dt": "2026-11-04",
         "count": 0,
         "index": 331,
         "x": 6.720000000000001,
@@ -2612,7 +2660,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-29",
+        "dt": "2026-11-05",
         "count": 0,
         "index": 332,
         "x": 6.720000000000001,
@@ -2620,7 +2668,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-30",
+        "dt": "2026-11-06",
         "count": 0,
         "index": 333,
         "x": 6.720000000000001,
@@ -2628,7 +2676,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-10-31",
+        "dt": "2026-11-07",
         "count": 0,
         "index": 334,
         "x": 6.720000000000001,
@@ -2636,7 +2684,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-01",
+        "dt": "2026-11-08",
         "count": 0,
         "index": 335,
         "x": 6.720000000000001,
@@ -2644,7 +2692,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-02",
+        "dt": "2026-11-09",
         "count": 0,
         "index": 336,
         "x": 5.6000000000000005,
@@ -2652,7 +2700,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-03",
+        "dt": "2026-11-10",
         "count": 0,
         "index": 337,
         "x": 5.6000000000000005,
@@ -2660,7 +2708,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-04",
+        "dt": "2026-11-11",
         "count": 0,
         "index": 338,
         "x": 5.6000000000000005,
@@ -2668,7 +2716,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-05",
+        "dt": "2026-11-12",
         "count": 0,
         "index": 339,
         "x": 5.6000000000000005,
@@ -2676,7 +2724,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-06",
+        "dt": "2026-11-13",
         "count": 0,
         "index": 340,
         "x": 5.6000000000000005,
@@ -2684,7 +2732,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-07",
+        "dt": "2026-11-14",
         "count": 0,
         "index": 341,
         "x": 5.6000000000000005,
@@ -2692,7 +2740,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-08",
+        "dt": "2026-11-15",
         "count": 0,
         "index": 342,
         "x": 5.6000000000000005,
@@ -2700,7 +2748,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-09",
+        "dt": "2026-11-16",
         "count": 0,
         "index": 343,
         "x": 4.48,
@@ -2708,7 +2756,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-10",
+        "dt": "2026-11-17",
         "count": 0,
         "index": 344,
         "x": 4.48,
@@ -2716,23 +2764,23 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-11",
-        "count": 0,
+        "dt": "2026-11-18",
+        "count": 5,
         "index": 345,
         "x": 4.48,
         "z": 14.020000000000001,
-        "h": 0.075
+        "h": 1.072272145565245
       },
       {
-        "dt": "2026-11-12",
-        "count": 0,
+        "dt": "2026-11-19",
+        "count": 3,
         "index": 346,
         "x": 4.48,
         "z": 15.3,
-        "h": 0.075
+        "h": 0.8465950581774587
       },
       {
-        "dt": "2026-11-13",
+        "dt": "2026-11-20",
         "count": 0,
         "index": 347,
         "x": 4.48,
@@ -2740,7 +2788,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-14",
+        "dt": "2026-11-21",
         "count": 0,
         "index": 348,
         "x": 4.48,
@@ -2748,7 +2796,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-15",
+        "dt": "2026-11-22",
         "count": 0,
         "index": 349,
         "x": 4.48,
@@ -2756,7 +2804,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-16",
+        "dt": "2026-11-23",
         "count": 0,
         "index": 350,
         "x": 3.3600000000000003,
@@ -2764,7 +2812,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-17",
+        "dt": "2026-11-24",
         "count": 0,
         "index": 351,
         "x": 3.3600000000000003,
@@ -2772,23 +2820,23 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-18",
-        "count": 5,
+        "dt": "2026-11-25",
+        "count": 0,
         "index": 352,
         "x": 3.3600000000000003,
         "z": 14.020000000000001,
-        "h": 1.072272145565245
+        "h": 0.075
       },
       {
-        "dt": "2026-11-19",
-        "count": 3,
+        "dt": "2026-11-26",
+        "count": 0,
         "index": 353,
         "x": 3.3600000000000003,
         "z": 15.3,
-        "h": 0.8465950581774587
+        "h": 0.075
       },
       {
-        "dt": "2026-11-20",
+        "dt": "2026-11-27",
         "count": 0,
         "index": 354,
         "x": 3.3600000000000003,
@@ -2796,7 +2844,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-21",
+        "dt": "2026-11-28",
         "count": 0,
         "index": 355,
         "x": 3.3600000000000003,
@@ -2804,7 +2852,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-22",
+        "dt": "2026-11-29",
         "count": 0,
         "index": 356,
         "x": 3.3600000000000003,
@@ -2812,7 +2860,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-23",
+        "dt": "2026-11-30",
         "count": 0,
         "index": 357,
         "x": 2.24,
@@ -2820,7 +2868,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-24",
+        "dt": "2026-12-01",
         "count": 0,
         "index": 358,
         "x": 2.24,
@@ -2828,100 +2876,52 @@ window.XALZEROPH_LIVE = Object.freeze({
         "h": 0.075
       },
       {
-        "dt": "2026-11-25",
-        "count": 0,
-        "index": 359,
-        "x": 2.24,
-        "z": 14.020000000000001,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-11-26",
-        "count": 0,
-        "index": 360,
-        "x": 2.24,
-        "z": 15.3,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-11-27",
-        "count": 0,
-        "index": 361,
-        "x": 2.24,
-        "z": 16.580000000000002,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-11-28",
-        "count": 0,
-        "index": 362,
-        "x": 2.24,
-        "z": 17.86,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-11-29",
-        "count": 0,
-        "index": 363,
-        "x": 2.24,
-        "z": 19.14,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-11-30",
-        "count": 0,
-        "index": 364,
-        "x": 1.12,
-        "z": 11.46,
-        "h": 0.075
-      },
-      {
-        "dt": "2026-12-01",
-        "count": 0,
-        "index": 365,
-        "x": 1.12,
-        "z": 12.74,
-        "h": 0.075
-      },
-      {
         "dt": "2026-12-02",
         "count": 25,
-        "index": 366,
-        "x": 1.12,
+        "index": 359,
+        "x": 2.24,
         "z": 14.020000000000001,
         "h": 1.888418028889357
       },
       {
         "dt": "2026-12-03",
         "count": 57,
-        "index": 367,
-        "x": 1.12,
+        "index": 360,
+        "x": 2.24,
         "z": 15.3,
         "h": 2.3349945933689535
       },
       {
         "dt": "2026-12-04",
         "count": 173,
-        "index": 368,
-        "x": 1.12,
+        "index": 361,
+        "x": 2.24,
         "z": 16.580000000000002,
         "h": 2.9464692098454695
       },
       {
         "dt": "2026-12-05",
         "count": 83,
-        "index": 369,
-        "x": 1.12,
+        "index": 362,
+        "x": 2.24,
         "z": 17.86,
         "h": 2.5411402668588807
       },
       {
         "dt": "2026-12-06",
-        "count": 84,
-        "index": 370,
-        "x": 1.12,
+        "count": 90,
+        "index": 363,
+        "x": 2.24,
         "z": 19.14,
-        "h": 2.547727186125624
+        "h": 2.585691092005534
+      },
+      {
+        "dt": "2026-12-07",
+        "count": 46,
+        "index": 364,
+        "x": 1.12,
+        "z": 11.46,
+        "h": 2.2179466540810355
       }
     ],
     "route": [
@@ -3275,35 +3275,35 @@ window.XALZEROPH_LIVE = Object.freeze({
       },
       {
         "index": 87,
-        "pathIndex": 174
+        "pathIndex": 175
       },
       {
         "index": 88,
-        "pathIndex": 176
-      },
-      {
-        "index": 89,
         "pathIndex": 178
       },
       {
-        "index": 90,
+        "index": 89,
         "pathIndex": 180
       },
       {
-        "index": 97,
+        "index": 90,
         "pathIndex": 182
       },
       {
-        "index": 96,
+        "index": 97,
         "pathIndex": 184
       },
       {
-        "index": 95,
+        "index": 96,
         "pathIndex": 186
       },
       {
+        "index": 95,
+        "pathIndex": 188
+      },
+      {
         "index": 94,
-        "pathIndex": 189
+        "pathIndex": 190
       },
       {
         "index": 93,
@@ -3335,27 +3335,27 @@ window.XALZEROPH_LIVE = Object.freeze({
       },
       {
         "index": 102,
-        "pathIndex": 206
+        "pathIndex": 207
       },
       {
         "index": 103,
-        "pathIndex": 208
-      },
-      {
-        "index": 104,
         "pathIndex": 210
       },
       {
-        "index": 111,
-        "pathIndex": 212
+        "index": 104,
+        "pathIndex": 213
       },
       {
-        "index": 110,
+        "index": 111,
         "pathIndex": 215
       },
       {
+        "index": 110,
+        "pathIndex": 217
+      },
+      {
         "index": 109,
-        "pathIndex": 218
+        "pathIndex": 219
       },
       {
         "index": 108,
@@ -3515,899 +3515,899 @@ window.XALZEROPH_LIVE = Object.freeze({
       },
       {
         "index": 153,
-        "pathIndex": 299
+        "pathIndex": 300
       },
       {
         "index": 152,
-        "pathIndex": 301
-      },
-      {
-        "index": 151,
         "pathIndex": 303
       },
       {
-        "index": 150,
+        "index": 151,
         "pathIndex": 305
       },
       {
-        "index": 149,
+        "index": 150,
         "pathIndex": 307
       },
       {
-        "index": 148,
+        "index": 149,
         "pathIndex": 309
       },
       {
-        "index": 147,
+        "index": 148,
         "pathIndex": 311
       },
       {
-        "index": 154,
+        "index": 147,
         "pathIndex": 313
       },
       {
+        "index": 154,
+        "pathIndex": 316
+      },
+      {
         "index": 155,
-        "pathIndex": 315
-      },
-      {
-        "index": 156,
-        "pathIndex": 317
-      },
-      {
-        "index": 157,
         "pathIndex": 319
       },
       {
+        "index": 156,
+        "pathIndex": 322
+      },
+      {
+        "index": 157,
+        "pathIndex": 325
+      },
+      {
         "index": 158,
-        "pathIndex": 321
+        "pathIndex": 328
       },
       {
         "index": 159,
-        "pathIndex": 323
+        "pathIndex": 331
       },
       {
         "index": 160,
-        "pathIndex": 326
+        "pathIndex": 334
       },
       {
         "index": 167,
-        "pathIndex": 329
+        "pathIndex": 337
       },
       {
         "index": 166,
-        "pathIndex": 332
+        "pathIndex": 340
       },
       {
         "index": 165,
-        "pathIndex": 335
+        "pathIndex": 343
       },
       {
         "index": 164,
-        "pathIndex": 338
+        "pathIndex": 346
       },
       {
         "index": 163,
-        "pathIndex": 341
+        "pathIndex": 348
       },
       {
         "index": 162,
-        "pathIndex": 344
+        "pathIndex": 351
       },
       {
         "index": 161,
-        "pathIndex": 347
+        "pathIndex": 354
       },
       {
         "index": 168,
-        "pathIndex": 350
-      },
-      {
-        "index": 169,
-        "pathIndex": 353
-      },
-      {
-        "index": 170,
         "pathIndex": 356
       },
       {
-        "index": 171,
+        "index": 169,
         "pathIndex": 358
       },
       {
-        "index": 172,
-        "pathIndex": 361
+        "index": 170,
+        "pathIndex": 360
       },
       {
-        "index": 173,
+        "index": 171,
+        "pathIndex": 362
+      },
+      {
+        "index": 172,
         "pathIndex": 364
       },
       {
+        "index": 173,
+        "pathIndex": 366
+      },
+      {
         "index": 174,
-        "pathIndex": 367
+        "pathIndex": 368
       },
       {
         "index": 181,
-        "pathIndex": 369
+        "pathIndex": 370
       },
       {
         "index": 180,
-        "pathIndex": 371
+        "pathIndex": 372
       },
       {
         "index": 179,
-        "pathIndex": 373
+        "pathIndex": 374
       },
       {
         "index": 178,
-        "pathIndex": 375
+        "pathIndex": 376
       },
       {
         "index": 177,
-        "pathIndex": 377
+        "pathIndex": 378
       },
       {
         "index": 176,
-        "pathIndex": 379
+        "pathIndex": 380
       },
       {
         "index": 175,
-        "pathIndex": 381
+        "pathIndex": 382
       },
       {
         "index": 182,
-        "pathIndex": 383
+        "pathIndex": 384
       },
       {
         "index": 183,
-        "pathIndex": 385
+        "pathIndex": 386
       },
       {
         "index": 184,
-        "pathIndex": 387
+        "pathIndex": 388
       },
       {
         "index": 185,
-        "pathIndex": 389
+        "pathIndex": 390
       },
       {
         "index": 186,
-        "pathIndex": 391
+        "pathIndex": 392
       },
       {
         "index": 187,
-        "pathIndex": 393
+        "pathIndex": 394
       },
       {
         "index": 188,
-        "pathIndex": 395
+        "pathIndex": 397
       },
       {
         "index": 195,
-        "pathIndex": 399
+        "pathIndex": 401
       },
       {
         "index": 194,
-        "pathIndex": 402
+        "pathIndex": 403
       },
       {
         "index": 193,
-        "pathIndex": 404
+        "pathIndex": 405
       },
       {
         "index": 192,
-        "pathIndex": 406
-      },
-      {
-        "index": 191,
         "pathIndex": 408
       },
       {
+        "index": 191,
+        "pathIndex": 411
+      },
+      {
         "index": 190,
-        "pathIndex": 410
+        "pathIndex": 413
       },
       {
         "index": 189,
-        "pathIndex": 412
+        "pathIndex": 416
       },
       {
         "index": 196,
-        "pathIndex": 415
+        "pathIndex": 419
       },
       {
         "index": 197,
-        "pathIndex": 418
+        "pathIndex": 421
       },
       {
         "index": 198,
-        "pathIndex": 420
-      },
-      {
-        "index": 199,
         "pathIndex": 423
       },
       {
+        "index": 199,
+        "pathIndex": 425
+      },
+      {
         "index": 200,
-        "pathIndex": 426
+        "pathIndex": 427
       },
       {
         "index": 201,
-        "pathIndex": 428
+        "pathIndex": 429
       },
       {
         "index": 202,
-        "pathIndex": 430
+        "pathIndex": 431
       },
       {
         "index": 209,
-        "pathIndex": 432
+        "pathIndex": 433
       },
       {
         "index": 208,
-        "pathIndex": 434
+        "pathIndex": 435
       },
       {
         "index": 207,
-        "pathIndex": 436
+        "pathIndex": 437
       },
       {
         "index": 206,
-        "pathIndex": 438
+        "pathIndex": 439
       },
       {
         "index": 205,
-        "pathIndex": 440
+        "pathIndex": 441
       },
       {
         "index": 204,
-        "pathIndex": 442
+        "pathIndex": 443
       },
       {
         "index": 203,
-        "pathIndex": 444
+        "pathIndex": 445
       },
       {
         "index": 210,
-        "pathIndex": 446
+        "pathIndex": 447
       },
       {
         "index": 211,
-        "pathIndex": 448
+        "pathIndex": 449
       },
       {
         "index": 212,
-        "pathIndex": 450
+        "pathIndex": 451
       },
       {
         "index": 213,
-        "pathIndex": 452
+        "pathIndex": 453
       },
       {
         "index": 214,
-        "pathIndex": 454
+        "pathIndex": 455
       },
       {
         "index": 215,
-        "pathIndex": 456
+        "pathIndex": 457
       },
       {
         "index": 216,
-        "pathIndex": 458
+        "pathIndex": 459
       },
       {
         "index": 223,
-        "pathIndex": 460
+        "pathIndex": 461
       },
       {
         "index": 222,
-        "pathIndex": 462
+        "pathIndex": 463
       },
       {
         "index": 221,
-        "pathIndex": 464
+        "pathIndex": 465
       },
       {
         "index": 220,
-        "pathIndex": 466
+        "pathIndex": 467
       },
       {
         "index": 219,
-        "pathIndex": 468
+        "pathIndex": 469
       },
       {
         "index": 218,
-        "pathIndex": 470
+        "pathIndex": 471
       },
       {
         "index": 217,
-        "pathIndex": 472
+        "pathIndex": 473
       },
       {
         "index": 224,
-        "pathIndex": 474
+        "pathIndex": 475
       },
       {
         "index": 225,
-        "pathIndex": 476
+        "pathIndex": 477
       },
       {
         "index": 226,
-        "pathIndex": 478
+        "pathIndex": 479
       },
       {
         "index": 227,
-        "pathIndex": 480
+        "pathIndex": 481
       },
       {
         "index": 228,
-        "pathIndex": 482
+        "pathIndex": 483
       },
       {
         "index": 229,
-        "pathIndex": 484
+        "pathIndex": 485
       },
       {
         "index": 230,
-        "pathIndex": 486
+        "pathIndex": 487
       },
       {
         "index": 237,
-        "pathIndex": 488
+        "pathIndex": 489
       },
       {
         "index": 236,
-        "pathIndex": 490
+        "pathIndex": 491
       },
       {
         "index": 235,
-        "pathIndex": 492
+        "pathIndex": 493
       },
       {
         "index": 234,
-        "pathIndex": 494
+        "pathIndex": 495
       },
       {
         "index": 233,
-        "pathIndex": 496
+        "pathIndex": 497
       },
       {
         "index": 232,
-        "pathIndex": 498
+        "pathIndex": 499
       },
       {
         "index": 231,
-        "pathIndex": 500
+        "pathIndex": 501
       },
       {
         "index": 238,
-        "pathIndex": 502
+        "pathIndex": 503
       },
       {
         "index": 239,
-        "pathIndex": 504
+        "pathIndex": 505
       },
       {
         "index": 240,
-        "pathIndex": 506
+        "pathIndex": 507
       },
       {
         "index": 241,
-        "pathIndex": 508
+        "pathIndex": 509
       },
       {
         "index": 242,
-        "pathIndex": 510
+        "pathIndex": 511
       },
       {
         "index": 243,
-        "pathIndex": 512
+        "pathIndex": 513
       },
       {
         "index": 244,
-        "pathIndex": 514
+        "pathIndex": 515
       },
       {
         "index": 251,
-        "pathIndex": 516
+        "pathIndex": 517
       },
       {
         "index": 250,
-        "pathIndex": 518
+        "pathIndex": 519
       },
       {
         "index": 249,
-        "pathIndex": 520
+        "pathIndex": 521
       },
       {
         "index": 248,
-        "pathIndex": 522
+        "pathIndex": 523
       },
       {
         "index": 247,
-        "pathIndex": 524
+        "pathIndex": 525
       },
       {
         "index": 246,
-        "pathIndex": 526
+        "pathIndex": 527
       },
       {
         "index": 245,
-        "pathIndex": 528
+        "pathIndex": 529
       },
       {
         "index": 252,
-        "pathIndex": 530
+        "pathIndex": 531
       },
       {
         "index": 253,
-        "pathIndex": 532
+        "pathIndex": 533
       },
       {
         "index": 254,
-        "pathIndex": 534
+        "pathIndex": 535
       },
       {
         "index": 255,
-        "pathIndex": 536
+        "pathIndex": 537
       },
       {
         "index": 256,
-        "pathIndex": 538
+        "pathIndex": 539
       },
       {
         "index": 257,
-        "pathIndex": 540
+        "pathIndex": 541
       },
       {
         "index": 258,
-        "pathIndex": 542
+        "pathIndex": 543
       },
       {
         "index": 265,
-        "pathIndex": 544
-      },
-      {
-        "index": 264,
         "pathIndex": 546
       },
       {
+        "index": 264,
+        "pathIndex": 549
+      },
+      {
         "index": 263,
-        "pathIndex": 548
-      },
-      {
-        "index": 262,
-        "pathIndex": 550
-      },
-      {
-        "index": 261,
         "pathIndex": 552
       },
       {
+        "index": 262,
+        "pathIndex": 555
+      },
+      {
+        "index": 261,
+        "pathIndex": 557
+      },
+      {
         "index": 260,
-        "pathIndex": 554
+        "pathIndex": 559
       },
       {
         "index": 259,
-        "pathIndex": 556
+        "pathIndex": 561
       },
       {
         "index": 266,
-        "pathIndex": 558
-      },
-      {
-        "index": 267,
-        "pathIndex": 560
-      },
-      {
-        "index": 268,
-        "pathIndex": 562
-      },
-      {
-        "index": 269,
         "pathIndex": 564
       },
       {
-        "index": 270,
+        "index": 267,
         "pathIndex": 567
       },
       {
-        "index": 271,
+        "index": 268,
         "pathIndex": 570
       },
       {
-        "index": 272,
+        "index": 269,
         "pathIndex": 573
       },
       {
-        "index": 279,
+        "index": 270,
         "pathIndex": 576
       },
       {
-        "index": 278,
+        "index": 271,
         "pathIndex": 579
       },
       {
-        "index": 277,
+        "index": 272,
         "pathIndex": 582
       },
       {
-        "index": 276,
+        "index": 279,
         "pathIndex": 585
       },
       {
+        "index": 278,
+        "pathIndex": 587
+      },
+      {
+        "index": 277,
+        "pathIndex": 590
+      },
+      {
+        "index": 276,
+        "pathIndex": 593
+      },
+      {
         "index": 275,
-        "pathIndex": 588
-      },
-      {
-        "index": 274,
-        "pathIndex": 591
-      },
-      {
-        "index": 273,
-        "pathIndex": 594
-      },
-      {
-        "index": 280,
         "pathIndex": 596
       },
       {
-        "index": 281,
+        "index": 274,
         "pathIndex": 599
       },
       {
-        "index": 282,
+        "index": 273,
         "pathIndex": 602
       },
       {
-        "index": 283,
+        "index": 280,
         "pathIndex": 605
       },
       {
-        "index": 284,
+        "index": 281,
         "pathIndex": 608
       },
       {
-        "index": 285,
+        "index": 282,
         "pathIndex": 611
       },
       {
+        "index": 283,
+        "pathIndex": 614
+      },
+      {
+        "index": 284,
+        "pathIndex": 617
+      },
+      {
+        "index": 285,
+        "pathIndex": 620
+      },
+      {
         "index": 286,
-        "pathIndex": 613
+        "pathIndex": 623
       },
       {
         "index": 293,
-        "pathIndex": 616
+        "pathIndex": 626
       },
       {
         "index": 292,
-        "pathIndex": 619
-      },
-      {
-        "index": 291,
-        "pathIndex": 622
-      },
-      {
-        "index": 290,
-        "pathIndex": 625
-      },
-      {
-        "index": 289,
         "pathIndex": 628
       },
       {
-        "index": 288,
+        "index": 291,
         "pathIndex": 631
       },
       {
-        "index": 287,
+        "index": 290,
         "pathIndex": 634
       },
       {
-        "index": 294,
+        "index": 289,
         "pathIndex": 637
       },
       {
-        "index": 295,
+        "index": 288,
         "pathIndex": 640
       },
       {
-        "index": 296,
+        "index": 287,
         "pathIndex": 643
       },
       {
-        "index": 297,
+        "index": 294,
         "pathIndex": 646
       },
       {
-        "index": 298,
-        "pathIndex": 649
+        "index": 295,
+        "pathIndex": 648
       },
       {
-        "index": 299,
+        "index": 296,
+        "pathIndex": 650
+      },
+      {
+        "index": 297,
         "pathIndex": 652
       },
       {
-        "index": 300,
+        "index": 298,
         "pathIndex": 654
       },
       {
-        "index": 307,
+        "index": 299,
         "pathIndex": 656
       },
       {
-        "index": 306,
+        "index": 300,
         "pathIndex": 658
       },
       {
-        "index": 305,
+        "index": 307,
         "pathIndex": 660
       },
       {
-        "index": 304,
+        "index": 306,
         "pathIndex": 662
       },
       {
-        "index": 303,
+        "index": 305,
         "pathIndex": 664
       },
       {
-        "index": 302,
+        "index": 304,
         "pathIndex": 666
       },
       {
-        "index": 301,
+        "index": 303,
         "pathIndex": 668
       },
       {
-        "index": 308,
+        "index": 302,
         "pathIndex": 670
       },
       {
-        "index": 309,
+        "index": 301,
         "pathIndex": 672
       },
       {
-        "index": 310,
+        "index": 308,
         "pathIndex": 674
       },
       {
+        "index": 309,
+        "pathIndex": 677
+      },
+      {
+        "index": 310,
+        "pathIndex": 679
+      },
+      {
         "index": 311,
-        "pathIndex": 676
-      },
-      {
-        "index": 312,
-        "pathIndex": 678
-      },
-      {
-        "index": 313,
-        "pathIndex": 680
-      },
-      {
-        "index": 314,
         "pathIndex": 682
       },
       {
-        "index": 321,
+        "index": 312,
         "pathIndex": 684
       },
       {
-        "index": 320,
+        "index": 313,
         "pathIndex": 686
       },
       {
-        "index": 319,
+        "index": 314,
         "pathIndex": 688
       },
       {
-        "index": 318,
+        "index": 321,
         "pathIndex": 690
       },
       {
+        "index": 320,
+        "pathIndex": 692
+      },
+      {
+        "index": 319,
+        "pathIndex": 694
+      },
+      {
+        "index": 318,
+        "pathIndex": 696
+      },
+      {
         "index": 317,
-        "pathIndex": 693
-      },
-      {
-        "index": 316,
-        "pathIndex": 695
-      },
-      {
-        "index": 315,
         "pathIndex": 698
       },
       {
-        "index": 322,
+        "index": 316,
         "pathIndex": 700
       },
       {
-        "index": 323,
+        "index": 315,
         "pathIndex": 702
       },
       {
-        "index": 324,
+        "index": 322,
         "pathIndex": 704
       },
       {
-        "index": 325,
+        "index": 323,
         "pathIndex": 706
       },
       {
-        "index": 326,
+        "index": 324,
         "pathIndex": 708
       },
       {
-        "index": 327,
+        "index": 325,
         "pathIndex": 710
       },
       {
-        "index": 328,
+        "index": 326,
         "pathIndex": 712
       },
       {
-        "index": 335,
+        "index": 327,
         "pathIndex": 714
       },
       {
-        "index": 334,
+        "index": 328,
         "pathIndex": 716
       },
       {
-        "index": 333,
+        "index": 335,
         "pathIndex": 718
       },
       {
-        "index": 332,
+        "index": 334,
         "pathIndex": 720
       },
       {
-        "index": 331,
+        "index": 333,
         "pathIndex": 722
       },
       {
-        "index": 330,
+        "index": 332,
         "pathIndex": 724
       },
       {
-        "index": 329,
+        "index": 331,
         "pathIndex": 726
       },
       {
-        "index": 336,
+        "index": 330,
         "pathIndex": 728
       },
       {
-        "index": 337,
+        "index": 329,
         "pathIndex": 730
       },
       {
-        "index": 338,
+        "index": 336,
         "pathIndex": 732
       },
       {
-        "index": 339,
+        "index": 337,
         "pathIndex": 734
       },
       {
-        "index": 340,
+        "index": 338,
         "pathIndex": 736
       },
       {
-        "index": 341,
+        "index": 339,
         "pathIndex": 738
       },
       {
-        "index": 342,
+        "index": 340,
         "pathIndex": 740
       },
       {
-        "index": 349,
+        "index": 341,
         "pathIndex": 742
       },
       {
-        "index": 348,
+        "index": 342,
         "pathIndex": 744
       },
       {
-        "index": 347,
+        "index": 349,
         "pathIndex": 746
       },
       {
-        "index": 346,
+        "index": 348,
         "pathIndex": 748
       },
       {
-        "index": 345,
+        "index": 347,
         "pathIndex": 750
       },
       {
-        "index": 344,
-        "pathIndex": 752
+        "index": 346,
+        "pathIndex": 753
       },
       {
-        "index": 343,
-        "pathIndex": 754
-      },
-      {
-        "index": 350,
+        "index": 345,
         "pathIndex": 756
       },
       {
-        "index": 351,
-        "pathIndex": 758
+        "index": 344,
+        "pathIndex": 759
       },
       {
-        "index": 352,
+        "index": 343,
         "pathIndex": 761
       },
       {
-        "index": 353,
-        "pathIndex": 764
+        "index": 350,
+        "pathIndex": 763
       },
       {
-        "index": 354,
+        "index": 351,
+        "pathIndex": 765
+      },
+      {
+        "index": 352,
         "pathIndex": 767
       },
       {
-        "index": 355,
+        "index": 353,
         "pathIndex": 769
       },
       {
-        "index": 356,
+        "index": 354,
         "pathIndex": 771
       },
       {
-        "index": 363,
+        "index": 355,
         "pathIndex": 773
       },
       {
-        "index": 362,
+        "index": 356,
         "pathIndex": 775
       },
       {
+        "index": 363,
+        "pathIndex": 778
+      },
+      {
+        "index": 362,
+        "pathIndex": 780
+      },
+      {
         "index": 361,
-        "pathIndex": 777
-      },
-      {
-        "index": 360,
-        "pathIndex": 779
-      },
-      {
-        "index": 359,
-        "pathIndex": 781
-      },
-      {
-        "index": 358,
         "pathIndex": 783
       },
       {
-        "index": 357,
-        "pathIndex": 785
+        "index": 360,
+        "pathIndex": 786
       },
       {
-        "index": 364,
-        "pathIndex": 787
-      },
-      {
-        "index": 365,
+        "index": 359,
         "pathIndex": 789
       },
       {
-        "index": 366,
+        "index": 358,
         "pathIndex": 792
       },
       {
+        "index": 357,
+        "pathIndex": 794
+      },
+      {
+        "index": 364,
+        "pathIndex": 797
+      },
+      {
+        "index": 365,
+        "pathIndex": 800
+      },
+      {
+        "index": 366,
+        "pathIndex": 802
+      },
+      {
         "index": 367,
-        "pathIndex": 795
+        "pathIndex": 804
       },
       {
         "index": 368,
-        "pathIndex": 798
+        "pathIndex": 806
       },
       {
         "index": 369,
-        "pathIndex": 801
+        "pathIndex": 808
       },
       {
         "index": 370,
-        "pathIndex": 803
+        "pathIndex": 810
       }
     ],
     "worldPath": [
@@ -5278,18 +5278,28 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         13.440000000000001,
+        2.56,
+        1.3864746164765154
+      ],
+      [
+        13.440000000000001,
         3.2,
-        0.7749999999999999
+        1.3864746164765154
       ],
       [
         13.440000000000001,
         3.84,
-        0.6749999999999999
+        1.2864746164765153
       ],
       [
         13.440000000000001,
         4.48,
-        0.7749999999999999
+        1.3864746164765154
+      ],
+      [
+        13.440000000000001,
+        5.12,
+        1.3864746164765154
       ],
       [
         13.440000000000001,
@@ -5348,28 +5358,18 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         14.560000000000002,
-        5.12,
-        1.3864746164765154
-      ],
-      [
-        14.560000000000002,
         4.48,
-        1.3864746164765154
+        0.7749999999999999
       ],
       [
         14.560000000000002,
         3.84,
-        1.2864746164765153
+        0.6749999999999999
       ],
       [
         14.560000000000002,
         3.2,
-        1.3864746164765154
-      ],
-      [
-        14.560000000000002,
-        2.56,
-        1.3864746164765154
+        0.7749999999999999
       ],
       [
         14.560000000000002,
@@ -5438,28 +5438,43 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         15.680000000000001,
+        3.84,
+        1.9979492329530313
+      ],
+      [
+        15.680000000000001,
         4.48,
-        0.7749999999999999
+        1.9979492329530313
       ],
       [
         15.680000000000001,
         5.12,
-        0.6749999999999999
+        1.8979492329530312
       ],
       [
         15.680000000000001,
         5.76,
-        0.7749999999999999
+        1.9979492329530313
       ],
       [
         15.680000000000001,
         6.4,
-        0.6749999999999999
+        1.9979492329530313
+      ],
+      [
+        15.680000000000001,
+        6.4,
+        1.2864746164765153
       ],
       [
         15.680000000000001,
         7.04,
-        0.7749999999999999
+        1.3864746164765154
+      ],
+      [
+        15.680000000000001,
+        7.68,
+        1.3864746164765154
       ],
       [
         15.680000000000001,
@@ -5478,43 +5493,28 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         16.8,
-        7.68,
-        1.3864746164765154
-      ],
-      [
-        16.8,
         7.04,
-        1.3864746164765154
+        0.7749999999999999
       ],
       [
         16.8,
         6.4,
-        1.2864746164765153
-      ],
-      [
-        16.8,
-        6.4,
-        1.9979492329530313
+        0.6749999999999999
       ],
       [
         16.8,
         5.76,
-        1.9979492329530313
+        0.7749999999999999
       ],
       [
         16.8,
         5.12,
-        1.8979492329530312
+        0.6749999999999999
       ],
       [
         16.8,
         4.48,
-        1.9979492329530313
-      ],
-      [
-        16.8,
-        3.84,
-        1.9979492329530313
+        0.7749999999999999
       ],
       [
         16.8,
@@ -5902,154 +5902,189 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
+        22.400000000000002,
+        7.68,
+        1.1607975290887294
+      ],
+      [
         22.96,
         7.68,
-        0.7749999999999999
-      ],
-      [
-        23.520000000000003,
-        7.68,
-        0.6749999999999999
-      ],
-      [
-        23.520000000000003,
-        7.04,
-        0.7749999999999999
-      ],
-      [
-        23.520000000000003,
-        6.4,
-        0.6749999999999999
-      ],
-      [
-        23.520000000000003,
-        5.76,
-        0.7749999999999999
-      ],
-      [
-        23.520000000000003,
-        5.12,
-        0.6749999999999999
-      ],
-      [
-        23.520000000000003,
-        4.48,
-        0.7749999999999999
-      ],
-      [
-        23.520000000000003,
-        3.84,
-        0.6749999999999999
-      ],
-      [
-        23.520000000000003,
-        3.2,
-        0.7749999999999999
-      ],
-      [
-        23.520000000000003,
-        2.56,
-        0.6749999999999999
-      ],
-      [
-        23.520000000000003,
-        1.92,
-        0.7749999999999999
-      ],
-      [
-        23.520000000000003,
-        1.28,
-        0.6749999999999999
-      ],
-      [
-        23.520000000000003,
-        0.64,
-        0.7749999999999999
-      ],
-      [
-        23.520000000000003,
-        0,
-        0.6749999999999999
-      ],
-      [
-        24.080000000000002,
-        0,
-        0.7749999999999999
-      ],
-      [
-        24.64,
-        0,
-        0.6749999999999999
-      ],
-      [
-        24.64,
-        0.64,
-        0.7749999999999999
-      ],
-      [
-        24.64,
-        1.28,
-        0.6749999999999999
-      ],
-      [
-        24.64,
-        1.92,
-        0.7749999999999999
-      ],
-      [
-        24.64,
-        2.56,
-        0.6749999999999999
-      ],
-      [
-        24.64,
-        3.2,
-        0.7749999999999999
-      ],
-      [
-        24.64,
-        3.84,
-        0.6749999999999999
-      ],
-      [
-        24.64,
-        4.48,
-        0.7749999999999999
-      ],
-      [
-        24.64,
-        5.12,
-        0.6749999999999999
-      ],
-      [
-        24.64,
-        5.76,
-        0.7749999999999999
-      ],
-      [
-        24.64,
-        6.4,
-        0.6749999999999999
-      ],
-      [
-        24.64,
-        6.4,
         1.1607975290887294
       ],
       [
-        24.64,
-        7.04,
-        1.1607975290887294
-      ],
-      [
-        24.64,
+        23.520000000000003,
         7.68,
         1.0607975290887293
       ],
       [
+        23.520000000000003,
+        7.04,
+        1.1607975290887294
+      ],
+      [
+        23.520000000000003,
+        6.4,
+        1.1607975290887294
+      ],
+      [
+        23.520000000000003,
+        6.4,
+        0.6749999999999999
+      ],
+      [
+        23.520000000000003,
+        5.76,
+        0.7749999999999999
+      ],
+      [
+        23.520000000000003,
+        5.12,
+        0.6749999999999999
+      ],
+      [
+        23.520000000000003,
+        4.48,
+        0.7749999999999999
+      ],
+      [
+        23.520000000000003,
+        3.84,
+        0.6749999999999999
+      ],
+      [
+        23.520000000000003,
+        3.2,
+        0.7749999999999999
+      ],
+      [
+        23.520000000000003,
+        2.56,
+        0.6749999999999999
+      ],
+      [
+        23.520000000000003,
+        1.92,
+        0.7749999999999999
+      ],
+      [
+        23.520000000000003,
+        1.28,
+        0.6749999999999999
+      ],
+      [
+        23.520000000000003,
+        0.64,
+        0.7749999999999999
+      ],
+      [
+        23.520000000000003,
+        0,
+        0.6749999999999999
+      ],
+      [
+        23.520000000000003,
+        0,
+        1.6707941217292452
+      ],
+      [
+        24.080000000000002,
+        0,
+        1.6707941217292452
+      ],
+      [
+        24.64,
+        0,
+        1.5707941217292452
+      ],
+      [
+        24.64,
+        0,
+        2.8140951162771435
+      ],
+      [
+        24.64,
+        0.64,
+        2.8140951162771435
+      ],
+      [
+        24.64,
+        1.28,
+        2.7140951162771434
+      ],
+      [
+        24.64,
+        1.92,
+        2.8140951162771435
+      ],
+      [
+        24.64,
+        2.56,
+        2.8140951162771435
+      ],
+      [
+        24.64,
+        2.56,
+        2.2519330643963786
+      ],
+      [
+        24.64,
+        3.2,
+        2.3519330643963787
+      ],
+      [
+        24.64,
+        3.84,
+        2.3519330643963787
+      ],
+      [
+        24.64,
+        3.84,
+        0.6749999999999999
+      ],
+      [
+        24.64,
+        3.84,
+        1.1607975290887294
+      ],
+      [
+        24.64,
+        4.48,
+        1.1607975290887294
+      ],
+      [
+        24.64,
+        5.12,
+        1.0607975290887293
+      ],
+      [
+        24.64,
+        5.12,
+        1.7722721455652453
+      ],
+      [
+        24.64,
+        5.76,
+        1.7722721455652453
+      ],
+      [
+        24.64,
+        6.4,
+        1.6722721455652452
+      ],
+      [
+        24.64,
+        6.4,
+        2.243868121293636
+      ],
+      [
+        24.64,
+        7.04,
+        2.243868121293636
+      ],
+      [
         24.64,
         7.68,
-        2.243868121293636
+        2.143868121293636
       ],
       [
         25.200000000000003,
@@ -6059,107 +6094,102 @@ window.XALZEROPH_LIVE = Object.freeze({
       [
         25.76,
         7.68,
-        2.143868121293636
+        2.243868121293636
+      ],
+      [
+        25.76,
+        7.68,
+        0.6749999999999999
+      ],
+      [
+        25.76,
+        7.68,
+        1.9323925872661882
       ],
       [
         25.76,
         7.04,
-        2.243868121293636
+        1.9323925872661882
       ],
       [
         25.76,
         6.4,
-        2.243868121293636
-      ],
-      [
-        25.76,
-        6.4,
-        1.6722721455652452
+        1.8323925872661881
       ],
       [
         25.76,
         5.76,
-        1.7722721455652453
+        1.9323925872661882
       ],
       [
         25.76,
         5.12,
-        1.7722721455652453
+        1.9323925872661882
       ],
       [
         25.76,
         5.12,
-        1.0607975290887293
+        1.4465950581774587
       ],
       [
         25.76,
         4.48,
-        1.1607975290887294
+        1.5465950581774588
       ],
       [
         25.76,
         3.84,
-        1.1607975290887294
+        1.5465950581774588
       ],
       [
         25.76,
         3.84,
         0.6749999999999999
-      ],
-      [
-        25.76,
-        3.84,
-        2.3519330643963787
       ],
       [
         25.76,
         3.2,
-        2.3519330643963787
+        0.7749999999999999
       ],
       [
         25.76,
         2.56,
-        2.2519330643963786
+        0.6749999999999999
       ],
       [
         25.76,
         2.56,
-        2.8140951162771435
+        2.0565916508179747
       ],
       [
         25.76,
         1.92,
-        2.8140951162771435
+        2.0565916508179747
       ],
       [
         25.76,
         1.28,
-        2.7140951162771434
+        1.9565916508179746
       ],
       [
         25.76,
         0.64,
-        2.8140951162771435
+        2.0565916508179747
       ],
       [
         25.76,
         0,
-        2.8140951162771435
+        2.0565916508179747
       ],
       [
         25.76,
         0,
-        1.5707941217292452
+        0.6749999999999999
       ],
       [
         26.32,
         0,
-        1.6707941217292452
-      ],
-      [
-        26.880000000000003,
-        0,
-        1.6707941217292452
+        0.7749999999999999
       ],
       [
         26.880000000000003,
@@ -6168,28 +6198,18 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        0,
-        2.0565916508179747
-      ],
-      [
-        26.880000000000003,
         0.64,
-        2.0565916508179747
+        0.7749999999999999
       ],
       [
         26.880000000000003,
         1.28,
-        1.9565916508179746
+        0.6749999999999999
       ],
       [
         26.880000000000003,
         1.92,
-        2.0565916508179747
-      ],
-      [
-        26.880000000000003,
-        2.56,
-        2.0565916508179747
+        0.7749999999999999
       ],
       [
         26.880000000000003,
@@ -6208,43 +6228,28 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         26.880000000000003,
-        3.84,
-        1.5465950581774588
-      ],
-      [
-        26.880000000000003,
         4.48,
-        1.5465950581774588
+        0.7749999999999999
       ],
       [
         26.880000000000003,
         5.12,
-        1.4465950581774587
-      ],
-      [
-        26.880000000000003,
-        5.12,
-        1.9323925872661882
+        0.6749999999999999
       ],
       [
         26.880000000000003,
         5.76,
-        1.9323925872661882
+        0.7749999999999999
       ],
       [
         26.880000000000003,
         6.4,
-        1.8323925872661881
+        0.6749999999999999
       ],
       [
         26.880000000000003,
         7.04,
-        1.9323925872661882
-      ],
-      [
-        26.880000000000003,
-        7.68,
-        1.9323925872661882
+        0.7749999999999999
       ],
       [
         26.880000000000003,
@@ -6383,13 +6388,18 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
+        6.4,
+        1.1607975290887294
+      ],
+      [
+        29.120000000000005,
         7.04,
-        0.7749999999999999
+        1.1607975290887294
       ],
       [
         29.120000000000005,
         7.68,
-        0.6749999999999999
+        1.0607975290887293
       ],
       [
         29.120000000000005,
@@ -6409,17 +6419,12 @@ window.XALZEROPH_LIVE = Object.freeze({
       [
         29.120000000000005,
         19.14,
-        1.0607975290887293
+        0.6749999999999999
       ],
       [
         29.120000000000005,
         18.5,
-        1.1607975290887294
-      ],
-      [
-        29.120000000000005,
-        17.86,
-        1.1607975290887294
+        0.7749999999999999
       ],
       [
         29.120000000000005,
@@ -6438,18 +6443,28 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
+        16.580000000000002,
+        1.1607975290887294
+      ],
+      [
+        29.120000000000005,
         15.940000000000001,
-        0.7749999999999999
+        1.1607975290887294
       ],
       [
         29.120000000000005,
         15.3,
-        0.6749999999999999
+        1.0607975290887293
       ],
       [
         29.120000000000005,
         14.66,
-        0.7749999999999999
+        1.1607975290887294
+      ],
+      [
+        29.120000000000005,
+        14.020000000000001,
+        1.1607975290887294
       ],
       [
         29.120000000000005,
@@ -6468,18 +6483,18 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         29.120000000000005,
-        12.100000000000001,
-        0.7749999999999999
-      ],
-      [
-        29.120000000000005,
-        11.46,
-        0.6749999999999999
-      ],
-      [
-        29.120000000000005,
-        11.46,
+        12.74,
         1.1607975290887294
+      ],
+      [
+        29.120000000000005,
+        12.100000000000001,
+        1.1607975290887294
+      ],
+      [
+        29.120000000000005,
+        11.46,
+        1.0607975290887293
       ],
       [
         28.560000000000002,
@@ -6489,17 +6504,17 @@ window.XALZEROPH_LIVE = Object.freeze({
       [
         28.000000000000004,
         11.46,
-        1.0607975290887293
+        1.1607975290887294
+      ],
+      [
+        28.000000000000004,
+        11.46,
+        0.6749999999999999
       ],
       [
         28.000000000000004,
         12.100000000000001,
-        1.1607975290887294
-      ],
-      [
-        28.000000000000004,
-        12.74,
-        1.1607975290887294
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -6518,28 +6533,18 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         28.000000000000004,
-        14.020000000000001,
-        1.1607975290887294
-      ],
-      [
-        28.000000000000004,
         14.66,
-        1.1607975290887294
+        0.7749999999999999
       ],
       [
         28.000000000000004,
         15.3,
-        1.0607975290887293
+        0.6749999999999999
       ],
       [
         28.000000000000004,
         15.940000000000001,
-        1.1607975290887294
-      ],
-      [
-        28.000000000000004,
-        16.580000000000002,
-        1.1607975290887294
+        0.7749999999999999
       ],
       [
         28.000000000000004,
@@ -7127,164 +7132,199 @@ window.XALZEROPH_LIVE = Object.freeze({
         0.6749999999999999
       ],
       [
+        19.040000000000003,
+        19.14,
+        2.413839938434566
+      ],
+      [
         18.480000000000004,
         19.14,
-        0.7749999999999999
-      ],
-      [
-        17.92,
-        19.14,
-        0.6749999999999999
-      ],
-      [
-        17.92,
-        18.5,
-        0.7749999999999999
-      ],
-      [
-        17.92,
-        17.86,
-        0.6749999999999999
-      ],
-      [
-        17.92,
-        17.22,
-        0.7749999999999999
-      ],
-      [
-        17.92,
-        16.580000000000002,
-        0.6749999999999999
-      ],
-      [
-        17.92,
-        15.940000000000001,
-        0.7749999999999999
-      ],
-      [
-        17.92,
-        15.3,
-        0.6749999999999999
-      ],
-      [
-        17.92,
-        14.66,
-        0.7749999999999999
-      ],
-      [
-        17.92,
-        14.020000000000001,
-        0.6749999999999999
-      ],
-      [
-        17.92,
-        13.38,
-        0.7749999999999999
-      ],
-      [
-        17.92,
-        12.74,
-        0.6749999999999999
-      ],
-      [
-        17.92,
-        12.100000000000001,
-        0.7749999999999999
-      ],
-      [
-        17.92,
-        11.46,
-        0.6749999999999999
-      ],
-      [
-        17.36,
-        11.46,
-        0.7749999999999999
-      ],
-      [
-        16.8,
-        11.46,
-        0.6749999999999999
-      ],
-      [
-        16.8,
-        12.100000000000001,
-        0.7749999999999999
-      ],
-      [
-        16.8,
-        12.74,
-        0.6749999999999999
-      ],
-      [
-        16.8,
-        13.38,
-        0.7749999999999999
-      ],
-      [
-        16.8,
-        14.020000000000001,
-        0.6749999999999999
-      ],
-      [
-        16.8,
-        14.66,
-        0.7749999999999999
-      ],
-      [
-        16.8,
-        15.3,
-        0.6749999999999999
-      ],
-      [
-        16.8,
-        15.3,
-        1.1607975290887294
-      ],
-      [
-        16.8,
-        15.940000000000001,
-        1.1607975290887294
-      ],
-      [
-        16.8,
-        16.580000000000002,
-        1.0607975290887293
-      ],
-      [
-        16.8,
-        16.580000000000002,
-        1.3864746164765154
-      ],
-      [
-        16.8,
-        17.22,
-        1.3864746164765154
-      ],
-      [
-        16.8,
-        17.86,
-        1.2864746164765153
-      ],
-      [
-        16.8,
-        17.86,
         2.413839938434566
       ],
       [
-        16.8,
-        18.5,
-        2.413839938434566
-      ],
-      [
-        16.8,
+        17.92,
         19.14,
         2.313839938434566
       ],
       [
+        17.92,
+        18.5,
+        2.413839938434566
+      ],
+      [
+        17.92,
+        17.86,
+        2.413839938434566
+      ],
+      [
+        17.92,
+        17.86,
+        1.2864746164765153
+      ],
+      [
+        17.92,
+        17.22,
+        1.3864746164765154
+      ],
+      [
+        17.92,
+        16.580000000000002,
+        1.3864746164765154
+      ],
+      [
+        17.92,
+        16.580000000000002,
+        1.0607975290887293
+      ],
+      [
+        17.92,
+        15.940000000000001,
+        1.1607975290887294
+      ],
+      [
+        17.92,
+        15.3,
+        1.1607975290887294
+      ],
+      [
+        17.92,
+        15.3,
+        0.6749999999999999
+      ],
+      [
+        17.92,
+        14.66,
+        0.7749999999999999
+      ],
+      [
+        17.92,
+        14.020000000000001,
+        0.6749999999999999
+      ],
+      [
+        17.92,
+        13.38,
+        0.7749999999999999
+      ],
+      [
+        17.92,
+        12.74,
+        0.6749999999999999
+      ],
+      [
+        17.92,
+        12.100000000000001,
+        0.7749999999999999
+      ],
+      [
+        17.92,
+        11.46,
+        0.6749999999999999
+      ],
+      [
+        17.92,
+        11.46,
+        2.2822687382057607
+      ],
+      [
+        17.36,
+        11.46,
+        2.2822687382057607
+      ],
+      [
+        16.8,
+        11.46,
+        2.1822687382057606
+      ],
+      [
+        16.8,
+        11.46,
+        3.3600130870668163
+      ],
+      [
+        16.8,
+        12.100000000000001,
+        3.3600130870668163
+      ],
+      [
+        16.8,
+        12.74,
+        3.2600130870668163
+      ],
+      [
+        16.8,
+        13.38,
+        3.3600130870668163
+      ],
+      [
+        16.8,
+        14.020000000000001,
+        3.3600130870668163
+      ],
+      [
+        16.8,
+        14.020000000000001,
+        2.9253145549110817
+      ],
+      [
+        16.8,
+        14.66,
+        3.025314554911082
+      ],
+      [
+        16.8,
+        15.3,
+        3.025314554911082
+      ],
+      [
+        16.8,
+        15.3,
+        2.2519330643963786
+      ],
+      [
+        16.8,
+        15.940000000000001,
+        2.3519330643963787
+      ],
+      [
+        16.8,
+        16.580000000000002,
+        2.3519330643963787
+      ],
+      [
+        16.8,
+        16.580000000000002,
+        1.4465950581774587
+      ],
+      [
+        16.8,
+        16.580000000000002,
+        2.6491970642802243
+      ],
+      [
+        16.8,
+        17.22,
+        2.6491970642802243
+      ],
+      [
+        16.8,
+        17.86,
+        2.549197064280224
+      ],
+      [
+        16.8,
+        18.5,
+        2.6491970642802243
+      ],
+      [
         16.8,
         19.14,
-        2.469545208681422
+        2.6491970642802243
+      ],
+      [
+        16.8,
+        19.14,
+        2.369545208681422
       ],
       [
         16.240000000000002,
@@ -7294,197 +7334,202 @@ window.XALZEROPH_LIVE = Object.freeze({
       [
         15.680000000000001,
         19.14,
-        2.369545208681422
+        2.469545208681422
       ],
       [
         15.680000000000001,
         19.14,
-        2.6491970642802243
-      ],
-      [
-        15.680000000000001,
-        18.5,
-        2.6491970642802243
-      ],
-      [
-        15.680000000000001,
-        17.86,
-        2.549197064280224
-      ],
-      [
-        15.680000000000001,
-        17.22,
-        2.6491970642802243
-      ],
-      [
-        15.680000000000001,
-        16.580000000000002,
-        2.6491970642802243
-      ],
-      [
-        15.680000000000001,
-        16.580000000000002,
-        1.4465950581774587
-      ],
-      [
-        15.680000000000001,
-        16.580000000000002,
-        2.3519330643963787
-      ],
-      [
-        15.680000000000001,
-        15.940000000000001,
-        2.3519330643963787
-      ],
-      [
-        15.680000000000001,
-        15.3,
-        2.2519330643963786
-      ],
-      [
-        15.680000000000001,
-        15.3,
-        3.025314554911082
-      ],
-      [
-        15.680000000000001,
-        14.66,
-        3.025314554911082
-      ],
-      [
-        15.680000000000001,
-        14.020000000000001,
-        2.9253145549110817
-      ],
-      [
-        15.680000000000001,
-        14.020000000000001,
-        3.3600130870668163
-      ],
-      [
-        15.680000000000001,
-        13.38,
-        3.3600130870668163
-      ],
-      [
-        15.680000000000001,
-        12.74,
-        3.2600130870668163
-      ],
-      [
-        15.680000000000001,
-        12.100000000000001,
-        3.3600130870668163
-      ],
-      [
-        15.680000000000001,
-        11.46,
-        3.3600130870668163
-      ],
-      [
-        15.680000000000001,
-        11.46,
-        2.1822687382057606
-      ],
-      [
-        15.120000000000001,
-        11.46,
-        2.2822687382057607
-      ],
-      [
-        14.560000000000002,
-        11.46,
-        2.143868121293636
-      ],
-      [
-        14.560000000000002,
-        11.46,
-        3.582110816897002
-      ],
-      [
-        14.560000000000002,
-        12.100000000000001,
-        3.582110816897002
-      ],
-      [
-        14.560000000000002,
-        12.74,
-        3.482110816897002
-      ],
-      [
-        14.560000000000002,
-        13.38,
-        3.582110816897002
-      ],
-      [
-        14.560000000000002,
-        14.020000000000001,
-        3.582110816897002
-      ],
-      [
-        14.560000000000002,
-        14.020000000000001,
-        3.0396622430228817
-      ],
-      [
-        14.560000000000002,
-        14.66,
-        3.1396622430228818
-      ],
-      [
-        14.560000000000002,
-        15.3,
-        3.1396622430228818
-      ],
-      [
-        14.560000000000002,
-        15.3,
-        2.9349945933689536
-      ],
-      [
-        14.560000000000002,
-        15.940000000000001,
-        3.0349945933689537
-      ],
-      [
-        14.560000000000002,
-        16.580000000000002,
-        3.0349945933689537
-      ],
-      [
-        14.560000000000002,
-        16.580000000000002,
-        2.28374676204176
-      ],
-      [
-        14.560000000000002,
-        17.22,
-        2.3837467620417603
-      ],
-      [
-        14.560000000000002,
-        17.86,
-        2.3837467620417603
-      ],
-      [
-        14.560000000000002,
-        17.86,
         0.6749999999999999
       ],
       [
-        14.560000000000002,
+        15.680000000000001,
         18.5,
         0.7749999999999999
       ],
       [
+        15.680000000000001,
+        17.86,
+        0.6749999999999999
+      ],
+      [
+        15.680000000000001,
+        17.86,
+        2.3837467620417603
+      ],
+      [
+        15.680000000000001,
+        17.22,
+        2.3837467620417603
+      ],
+      [
+        15.680000000000001,
+        16.580000000000002,
+        2.28374676204176
+      ],
+      [
+        15.680000000000001,
+        16.580000000000002,
+        3.0349945933689537
+      ],
+      [
+        15.680000000000001,
+        15.940000000000001,
+        3.0349945933689537
+      ],
+      [
+        15.680000000000001,
+        15.3,
+        2.9349945933689536
+      ],
+      [
+        15.680000000000001,
+        15.3,
+        3.1396622430228818
+      ],
+      [
+        15.680000000000001,
+        14.66,
+        3.1396622430228818
+      ],
+      [
+        15.680000000000001,
+        14.020000000000001,
+        3.0396622430228817
+      ],
+      [
+        15.680000000000001,
+        14.020000000000001,
+        3.582110816897002
+      ],
+      [
+        15.680000000000001,
+        13.38,
+        3.582110816897002
+      ],
+      [
+        15.680000000000001,
+        12.74,
+        3.482110816897002
+      ],
+      [
+        15.680000000000001,
+        12.100000000000001,
+        3.582110816897002
+      ],
+      [
+        15.680000000000001,
+        11.46,
+        3.582110816897002
+      ],
+      [
+        15.680000000000001,
+        11.46,
+        2.143868121293636
+      ],
+      [
+        15.120000000000001,
+        11.46,
+        2.243868121293636
+      ],
+      [
         14.560000000000002,
-        19.14,
+        11.46,
+        2.243868121293636
+      ],
+      [
+        14.560000000000002,
+        11.46,
         0.6749999999999999
       ],
       [
         14.560000000000002,
-        19.14,
+        11.46,
+        1.5465950581774588
+      ],
+      [
+        14.560000000000002,
+        12.100000000000001,
+        1.5465950581774588
+      ],
+      [
+        14.560000000000002,
+        12.74,
+        1.4465950581774587
+      ],
+      [
+        14.560000000000002,
+        13.38,
+        1.5465950581774588
+      ],
+      [
+        14.560000000000002,
+        14.020000000000001,
+        1.5465950581774588
+      ],
+      [
+        14.560000000000002,
+        14.020000000000001,
+        1.0607975290887293
+      ],
+      [
+        14.560000000000002,
+        14.66,
+        1.1607975290887294
+      ],
+      [
+        14.560000000000002,
+        15.3,
+        1.1607975290887294
+      ],
+      [
+        14.560000000000002,
+        15.3,
+        0.6749999999999999
+      ],
+      [
+        14.560000000000002,
+        15.3,
+        1.5465950581774588
+      ],
+      [
+        14.560000000000002,
+        15.940000000000001,
+        1.5465950581774588
+      ],
+      [
+        14.560000000000002,
+        16.580000000000002,
+        1.4465950581774587
+      ],
+      [
+        14.560000000000002,
+        16.580000000000002,
+        2.9296647328314336
+      ],
+      [
+        14.560000000000002,
+        17.22,
+        2.9296647328314336
+      ],
+      [
+        14.560000000000002,
+        17.86,
+        2.8296647328314335
+      ],
+      [
+        14.560000000000002,
+        17.86,
         4.022586700476326
+      ],
+      [
+        14.560000000000002,
+        18.5,
+        4.022586700476326
+      ],
+      [
+        14.560000000000002,
+        19.14,
+        3.9225867004763266
       ],
       [
         14.000000000000002,
@@ -7494,102 +7539,97 @@ window.XALZEROPH_LIVE = Object.freeze({
       [
         13.440000000000001,
         19.14,
-        3.9225867004763266
+        4.022586700476326
+      ],
+      [
+        13.440000000000001,
+        19.14,
+        0.6749999999999999
       ],
       [
         13.440000000000001,
         18.5,
-        4.022586700476326
+        0.7749999999999999
       ],
       [
         13.440000000000001,
         17.86,
-        4.022586700476326
+        0.6749999999999999
       ],
       [
         13.440000000000001,
         17.86,
-        2.8296647328314335
+        1.5465950581774588
       ],
       [
         13.440000000000001,
         17.22,
-        2.9296647328314336
-      ],
-      [
-        13.440000000000001,
-        16.580000000000002,
-        2.9296647328314336
+        1.5465950581774588
       ],
       [
         13.440000000000001,
         16.580000000000002,
         1.4465950581774587
+      ],
+      [
+        13.440000000000001,
+        16.580000000000002,
+        1.8580705922049061
       ],
       [
         13.440000000000001,
         15.940000000000001,
-        1.5465950581774588
+        1.8580705922049061
       ],
       [
         13.440000000000001,
         15.3,
-        1.5465950581774588
+        1.758070592204906
       ],
       [
         13.440000000000001,
         15.3,
-        0.6749999999999999
-      ],
-      [
-        13.440000000000001,
-        15.3,
-        1.1607975290887294
+        3.227727854434756
       ],
       [
         13.440000000000001,
         14.66,
-        1.1607975290887294
+        3.227727854434756
       ],
       [
         13.440000000000001,
         14.020000000000001,
-        1.0607975290887293
+        3.127727854434756
       ],
       [
         13.440000000000001,
         14.020000000000001,
-        1.5465950581774588
+        3.5526158008863282
       ],
       [
         13.440000000000001,
         13.38,
-        1.5465950581774588
+        3.5526158008863282
       ],
       [
         13.440000000000001,
         12.74,
-        1.4465950581774587
+        3.452615800886328
+      ],
+      [
+        13.440000000000001,
+        12.74,
+        4.225
       ],
       [
         13.440000000000001,
         12.100000000000001,
-        1.5465950581774588
-      ],
-      [
-        13.440000000000001,
-        11.46,
-        1.5465950581774588
-      ],
-      [
-        13.440000000000001,
-        11.46,
-        0.6749999999999999
-      ],
-      [
-        13.440000000000001,
-        11.46,
         4.225
+      ],
+      [
+        13.440000000000001,
+        11.46,
+        4.125
       ],
       [
         12.88,
@@ -7599,77 +7639,57 @@ window.XALZEROPH_LIVE = Object.freeze({
       [
         12.32,
         11.46,
-        4.125
+        4.225
+      ],
+      [
+        12.32,
+        11.46,
+        0.6749999999999999
       ],
       [
         12.32,
         12.100000000000001,
-        4.225
+        0.7749999999999999
       ],
       [
         12.32,
         12.74,
-        4.225
-      ],
-      [
-        12.32,
-        12.74,
-        3.452615800886328
+        0.6749999999999999
       ],
       [
         12.32,
         13.38,
-        3.5526158008863282
+        0.7749999999999999
       ],
       [
         12.32,
         14.020000000000001,
-        3.5526158008863282
-      ],
-      [
-        12.32,
-        14.020000000000001,
-        3.127727854434756
+        0.6749999999999999
       ],
       [
         12.32,
         14.66,
-        3.227727854434756
+        0.7749999999999999
       ],
       [
         12.32,
         15.3,
-        3.227727854434756
-      ],
-      [
-        12.32,
-        15.3,
-        1.758070592204906
+        0.6749999999999999
       ],
       [
         12.32,
         15.940000000000001,
-        1.8580705922049061
+        0.7749999999999999
       ],
       [
         12.32,
         16.580000000000002,
-        1.8580705922049061
-      ],
-      [
-        12.32,
-        16.580000000000002,
-        1.4465950581774587
+        0.6749999999999999
       ],
       [
         12.32,
         17.22,
-        1.5465950581774588
-      ],
-      [
-        12.32,
-        17.86,
-        1.5465950581774588
+        0.7749999999999999
       ],
       [
         12.32,
@@ -7768,28 +7788,38 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         10.080000000000002,
+        11.46,
+        1.3864746164765154
+      ],
+      [
+        10.080000000000002,
         12.100000000000001,
-        0.7749999999999999
+        1.3864746164765154
       ],
       [
         10.080000000000002,
         12.74,
-        0.6749999999999999
+        1.2864746164765153
       ],
       [
         10.080000000000002,
         13.38,
-        0.7749999999999999
+        1.3864746164765154
       ],
       [
         10.080000000000002,
         14.020000000000001,
-        0.6749999999999999
+        1.2864746164765153
       ],
       [
         10.080000000000002,
         14.66,
-        0.7749999999999999
+        1.3864746164765154
+      ],
+      [
+        10.080000000000002,
+        15.3,
+        1.3864746164765154
       ],
       [
         10.080000000000002,
@@ -7868,38 +7898,28 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         8.96,
-        15.3,
-        1.3864746164765154
-      ],
-      [
-        8.96,
         14.66,
-        1.3864746164765154
+        0.7749999999999999
       ],
       [
         8.96,
         14.020000000000001,
-        1.2864746164765153
+        0.6749999999999999
       ],
       [
         8.96,
         13.38,
-        1.3864746164765154
+        0.7749999999999999
       ],
       [
         8.96,
         12.74,
-        1.2864746164765153
+        0.6749999999999999
       ],
       [
         8.96,
         12.100000000000001,
-        1.3864746164765154
-      ],
-      [
-        8.96,
-        11.46,
-        1.3864746164765154
+        0.7749999999999999
       ],
       [
         8.96,
@@ -8148,28 +8168,43 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         4.48,
+        16.580000000000002,
+        1.5465950581774588
+      ],
+      [
+        4.48,
         15.940000000000001,
-        0.7749999999999999
+        1.5465950581774588
       ],
       [
         4.48,
         15.3,
-        0.6749999999999999
+        1.4465950581774587
+      ],
+      [
+        4.48,
+        15.3,
+        1.7722721455652453
       ],
       [
         4.48,
         14.66,
-        0.7749999999999999
+        1.7722721455652453
       ],
       [
         4.48,
         14.020000000000001,
-        0.6749999999999999
+        1.6722721455652452
       ],
       [
         4.48,
         13.38,
-        0.7749999999999999
+        1.7722721455652453
+      ],
+      [
+        4.48,
+        12.74,
+        1.7722721455652453
       ],
       [
         4.48,
@@ -8208,43 +8243,28 @@ window.XALZEROPH_LIVE = Object.freeze({
       ],
       [
         3.3600000000000003,
-        12.74,
-        1.7722721455652453
-      ],
-      [
-        3.3600000000000003,
         13.38,
-        1.7722721455652453
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
         14.020000000000001,
-        1.6722721455652452
+        0.6749999999999999
       ],
       [
         3.3600000000000003,
         14.66,
-        1.7722721455652453
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
         15.3,
-        1.7722721455652453
-      ],
-      [
-        3.3600000000000003,
-        15.3,
-        1.4465950581774587
+        0.6749999999999999
       ],
       [
         3.3600000000000003,
         15.940000000000001,
-        1.5465950581774588
-      ],
-      [
-        3.3600000000000003,
-        16.580000000000002,
-        1.5465950581774588
+        0.7749999999999999
       ],
       [
         3.3600000000000003,
@@ -8270,171 +8290,186 @@ window.XALZEROPH_LIVE = Object.freeze({
         3.3600000000000003,
         19.14,
         0.6749999999999999
+      ],
+      [
+        3.3600000000000003,
+        19.14,
+        3.285691092005534
       ],
       [
         2.8000000000000003,
         19.14,
-        0.7749999999999999
+        3.285691092005534
       ],
       [
         2.24,
         19.14,
-        0.6749999999999999
+        3.185691092005534
       ],
       [
         2.24,
         18.5,
-        0.7749999999999999
+        3.285691092005534
       ],
       [
         2.24,
-        17.86,
-        0.6749999999999999
-      ],
-      [
-        2.24,
-        17.22,
-        0.7749999999999999
-      ],
-      [
-        2.24,
-        16.580000000000002,
-        0.6749999999999999
-      ],
-      [
-        2.24,
-        15.940000000000001,
-        0.7749999999999999
-      ],
-      [
-        2.24,
-        15.3,
-        0.6749999999999999
-      ],
-      [
-        2.24,
-        14.66,
-        0.7749999999999999
-      ],
-      [
-        2.24,
-        14.020000000000001,
-        0.6749999999999999
-      ],
-      [
-        2.24,
-        13.38,
-        0.7749999999999999
-      ],
-      [
-        2.24,
-        12.74,
-        0.6749999999999999
-      ],
-      [
-        2.24,
-        12.100000000000001,
-        0.7749999999999999
-      ],
-      [
-        2.24,
-        11.46,
-        0.6749999999999999
-      ],
-      [
-        1.6800000000000002,
-        11.46,
-        0.7749999999999999
-      ],
-      [
-        1.12,
-        11.46,
-        0.6749999999999999
-      ],
-      [
-        1.12,
-        12.100000000000001,
-        0.7749999999999999
-      ],
-      [
-        1.12,
-        12.74,
-        0.6749999999999999
-      ],
-      [
-        1.12,
-        12.74,
-        2.588418028889357
-      ],
-      [
-        1.12,
-        13.38,
-        2.588418028889357
-      ],
-      [
-        1.12,
-        14.020000000000001,
-        2.488418028889357
-      ],
-      [
-        1.12,
-        14.020000000000001,
-        3.0349945933689537
-      ],
-      [
-        1.12,
-        14.66,
-        3.0349945933689537
-      ],
-      [
-        1.12,
-        15.3,
-        2.9349945933689536
-      ],
-      [
-        1.12,
-        15.3,
-        3.6464692098454696
-      ],
-      [
-        1.12,
-        15.940000000000001,
-        3.6464692098454696
-      ],
-      [
-        1.12,
-        16.580000000000002,
-        3.5464692098454695
-      ],
-      [
-        1.12,
-        17.22,
-        3.6464692098454696
-      ],
-      [
-        1.12,
-        17.86,
-        3.6464692098454696
-      ],
-      [
-        1.12,
         17.86,
         3.141140266858881
       ],
       [
+        2.24,
+        17.86,
+        3.6464692098454696
+      ],
+      [
+        2.24,
+        17.22,
+        3.6464692098454696
+      ],
+      [
+        2.24,
+        16.580000000000002,
+        3.5464692098454695
+      ],
+      [
+        2.24,
+        15.940000000000001,
+        3.6464692098454696
+      ],
+      [
+        2.24,
+        15.3,
+        3.6464692098454696
+      ],
+      [
+        2.24,
+        15.3,
+        2.9349945933689536
+      ],
+      [
+        2.24,
+        14.66,
+        3.0349945933689537
+      ],
+      [
+        2.24,
+        14.020000000000001,
+        3.0349945933689537
+      ],
+      [
+        2.24,
+        14.020000000000001,
+        2.488418028889357
+      ],
+      [
+        2.24,
+        13.38,
+        2.588418028889357
+      ],
+      [
+        2.24,
+        12.74,
+        2.588418028889357
+      ],
+      [
+        2.24,
+        12.74,
+        0.6749999999999999
+      ],
+      [
+        2.24,
+        12.100000000000001,
+        0.7749999999999999
+      ],
+      [
+        2.24,
+        11.46,
+        0.6749999999999999
+      ],
+      [
+        2.24,
+        11.46,
+        2.9179466540810357
+      ],
+      [
+        1.6800000000000002,
+        11.46,
+        2.9179466540810357
+      ],
+      [
+        1.12,
+        11.46,
+        2.8179466540810356
+      ],
+      [
+        1.12,
+        12.100000000000001,
+        2.9179466540810357
+      ],
+      [
+        1.12,
+        12.74,
+        2.9179466540810357
+      ],
+      [
+        1.12,
+        12.74,
+        0.6749999999999999
+      ],
+      [
+        1.12,
+        13.38,
+        0.7749999999999999
+      ],
+      [
+        1.12,
+        14.020000000000001,
+        0.6749999999999999
+      ],
+      [
+        1.12,
+        14.66,
+        0.7749999999999999
+      ],
+      [
+        1.12,
+        15.3,
+        0.6749999999999999
+      ],
+      [
+        1.12,
+        15.940000000000001,
+        0.7749999999999999
+      ],
+      [
+        1.12,
+        16.580000000000002,
+        0.6749999999999999
+      ],
+      [
+        1.12,
+        17.22,
+        0.7749999999999999
+      ],
+      [
+        1.12,
+        17.86,
+        0.6749999999999999
+      ],
+      [
         1.12,
         18.5,
-        3.247727186125624
+        0.7749999999999999
       ],
       [
         1.12,
         19.14,
-        3.147727186125624
+        0.6749999999999999
       ]
     ],
     "weeks": 53,
     "maximum": 491,
-    "offset": 6,
+    "offset": 0,
     "bands": 2,
     "bandWeeks": 27,
     "monthMarkers": [
@@ -8449,7 +8484,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-01",
         "world": [
-          4.48,
+          3.3600000000000003,
           8.73,
           0
         ]
@@ -8457,7 +8492,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-02",
         "world": [
-          8.96,
+          7.840000000000001,
           8.73,
           0
         ]
@@ -8465,7 +8500,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-03",
         "world": [
-          13.440000000000001,
+          12.32,
           8.73,
           0
         ]
@@ -8473,7 +8508,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-04",
         "world": [
-          19.040000000000003,
+          17.92,
           8.73,
           0
         ]
@@ -8481,7 +8516,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-05",
         "world": [
-          23.520000000000003,
+          22.400000000000002,
           8.73,
           0
         ]
@@ -8489,7 +8524,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-06",
         "world": [
-          29.120000000000005,
+          28.000000000000004,
           8.73,
           0
         ]
@@ -8497,7 +8532,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-07",
         "world": [
-          25.76,
+          26.880000000000003,
           20.19,
           0
         ]
@@ -8505,7 +8540,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-08",
         "world": [
-          21.28,
+          22.400000000000002,
           20.19,
           0
         ]
@@ -8513,7 +8548,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-09",
         "world": [
-          15.680000000000001,
+          16.8,
           20.19,
           0
         ]
@@ -8521,7 +8556,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-10",
         "world": [
-          11.200000000000001,
+          12.32,
           20.19,
           0
         ]
@@ -8529,7 +8564,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-11",
         "world": [
-          6.720000000000001,
+          7.840000000000001,
           20.19,
           0
         ]
@@ -8537,7 +8572,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       {
         "month": "2026-12",
         "world": [
-          1.12,
+          2.24,
           20.19,
           0
         ]
@@ -8545,390 +8580,390 @@ window.XALZEROPH_LIVE = Object.freeze({
     ],
     "phases": [
       0,
-      0.0010374362329831812,
-      0.0020748724659663625,
-      0.0031123086989495435,
-      0.004149744931932725,
-      0.0051871811649159055,
-      0.006224617397899087,
-      0.007135679389096293,
-      0.008173115622079476,
-      0.009210551855062657,
-      0.010247988088045841,
-      0.011285424321029023,
-      0.012322860554012207,
-      0.01336029678699539,
-      0.014271358778192595,
-      0.015308795011175779,
-      0.016346231244158963,
-      0.017383667477142144,
-      0.018421103710125328,
-      0.01945853994310851,
-      0.020495976176091692,
-      0.021407038167288898,
-      0.022444474400272082,
-      0.023481910633255262,
-      0.024519346866238446,
-      0.02555678309922163,
-      0.02659421933220481,
-      0.027631655565187985,
-      0.028542717556385194,
-      0.02958015378936837,
-      0.030617590022351544,
-      0.03165502625533472,
-      0.032692462488317905,
-      0.033729898721301076,
-      0.03476733495428425,
-      0.035678396945481465,
-      0.03671583317846464,
-      0.03775326941144781,
-      0.03879070564443099,
-      0.03982814187741417,
-      0.040865578110397344,
-      0.041903014343380514,
-      0.042814076334577726,
-      0.0438515125675609,
-      0.04488894880054407,
-      0.04592638503352725,
-      0.04696382126651043,
-      0.048001257499493605,
-      0.049038693732476775,
-      0.04994975572367399,
-      0.050987191956657164,
-      0.052024628189640335,
-      0.05306206442262351,
-      0.05409950065560669,
-      0.055136936888589866,
-      0.056174373121573036,
-      0.057085435112770234,
-      0.05812287134575342,
-      0.05916030757873659,
-      0.060197743811719766,
-      0.061235180044702936,
-      0.06227261627768612,
-      0.06331005251066929,
-      0.06422111450186649,
-      0.06525855073484967,
-      0.06629598696783284,
-      0.06733342320081602,
-      0.0683708594337992,
-      0.06940829566678237,
-      0.07044573189976554,
-      0.07135679389096275,
-      0.07239423012394593,
-      0.07343166635692909,
-      0.07446910258991227,
-      0.07550653882289543,
-      0.07654397505587862,
-      0.0775814112888618,
-      0.07849247328005898,
-      0.07952990951304216,
-      0.08056734574602534,
-      0.08160478197900851,
-      0.08264221821199169,
-      0.08367965444497485,
-      0.08471709067795803,
-      0.08562815266915523,
-      0.08666558890213841,
-      0.08770302513512158,
-      0.08874046136810476,
-      0.08977789760108792,
-      0.09081533383407112,
-      0.09185277006705428,
-      0.09276383205825148,
-      0.09380126829123465,
-      0.09483870452421782,
-      0.10373288842840243,
-      0.11262707233258705,
-      0.11366450856557021,
-      0.1147019447985534,
-      0.1156130067897506,
-      0.11665044302273377,
-      0.11768787925571696,
-      0.11872531548870013,
-      0.11976275172168331,
-      0.12080018795466649,
-      0.12183762418764965,
-      0.12274868617884688,
-      0.13164287008303144,
-      0.1405370539872161,
-      0.15215155544961095,
-      0.15318899168259412,
-      0.1542264279155773,
-      0.1552638641485605,
-      0.15617492613975767,
-      0.15721236237274086,
-      0.15824979860572402,
-      0.15928723483870721,
-      0.1603246710716904,
-      0.16136210730467354,
-      0.16239954353765673,
-      0.16331060552885393,
-      0.16434804176183712,
-      0.1653854779948203,
-      0.16642291422780345,
-      0.16746035046078664,
-      0.16849778669376983,
-      0.169535222926753,
-      0.17044628491795022,
-      0.17148372115093338,
-      0.17252115738391655,
-      0.17355859361689974,
-      0.1745960298498829,
-      0.1756334660828661,
-      0.17667090231584925,
-      0.17758196430704648,
-      0.17861940054002962,
-      0.1796568367730128,
-      0.180694273005996,
-      0.18173170923897916,
-      0.18276914547196235,
-      0.18380658170494552,
-      0.1847176436961427,
-      0.1857550799291259,
-      0.18679251616210907,
-      0.18782995239509226,
-      0.18886738862807545,
-      0.18990482486105859,
-      0.19094226109404178,
-      0.19185332308523897,
-      0.19289075931822217,
-      0.19392819555120536,
-      0.1949656317841885,
-      0.19600306801717168,
-      0.19704050425015485,
-      0.19807794048313804,
-      0.19898900247433526,
-      0.20002643870731843,
-      0.2010638749403016,
-      0.20210131117328475,
-      0.20313874740626794,
-      0.20417618363925114,
-      0.21206637927186303,
-      0.22235164892996653,
-      0.23062354318844452,
-      0.23951772709262908,
-      0.24740792272524098,
-      0.26059722125369666,
-      0.2688271460370828,
-      0.28008730981222824,
-      0.28953942719033976,
-      0.30141481601367387,
-      0.313290204837008,
-      0.31432764106999117,
-      0.32393416598924085,
-      0.3318243616218528,
-      0.3431472158277403,
-      0.34405827781893755,
-      0.3450957140519207,
-      0.346133150284904,
-      0.3471705865178871,
-      0.3482080227508703,
-      0.34924545898385356,
-      0.35028289521683675,
-      0.351193957208034,
-      0.3522313934410172,
-      0.3532688296740004,
-      0.3543062659069836,
-      0.3553437021399668,
-      0.35638113837295005,
-      0.35741857460593324,
-      0.437159452452185,
-      0.44504964808479724,
-      0.44608708431778044,
-      0.4471245205507637,
-      0.4481619567837469,
-      0.44919939301673006,
-      0.4502368292497133,
-      0.45742008272374035,
-      0.4653102783563526,
-      0.46634771458933577,
-      0.47423791022194794,
-      0.4821281058545601,
-      0.4831655420875433,
-      0.48420297832052656,
-      0.4851140403117237,
-      0.48615147654470686,
-      0.48718891277769016,
-      0.4882263490106733,
-      0.4892637852436565,
-      0.4903012214766397,
-      0.49133865770962293,
-      0.4922497197008201,
-      0.4932871559338033,
-      0.49432459216678654,
-      0.4953620283997697,
-      0.4963994646327529,
-      0.49743690086573616,
-      0.49847433709871936,
-      0.49938539908991647,
-      0.5004228353228997,
-      0.5014602715558829,
-      0.502497707788866,
-      0.5035351440218493,
-      0.5045725802548325,
-      0.5056100164878157,
-      0.5065210784790128,
-      0.5075585147119961,
-      0.5085959509449792,
-      0.5096333871779625,
-      0.5106708234109456,
-      0.5117082596439289,
-      0.5127456958769121,
-      0.5136567578681093,
-      0.5146941941010925,
-      0.5157316303340757,
-      0.5167690665670589,
-      0.5178065028000421,
-      0.5188439390330253,
-      0.5198813752660084,
-      0.5207924372572056,
-      0.5218298734901888,
-      0.5228673097231721,
-      0.5239047459561552,
-      0.5249421821891385,
-      0.5259796184221217,
-      0.5270170546551048,
-      0.527928116646302,
-      0.5289655528792853,
-      0.5300029891122684,
-      0.5310404253452516,
-      0.5320778615782349,
-      0.533115297811218,
-      0.5341527340442013,
-      0.5350637960353984,
-      0.5361012322683816,
-      0.5371386685013648,
-      0.5381761047343481,
-      0.5392135409673312,
-      0.5402509772003145,
-      0.5412884134332976,
-      0.5421994754244948,
-      0.543236911657478,
-      0.5442743478904611,
-      0.5453117841234444,
-      0.5463492203564276,
-      0.5473866565894108,
-      0.548424092822394,
-      0.5493351548135912,
-      0.5503725910465743,
-      0.5514100272795576,
-      0.5524474635125408,
-      0.560337659145153,
-      0.5675155137626997,
-      0.5782599049493012,
-      0.5839746497667775,
-      0.5909477481396943,
-      0.6020268509682604,
-      0.6117834909234406,
-      0.6209530850439812,
-      0.628615952354504,
-      0.6395844688731421,
-      0.6446814722021978,
-      0.6568088892008123,
-      0.6649511130087045,
-      0.671590622960248,
-      0.6806617492456686,
-      0.6939925799947014,
-      0.6950300162276847,
-      0.7149447472169699,
-      0.7259807856600788,
-      0.7383076281375389,
-      0.7479141530567887,
-      0.7558043486894008,
-      0.763694544322013,
-      0.7733010692412627,
-      0.7941162929703488,
-      0.8032814503583813,
-      0.8109006725071455,
-      0.8231678460792544,
-      0.8307273993226673,
-      0.8403339242419169,
-      0.8413713604749001,
-      0.8422824224660973,
-      0.8433198586990805,
-      0.8443572949320637,
-      0.8453947311650469,
-      0.8464321673980302,
-      0.8474696036310133,
-      0.8485070398639966,
-      0.8494181018551937,
-      0.850455538088177,
-      0.8514929743211602,
-      0.8525304105541434,
-      0.8535678467871266,
-      0.8546052830201099,
-      0.855642719253093,
-      0.85655378124429,
-      0.8575912174772733,
-      0.8586286537102565,
-      0.8596660899432397,
-      0.8685602738474243,
-      0.8743238084751089,
-      0.8832179923792934,
-      0.8841290543704905,
-      0.8851664906034737,
-      0.8862039268364569,
-      0.8872413630694401,
-      0.8882787993024234,
-      0.8893162355354065,
-      0.8903536717683898,
-      0.8912647337595869,
-      0.8923021699925702,
-      0.8933396062255533,
-      0.8943770424585366,
-      0.8954144786915198,
-      0.8964519149245029,
-      0.8974893511574862,
-      0.8984004131486832,
-      0.8994378493816665,
-      0.9004752856146496,
-      0.9015127218476329,
-      0.9025501580806161,
-      0.9035875943135993,
-      0.9046250305465825,
-      0.9055360925377797,
-      0.9065735287707629,
-      0.9076109650037462,
-      0.9086484012367293,
-      0.9096858374697125,
-      0.9107232737026957,
-      0.9117607099356789,
-      0.9126717719268761,
-      0.9137092081598593,
-      0.9243197213506816,
-      0.9314975759682285,
-      0.9411041008874781,
-      0.9421415371204611,
-      0.9431789733534442,
-      0.9440900353446414,
-      0.9451274715776246,
-      0.9461649078106076,
-      0.9472023440435906,
-      0.9482397802765737,
-      0.9492772165095568,
-      0.9503146527425399,
-      0.951225714733737,
-      0.9522631509667201,
-      0.9665045196610152,
-      0.9746651080011731,
-      0.9835592919053574,
-      0.9915363785498466,
+      0.0009517310023639207,
+      0.0019034620047278415,
+      0.002855193007091762,
+      0.0038069240094556825,
+      0.004758655011819602,
+      0.005710386014183524,
+      0.0065461828704437425,
+      0.007497913872807664,
+      0.008449644875171584,
+      0.009401375877535508,
+      0.01035310687989943,
+      0.011304837882263353,
+      0.012256568884627275,
+      0.013092365740887492,
+      0.014044096743251414,
+      0.014995827745615337,
+      0.01594755874797926,
+      0.01689928975034318,
+      0.017851020752707104,
+      0.018802751755071026,
+      0.01963854861133124,
+      0.020590279613695164,
+      0.021542010616059086,
+      0.02249374161842301,
+      0.02344547262078693,
+      0.02439720362315085,
+      0.025348934625514765,
+      0.026184731481774987,
+      0.027136462484138903,
+      0.028088193486502818,
+      0.029039924488866733,
+      0.029991655491230656,
+      0.03094338649359457,
+      0.03189511749595848,
+      0.03273091435221871,
+      0.033682645354582624,
+      0.034634376356946536,
+      0.035586107359310455,
+      0.03653783836167437,
+      0.037489569364038286,
+      0.0384413003664022,
+      0.03927709722266242,
+      0.04022882822502634,
+      0.04118055922739025,
+      0.04213229022975417,
+      0.04308402123211808,
+      0.044035752234482,
+      0.04498748323684591,
+      0.04582328009310613,
+      0.04677501109547005,
+      0.04772674209783396,
+      0.04867847310019788,
+      0.04963020410256179,
+      0.05058193510492571,
+      0.05153366610728962,
+      0.052369462963549836,
+      0.053321193965913755,
+      0.05427292496827767,
+      0.055224655970641585,
+      0.0561763869730055,
+      0.057128117975369416,
+      0.05807984897773333,
+      0.05891564583399354,
+      0.059867376836357455,
+      0.06081910783872137,
+      0.061770838841085286,
+      0.0627225698434492,
+      0.06367430084581312,
+      0.06462603184817703,
+      0.06546182870443724,
+      0.06641355970680117,
+      0.06736529070916508,
+      0.06831702171152898,
+      0.06926875271389289,
+      0.07022048371625682,
+      0.07117221471862073,
+      0.07200801157488095,
+      0.07295974257724486,
+      0.07391147357960877,
+      0.0748632045819727,
+      0.0758149355843366,
+      0.07676666658670052,
+      0.07771839758906443,
+      0.07855419444532463,
+      0.07950592544768856,
+      0.08045765645005247,
+      0.08861706933078217,
+      0.09677648221151187,
+      0.09772821321387579,
+      0.0986799442162397,
+      0.0995157410724999,
+      0.10046747207486381,
+      0.10141920307722774,
+      0.10237093407959165,
+      0.10332266508195556,
+      0.10427439608431947,
+      0.1052261270866834,
+      0.10606192394294361,
+      0.10701365494530753,
+      0.10796538594767145,
+      0.10891711695003536,
+      0.11957211507649992,
+      0.12773152795722958,
+      0.13589094083795922,
+      0.13672673769421945,
+      0.13767846869658337,
+      0.13863019969894727,
+      0.1395819307013112,
+      0.1405336617036751,
+      0.14148539270603902,
+      0.14243712370840295,
+      0.14327292056466315,
+      0.14422465156702707,
+      0.14517638256939097,
+      0.1461281135717549,
+      0.14707984457411882,
+      0.14803157557648272,
+      0.14898330657884665,
+      0.14981910343510685,
+      0.15077083443747077,
+      0.1517225654398347,
+      0.1526742964421986,
+      0.15362602744456252,
+      0.15457775844692645,
+      0.15552948944929035,
+      0.15636528630555058,
+      0.15731701730791448,
+      0.1582687483102784,
+      0.15922047931264233,
+      0.16017221031500622,
+      0.16112394131737015,
+      0.16207567231973405,
+      0.16291146917599428,
+      0.1638632001783582,
+      0.1648149311807221,
+      0.16576666218308603,
+      0.16671839318544993,
+      0.16767012418781385,
+      0.16862185519017778,
+      0.16945765204643798,
+      0.17040938304880193,
+      0.1713611140511658,
+      0.17231284505352973,
+      0.17326457605589365,
+      0.17421630705825755,
+      0.17516803806062148,
+      0.18175786480053716,
+      0.18899623141963992,
+      0.18994796242200382,
+      0.19089969342436774,
+      0.19185142442673167,
+      0.19280315542909557,
+      0.1937548864314595,
+      0.20242614049096308,
+      0.21275607366255186,
+      0.2203061035481947,
+      0.23240580077283132,
+      0.23964416739193412,
+      0.24780358027266375,
+      0.255392112428931,
+      0.2664022289358542,
+      0.2767896735231733,
+      0.28402804014227606,
+      0.2928409457454871,
+      0.29379267674785103,
+      0.3046870096706499,
+      0.3155813425934487,
+      0.31641713944970895,
+      0.31736887045207285,
+      0.3183206014544368,
+      0.31927233245680076,
+      0.3202240634591647,
+      0.3211757944615286,
+      0.3221275254638926,
+      0.32296332232015285,
+      0.32391505332251674,
+      0.3248667843248807,
+      0.32581851532724465,
+      0.3267702463296086,
+      0.3277219773319725,
+      0.3286737083343365,
+      0.3295095051905967,
+      0.33046123619296064,
+      0.3314129671953246,
+      0.33236469819768855,
+      0.33331642920005244,
+      0.33426816020241645,
+      0.3415065268215194,
+      0.41465980910448225,
+      0.41561154010684614,
+      0.4165632711092101,
+      0.4238016377283131,
+      0.4310400043474161,
+      0.43199173534978,
+      0.439230101968883,
+      0.4458199287087987,
+      0.4467716597111626,
+      0.44772339071352657,
+      0.44867512171589047,
+      0.4496268527182545,
+      0.45057858372061843,
+      0.45153031472298233,
+      0.45236611157924256,
+      0.45331784258160646,
+      0.4542695735839704,
+      0.45522130458633436,
+      0.4561730355886983,
+      0.4571247665910622,
+      0.45807649759342617,
+      0.45891229444968634,
+      0.4598640254520503,
+      0.4608157564544142,
+      0.4617674874567782,
+      0.4627192184591421,
+      0.46367094946150605,
+      0.46462268046387,
+      0.4654584773201302,
+      0.4664102083224941,
+      0.46736193932485803,
+      0.46831367032722204,
+      0.46926540132958594,
+      0.4702171323319499,
+      0.47116886333431385,
+      0.472004660190574,
+      0.4729563911929379,
+      0.47390812219530193,
+      0.4748598531976658,
+      0.4758115842000298,
+      0.4767633152023937,
+      0.4777150462047577,
+      0.4785508430610178,
+      0.47950257406338176,
+      0.4804543050657457,
+      0.48140603606810967,
+      0.48235776707047356,
+      0.4833094980728376,
+      0.48426122907520147,
+      0.48509702593146165,
+      0.48604875693382554,
+      0.48700048793618955,
+      0.4879522189385535,
+      0.4889039499409174,
+      0.4898556809432814,
+      0.4908074119456453,
+      0.4916432088019055,
+      0.49259493980426944,
+      0.4935466708066334,
+      0.4944984018089973,
+      0.4954501328113613,
+      0.4964018638137252,
+      0.49735359481608915,
+      0.49818939167234927,
+      0.4991411226747133,
+      0.5000928536770772,
+      0.5010445846794411,
+      0.5019963156818051,
+      0.502948046684169,
+      0.5038997776865329,
+      0.5156035929139229,
+      0.5254603627747652,
+      0.5320452366713867,
+      0.5392836032904897,
+      0.5402353342928536,
+      0.5411870652952177,
+      0.5421387962975815,
+      0.55330563560282,
+      0.5633680152352633,
+      0.5703978336998201,
+      0.5788099044624903,
+      0.5877605237189109,
+      0.5979243538465742,
+      0.6043213869297112,
+      0.616252549698261,
+      0.617204280700625,
+      0.6294338178111979,
+      0.6377555554156075,
+      0.6438465586604211,
+      0.651316132769929,
+      0.662441673183133,
+      0.673451789690056,
+      0.6822646952932669,
+      0.6895030619123701,
+      0.696741428531473,
+      0.7055543341346839,
+      0.71686282498363,
+      0.7269871483836178,
+      0.7452566730865857,
+      0.7462084040889497,
+      0.7550213096921606,
+      0.7619563491259466,
+      0.7732101004686999,
+      0.7801998794086787,
+      0.7886078799685325,
+      0.8077035054289491,
+      0.8086552364313131,
+      0.8096069674336771,
+      0.8105586984360409,
+      0.8115104294384049,
+      0.8124621604407689,
+      0.8134138914431328,
+      0.814249688299393,
+      0.8152014193017569,
+      0.8161531503041208,
+      0.8171048813064847,
+      0.8180566123088487,
+      0.8190083433112127,
+      0.8199600743135765,
+      0.8207958711698369,
+      0.8289552840505664,
+      0.834242678508144,
+      0.8424020913888736,
+      0.8433538223912376,
+      0.8443055533936016,
+      0.8452572843959655,
+      0.8460930812522256,
+      0.8470448122545896,
+      0.8479965432569535,
+      0.8489482742593174,
+      0.8499000052616814,
+      0.8508517362640454,
+      0.8518034672664092,
+      0.8526392641226694,
+      0.8535909951250333,
+      0.8545427261273973,
+      0.8554944571297612,
+      0.8564461881321253,
+      0.8573979191344893,
+      0.858349650136853,
+      0.8591854469931133,
+      0.8601371779954772,
+      0.8610889089978412,
+      0.8620406400002051,
+      0.8629923710025691,
+      0.863944102004933,
+      0.8648958330072969,
+      0.865731629863557,
+      0.866683360865921,
+      0.867635091868285,
+      0.8685868228706489,
+      0.8695385538730128,
+      0.8704902848753768,
+      0.8714420158777407,
+      0.872277812734001,
+      0.8732295437363649,
+      0.8741812747387289,
+      0.8829941803419398,
+      0.8895790542385613,
+      0.899313006103399,
+      0.9002647371057628,
+      0.9011005339620229,
+      0.9020522649643868,
+      0.9030039959667507,
+      0.9039557269691144,
+      0.9049074579714783,
+      0.9058591889738422,
+      0.9068109199762059,
+      0.9220729840935759,
+      0.927394480489465,
+      0.9347125598342286,
+      0.942871972714958,
+      0.9503583942162819,
+      0.96342324742994,
+      0.9643749784323039,
+      0.97813618287577,
+      0.9925459271984235,
+      0.9934976582007872,
+      0.9944493892031511,
+      0.9954011202055149,
+      0.9963528512078786,
       0.9973045822102425
     ],
     "travel": 0.9973045822102425,
-    "duration": 21.84
+    "duration": 21.98
   },
-  "sceneBlobSha": "086d71e98b79445524933fe171e5c19f5219e755",
+  "sceneBlobSha": "e3a0f017f88bce9b218b4eecb4a13dd7afd9fb96",
   "meshSignature": "",
   "meshes": {},
   "version": 2,
   "sourceSchemaVersion": 14,
-  "snapshotHash": "8b691c327fbd73051ad98cc0020bce23c461118c1b2c9fc9baa5e393ced8618e",
+  "snapshotHash": "cf62dcd8dc851417df36006148ba42198f659d080752c9b6920a4f60fb5302b8",
   "source": {
     "repository": "Xalzeroph/Xalzeroph",
     "ref": "main",
-    "revision": "9247a2025fd582a77d8cdf5baed1533171abaa13",
+    "revision": "e54adfd46a26b1e7e513a44302ae7ba434746908",
     "path": "profile-data.json"
   },
   "identity": {
@@ -9329,44 +9364,44 @@ window.XALZEROPH_LIVE = Object.freeze({
         ],
         "dependencies": [],
         "sourceTree": {
-          "sha": "1ac99fc4c0ae26ec45e0c511de5a1182ee86ef8b",
-          "files": 41,
-          "bytes": 289986,
+          "sha": "8f911e01202b834235b5a069ee5b62819d8e71f8",
+          "files": 47,
+          "bytes": 472705,
           "groups": [
+            {
+              "path": "governance",
+              "files": 13,
+              "bytes": 123418
+            },
             {
               "path": ".",
               "files": 10,
-              "bytes": 16347
+              "bytes": 17112
             },
             {
               "path": ".github",
               "files": 9,
-              "bytes": 12018
-            },
-            {
-              "path": "governance",
-              "files": 9,
-              "bytes": 90473
+              "bytes": 13629
             },
             {
               "path": "standards",
               "files": 6,
-              "bytes": 23853
+              "bytes": 30846
+            },
+            {
+              "path": "research",
+              "files": 4,
+              "bytes": 286868
             },
             {
               "path": "templates",
               "files": 3,
-              "bytes": 663
+              "bytes": 586
             },
             {
               "path": "presets",
               "files": 2,
               "bytes": 246
-            },
-            {
-              "path": "research",
-              "files": 2,
-              "bytes": 146386
             }
           ]
         },
@@ -9384,15 +9419,15 @@ window.XALZEROPH_LIVE = Object.freeze({
           "successRate": 1,
           "latestStatus": "completed",
           "latestConclusion": "success",
-          "latestAt": "2026-12-06T20:01:50Z",
-          "latestUrl": "https://github.com/Xalzeroph/.github/actions/runs/47694951267"
+          "latestAt": "2026-12-06T20:32:10Z",
+          "latestUrl": "https://github.com/Xalzeroph/.github/actions/runs/47698157311"
         },
         "createdAt": "2026-12-06T18:19:28Z",
-        "pushedAt": "2026-12-06T20:01:01Z",
+        "pushedAt": "2026-12-06T20:31:23Z",
         "physics": {
           "mass": 1,
-          "luminosity": 0.999973,
-          "orbitRadius": 0.613751,
+          "luminosity": 0.998361,
+          "orbitRadius": 0.613951,
           "orbitPhase": 0.90118,
           "spectralClass": "Python",
           "halo": 0
@@ -9466,8 +9501,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-12-04T19:20:31Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.983214,
-          "orbitRadius": 0.535856,
+          "luminosity": 0.981457,
+          "orbitRadius": 0.536047,
           "orbitPhase": 0.29166,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -9551,8 +9586,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-12-02T15:14:16Z",
         "physics": {
           "mass": 2.386294,
-          "luminosity": 0.965586,
-          "orbitRadius": 0.511283,
+          "luminosity": 0.963861,
+          "orbitRadius": 0.511461,
           "orbitPhase": 0.10905,
           "spectralClass": "Python",
           "halo": 0.267949
@@ -9639,8 +9674,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-11-26T09:13:25Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.916578,
-          "orbitRadius": 0.543222,
+          "luminosity": 0.91494,
+          "orbitRadius": 0.543407,
           "orbitPhase": 0.24143,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -9978,8 +10013,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-10-13T17:59:08Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.637161,
-          "orbitRadius": 0.577764,
+          "luminosity": 0.636023,
+          "orbitRadius": 0.577919,
           "orbitPhase": 0.46828,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -10115,8 +10150,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-09-21T03:05:43Z",
         "physics": {
           "mass": 2.94591,
-          "luminosity": 0.527695,
-          "orbitRadius": 0.526504,
+          "luminosity": 0.526752,
+          "orbitRadius": 0.526627,
           "orbitPhase": 0.39077,
           "spectralClass": "Rust",
           "halo": 0.333333
@@ -10233,8 +10268,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-09-21T03:03:11Z",
         "physics": {
           "mass": 3.639057,
-          "luminosity": 0.527688,
-          "orbitRadius": 0.472078,
+          "luminosity": 0.526745,
+          "orbitRadius": 0.472185,
           "orbitPhase": 0.60238,
           "spectralClass": "TypeScript",
           "halo": 0.5
@@ -10351,8 +10386,8 @@ window.XALZEROPH_LIVE = Object.freeze({
         "pushedAt": "2026-05-23T10:05:48Z",
         "physics": {
           "mass": 2.098612,
-          "luminosity": 0.192986,
-          "orbitRadius": 0.653621,
+          "luminosity": 0.192641,
+          "orbitRadius": 0.653699,
           "orbitPhase": 0.84223,
           "spectralClass": "Python",
           "halo": 0.171573
@@ -11726,7 +11761,7 @@ window.XALZEROPH_LIVE = Object.freeze({
     "building": {
       "repository": ".github",
       "url": "https://github.com/Xalzeroph/.github",
-      "pushedAt": "2026-12-06T20:01:01Z",
+      "pushedAt": "2026-12-06T20:31:23Z",
       "language": "Python",
       "stars": 0
     },
@@ -11777,13 +11812,13 @@ window.XALZEROPH_LIVE = Object.freeze({
         "forks": 0,
         "subscribers": 0,
         "openIssues": 0,
-        "sizeKiB": 73,
+        "sizeKiB": 448,
         "defaultBranch": "main",
         "hasIssues": true,
         "hasDiscussions": false,
         "isTemplate": false,
         "createdAt": "2026-12-06T18:19:28Z",
-        "pushedAt": "2026-12-06T20:01:01Z",
+        "pushedAt": "2026-12-06T20:31:23Z",
         "updatedAt": "2026-12-06T18:20:47Z",
         "homepage": "",
         "license": "MIT",
@@ -12137,7 +12172,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "license": "",
         "homepage": "https://xalzeroph.github.io/",
         "createdAt": "2026-12-05T19:46:04Z",
-        "pushedAt": "2026-12-06T20:05:00Z",
+        "pushedAt": "2026-12-06T20:51:38Z",
         "stars": 0,
         "forks": 0,
         "archived": false,
@@ -12154,7 +12189,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "license": "",
         "homepage": "https://xalzeroph.github.io/",
         "createdAt": "2026-09-19T17:17:16Z",
-        "pushedAt": "2026-12-06T12:34:00Z",
+        "pushedAt": "2026-12-06T20:54:31Z",
         "stars": 1,
         "forks": 0,
         "archived": false,
@@ -12173,7 +12208,7 @@ window.XALZEROPH_LIVE = Object.freeze({
         "language": "Python",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-12-06T20:01:01Z",
+        "pushedAt": "2026-12-06T20:31:23Z",
         "updatedAt": "2026-12-06T18:20:47Z",
         "homepage": "",
         "license": "MIT"
@@ -12367,19 +12402,15 @@ window.XALZEROPH_LIVE = Object.freeze({
   },
   "contributions": {
     "current": {
-      "from": "2025-12-07T00:00:00.000Z",
-      "to": "2026-12-06T23:59:59.000Z",
+      "from": "2025-12-08T00:00:00.000Z",
+      "to": "2026-12-07T23:59:59.000Z",
       "summary": {
-        "total": 2239,
-        "activeDays": 50,
+        "total": 2291,
+        "activeDays": 51,
         "maxDay": 491,
         "longestStreak": 15
       },
       "days": [
-        [
-          "2025-12-07",
-          0
-        ],
         [
           "2025-12-08",
           0
@@ -13834,13 +13865,17 @@ window.XALZEROPH_LIVE = Object.freeze({
         ],
         [
           "2026-12-06",
-          84
+          90
+        ],
+        [
+          "2026-12-07",
+          46
         ]
       ]
     },
     "previous": {
-      "from": "2024-12-07T00:00:00.000Z",
-      "to": "2025-12-06T23:59:59.999Z",
+      "from": "2024-12-08T00:00:00.000Z",
+      "to": "2025-12-07T23:59:59.999Z",
       "summary": {
         "total": 1,
         "activeDays": 1,
@@ -13868,7 +13903,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/PrismarineJS/mineflayer",
           "language": "JavaScript",
           "languageColor": "#f1e05a",
-          "stars": 7845,
+          "stars": 7846,
           "commits": 0,
           "pullRequests": 10,
           "reviews": 0,
@@ -13890,7 +13925,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/HKUDS/nanobot",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 50587,
+          "stars": 50590,
           "commits": 6,
           "pullRequests": 2,
           "reviews": 0,
@@ -13912,7 +13947,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/browser-use/browser-harness",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 19398,
+          "stars": 19400,
           "commits": 0,
           "pullRequests": 3,
           "reviews": 0,
@@ -13923,7 +13958,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/OpenHands/OpenHands",
           "language": "TypeScript",
           "languageColor": "#3178c6",
-          "stars": 95018,
+          "stars": 95024,
           "commits": 0,
           "pullRequests": 2,
           "reviews": 0,
@@ -13934,7 +13969,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/zai-org/Open-AutoGLM",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 26726,
+          "stars": 26727,
           "commits": 0,
           "pullRequests": 2,
           "reviews": 0,
@@ -13945,7 +13980,7 @@ window.XALZEROPH_LIVE = Object.freeze({
           "url": "https://github.com/browser-use/jev-ultrafast",
           "language": "Python",
           "languageColor": "#3572A5",
-          "stars": 24875,
+          "stars": 24878,
           "commits": 0,
           "pullRequests": 1,
           "reviews": 0,
@@ -13958,68 +13993,68 @@ window.XALZEROPH_LIVE = Object.freeze({
   "languages": [
     {
       "name": "Python",
-      "bytes": 21789919,
-      "percent": 84.279211
+      "bytes": 21870210,
+      "percent": 84.327881
     },
     {
       "name": "Rust",
       "bytes": 1838993,
-      "percent": 7.112871
+      "percent": 7.09085
     },
     {
       "name": "TypeScript",
       "bytes": 1210482,
-      "percent": 4.681911
+      "percent": 4.667417
     },
     {
       "name": "JavaScript",
       "bytes": 739265,
-      "percent": 2.859335
+      "percent": 2.850483
     },
     {
       "name": "TeX",
       "bytes": 124224,
-      "percent": 0.480475
+      "percent": 0.478987
     },
     {
       "name": "Shell",
       "bytes": 88869,
-      "percent": 0.343728
+      "percent": 0.342664
     },
     {
       "name": "Dockerfile",
       "bytes": 17165,
-      "percent": 0.066391
+      "percent": 0.066185
     },
     {
       "name": "PowerShell",
       "bytes": 15927,
-      "percent": 0.061603
+      "percent": 0.061412
     },
     {
       "name": "C#",
       "bytes": 8763,
-      "percent": 0.033894
+      "percent": 0.033789
     },
     {
       "name": "CSS",
       "bytes": 8266,
-      "percent": 0.031971
+      "percent": 0.031872
     },
     {
       "name": "HTML",
       "bytes": 7877,
-      "percent": 0.030467
+      "percent": 0.030372
     },
     {
       "name": "Java",
       "bytes": 3536,
-      "percent": 0.013677
+      "percent": 0.013634
     },
     {
       "name": "Batchfile",
       "bytes": 1155,
-      "percent": 0.004467
+      "percent": 0.004453
     }
   ],
   "researchSignals": [
@@ -16374,7 +16409,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 1.25,
       "repositoryCount": 1,
       "stars": 0,
-      "latest": 1796587261000,
+      "latest": 1796589083000,
       "repositories": [
         ".github"
       ],
@@ -16390,7 +16425,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 1.25,
       "repositoryCount": 1,
       "stars": 0,
-      "latest": 1796587261000,
+      "latest": 1796589083000,
       "repositories": [
         ".github"
       ],
@@ -16406,7 +16441,7 @@ window.XALZEROPH_LIVE = Object.freeze({
       "score": 1.25,
       "repositoryCount": 1,
       "stars": 0,
-      "latest": 1796587261000,
+      "latest": 1796589083000,
       "repositories": [
         ".github"
       ],
