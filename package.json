@@ -17,6 +17,10 @@
     "site:validate": "node scripts/validate-site.mjs",
     "site:sync": "node scripts/sync-profile-live.mjs",
     "site:serve": "python -m http.server 8000",
-    "site:qa": "node scripts/visual-audit.mjs"
+    "site:qa": "node scripts/visual-audit.mjs",
+    "site:qa:install": "playwright install chromium"
+  },
+  "devDependencies": {
+    "playwright": "1.55.0"
   }
 }

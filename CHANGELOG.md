@@ -9,3 +9,6 @@
 - Coalesce superseded validation and visual-audit runs.
 
 Routine data synchronization is recorded in Git history, not software releases.
+
+- Lock Playwright and transitive audit dependencies with verified package integrity metadata.
+- Pin all website workflow actions to full commit identities.
