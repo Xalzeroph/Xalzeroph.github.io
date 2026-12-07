@@ -25,7 +25,8 @@ const baseApi='https://api.github.com/repos/'+encodeURIComponent(owner)+'/'+enco
 async function request(url){
   let response=await fetch(url,{headers,signal:AbortSignal.timeout(30000)});
   if (!response.ok && token && (response.status === 403 || response.status === 404) &&
-      !response.headers.get('retry-after') && response.headers.get('x-ratelimit-remaining') !== '0') {
+      !response.headers.get('retry-after') && response.headers.get('x-ratelimit-remaining') !== '0' &&
+      !/rate limit|abuse detection/i.test(await response.clone().text())) {
     const publicHeaders={...headers};delete publicHeaders.Authorization;
     response=await fetch(url,{headers:publicHeaders,signal:AbortSignal.timeout(30000)});
   }
@@ -33,13 +34,17 @@ async function request(url){
   return response.json();
 }
 const revision=(await request(baseApi+'/commits/'+encodeURIComponent(ref))).sha;
-let previous = '';
+let previous = null;
 try {
-  previous = await fs.readFile(OUTPUT, 'utf8');
+  const generated = await fs.readFile(OUTPUT, 'utf8');
+  const prefix = 'window.XALZEROPH_LIVE = Object.freeze(';
+  const offset = generated.indexOf(prefix);
+  previous = JSON.parse(generated.slice(offset + prefix.length, generated.lastIndexOf(');')));
 } catch (error) {
   if (error.code !== 'ENOENT') throw error;
 }
-if (!force && previous.match(/"revision":\s*"([a-f0-9]+)"/)?.[1] === revision) {
+const version = 2;
+if (!force && previous?.version === version && previous.source?.revision === revision) {
   console.log(JSON.stringify({ changed: false, revision }));
   process.exit(0);
 }
@@ -70,21 +75,11 @@ if (!Array.isArray(source.repositories?.source)) {
   throw new Error('Profile authority repositories.source must be an array.');
 }
 
-let currentHash = '';
-let currentVersion = 0;
-let currentSourceSchemaVersion = 0;
-let currentSceneBlob = '';
-let currentMeshSignature = '';
-try {
-  const current = previous;
-  currentMeshSignature=current.match(/"meshSignature":\s*"([^"]*)"/)?.[1]||'';
-  currentSceneBlob=current.match(/"sceneBlobSha":\s*"([a-f0-9]+)"/)?.[1]||'';
-  currentHash = current.match(/"snapshotHash":\s*"([a-f0-9]{64})"/)?.[1] || '';
-  currentVersion = Number(current.match(/"version":\s*(\d+)/)?.[1] || 0);
-  currentSourceSchemaVersion = Number(
-    current.match(/"sourceSchemaVersion":\s*(\d+)/)?.[1] || 0
-  );
-} catch {}
+const currentHash = previous?.snapshotHash;
+const currentVersion = previous?.version;
+const currentSourceSchemaVersion = previous?.sourceSchemaVersion;
+const currentSceneBlob = previous?.sceneBlobSha;
+const currentMeshSignature = previous?.meshSignature;
 
 if (
   !force &&
@@ -108,7 +103,7 @@ const live = {
   sceneBlobSha:scenePayload.sha,
   meshSignature,
   meshes,
-  version: 2,
+  version,
   sourceSchemaVersion: Number(source.schemaVersion || 0),
   snapshotHash: source.snapshotHash,
   source: {
@@ -175,7 +170,7 @@ const live = {
 const output =
   '// Generated from ' + owner + '/' + repo + ' profile-data.json. Do not edit by hand.\n' +
   'window.XALZEROPH_LIVE = Object.freeze(' +
-  JSON.stringify(live, null, 2) +
+  JSON.stringify(live) +
   ');\n';
 
 await fs.writeFile(OUTPUT, output);

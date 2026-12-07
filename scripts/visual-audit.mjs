@@ -51,6 +51,23 @@ for (const test of cases) {
 
   await page.goto(base + test.path, { waitUntil: 'networkidle' });
   await page.waitForTimeout(250);
+  // Capture navigation before the audit scrolls, forces paint or takes a screenshot.
+  const navigation = await page.evaluate(() => {
+    const entry = performance.getEntriesByType('navigation')[0];
+    const paint = Object.fromEntries(
+      performance.getEntriesByType('paint').map(({ name, startTime }) => [name, startTime]),
+    );
+    const resources = performance.getEntriesByType('resource');
+    return {
+      domContentLoadedMs: entry?.domContentLoadedEventEnd ?? null,
+      loadMs: entry?.loadEventEnd ?? null,
+      firstPaintMs: paint['first-paint'] ?? null,
+      firstContentfulPaintMs: paint['first-contentful-paint'] ?? null,
+      resourceCount: resources.length,
+      reportedTransferBytes: resources.reduce((sum, resource) => sum + resource.transferSize, entry?.transferSize ?? 0),
+      reportedDecodedBodyBytes: resources.reduce((sum, resource) => sum + resource.decodedBodySize, entry?.decodedBodySize ?? 0),
+    };
+  });
 
   // Exercise the real scroll/reveal path before capturing a full-page image.
   await page.evaluate(async () => {
@@ -260,6 +277,7 @@ for (const test of cases) {
   results.push({
     ...test,
     metrics,
+    navigation,
     horizontalOverflowPx: overflow,
     assertions,
     consoleErrors,

@@ -15,3 +15,7 @@ Browser audit uses a frozen pnpm install and full action commit identities.
 The independent integrity and data synchronization jobs need no installed
 browser tooling. See [Playwright CI](https://playwright.dev/docs/ci) and
 [GitHub Actions secure use](https://docs.github.com/en/actions/reference/security/secure-use).
+
+The synchronization entry point parses the generated model once and checks its
+actual source revision and projection version. Generated browser data uses
+compact JSON; secondary rate-limit response bodies prevent anonymous fallback.
