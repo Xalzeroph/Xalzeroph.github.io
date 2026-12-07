@@ -11,70 +11,70 @@ const readBinary = (path) => fs.readFileSync(new URL(`../${path}`, import.meta.u
 
 const context = { window: {} };
 vm.createContext(context);
-vm.runInContext(read('profile-live.js'), context, { filename: 'profile-live.js' });
-vm.runInContext(read('site-data.js'), context, { filename: 'site-data.js' });
+vm.runInContext(read('assets/data/profile-live.js'), context, { filename: 'assets/data/profile-live.js' });
+vm.runInContext(read('assets/data/editorial.js'), context, { filename: 'assets/data/editorial.js' });
 const live = context.window.XALZEROPH_LIVE;
 const data = context.window.XALZEROPH_DATA;
 
 if (!live || typeof live !== 'object') {
-  fail('profile-live.js did not expose window.XALZEROPH_LIVE');
+  fail('assets/data/profile-live.js did not expose window.XALZEROPH_LIVE');
 } else {
-  if (live.version !== 2) fail('profile-live.js version must be 2');
+  if (live.version !== 2) fail('assets/data/profile-live.js version must be 2');
   // The projected site contract is live.version. The upstream schema version is provenance.
-  if (!Number.isInteger(live.sourceSchemaVersion) || live.sourceSchemaVersion < 2) fail('profile-live.js sourceSchemaVersion must identify the canonical source');
+  if (!Number.isInteger(live.sourceSchemaVersion) || live.sourceSchemaVersion < 2) fail('assets/data/profile-live.js sourceSchemaVersion must identify the canonical source');
   if (!/^[a-f0-9]{64}$/.test(String(live.snapshotHash || ''))) {
-    fail('profile-live.js snapshotHash must be SHA-256');
+    fail('assets/data/profile-live.js snapshotHash must be SHA-256');
   }
-  if (!live.identity?.login) fail('profile-live.js identity.login is required');
+  if (!live.identity?.login) fail('assets/data/profile-live.js identity.login is required');
   if (!Array.isArray(live.repositories?.source)) {
-    fail('profile-live.js repositories.source must be an array');
+    fail('assets/data/profile-live.js repositories.source must be an array');
   }
   for (const [i, repo] of (live.repositories?.source || []).entries()) {
-    if (!repo?.name) fail(`profile-live.js repositories.source[${i}].name is required`);
+    if (!repo?.name) fail(`assets/data/profile-live.js repositories.source[${i}].name is required`);
     if (!String(repo?.url || '').startsWith('https://github.com/')) {
-      fail(`profile-live.js repositories.source[${i}].url must be a GitHub URL`);
+      fail(`assets/data/profile-live.js repositories.source[${i}].url must be a GitHub URL`);
     }
   }
   const contributionDays = live.contributions?.current?.days;
   if (!Array.isArray(contributionDays) || contributionDays.length < 300) {
-    fail('profile-live.js contributions.current.days must contain the rolling daily contribution cells');
+    fail('assets/data/profile-live.js contributions.current.days must contain the rolling daily contribution cells');
   } else {
     for (const [i,item] of contributionDays.entries()) {
       if (!Array.isArray(item) || item.length !== 2) {
-        fail('profile-live.js contributions.current.days[' + i + '] must be [date,count]');
+        fail('assets/data/profile-live.js contributions.current.days[' + i + '] must be [date,count]');
         continue;
       }
       if (!/^\d{4}-\d{2}-\d{2}$/.test(String(item[0] || ''))) {
-        fail('profile-live.js contributions.current.days[' + i + '] date is invalid');
+        fail('assets/data/profile-live.js contributions.current.days[' + i + '] date is invalid');
       }
       if (!Number.isFinite(Number(item[1])) || Number(item[1]) < 0) {
-        fail('profile-live.js contributions.current.days[' + i + '] count is invalid');
+        fail('assets/data/profile-live.js contributions.current.days[' + i + '] count is invalid');
       }
     }
   }
-  if (!Array.isArray(live.publications)) fail('profile-live.js publications must be an array');
+  if (!Array.isArray(live.publications)) fail('assets/data/profile-live.js publications must be an array');
   if (!live.now || typeof live.now !== 'object') {
-    fail('profile-live.js now object is required');
+    fail('assets/data/profile-live.js now object is required');
   } else {
     for (const lane of ['building','shipping','contributing']) {
       const item = live.now[lane];
       if (item == null) continue;
       if (!item || typeof item !== 'object') {
-        fail('profile-live.js now.' + lane + ' must be an object or null');
+        fail('assets/data/profile-live.js now.' + lane + ' must be an object or null');
         continue;
       }
       if (!String(item.repository || '').trim()) {
-        fail('profile-live.js now.' + lane + '.repository is required');
+        fail('assets/data/profile-live.js now.' + lane + '.repository is required');
       }
       if (!/^https:\/\/github\.com\//.test(String(item.url || ''))) {
-        fail('profile-live.js now.' + lane + '.url must be a GitHub URL');
+        fail('assets/data/profile-live.js now.' + lane + '.url must be a GitHub URL');
       }
     }
   }
 }
 
 if (!data || typeof data !== 'object') {
-  fail('site-data.js did not expose window.XALZEROPH_DATA');
+  fail('assets/data/editorial.js did not expose window.XALZEROPH_DATA');
   process.exit(1);
 }
 
@@ -184,12 +184,12 @@ for (const [i, project] of (data.projects || []).entries()) {
 const index = read('index.html');
 const archive = read('archive.html');
 const arcade = read('arcade.html');
-const arcadeCss = read('arcade.css');
-const arcadeScript = read('arcade.js');
-const script = read('script.js');
-const archiveScript = read('archive.js');
-const localeScript = read('locale.js');
-const profileLiveScript = read('profile-live.js');
+const arcadeCss = read('assets/styles/arcade.css');
+const arcadeScript = read('assets/scripts/arcade.js');
+const script = read('assets/scripts/home.js');
+const archiveScript = read('assets/scripts/archive.js');
+const localeScript = read('assets/scripts/locale.js');
+const profileLiveScript = read('assets/data/profile-live.js');
 const profileSyncWorkflow = read('.github/workflows/sync-profile-live.yml');
 const profileSyncScript = read('scripts/sync-profile-live.mjs');
 
@@ -236,8 +236,8 @@ if ((data.researchDomains || []).length < 1) fail('at least one research domain 
 
 
 
-const archiveCss = read('archive.css');
-const styles = read('styles.css');
+const archiveCss = read('assets/styles/archive.css');
+const styles = read('assets/styles/site.css');
 const page404 = read('404.html');
 const manifestText = read('site.webmanifest');
 const sitemap = read('sitemap.xml');
@@ -280,12 +280,12 @@ const parseOnly = (source, label) => {
   }
 };
 
-parseOnly(script, 'script.js');
-parseOnly(archiveScript, 'archive.js');
-parseOnly(arcadeScript, 'arcade.js');
-parseOnly(read('spatial-atelier.js'), 'spatial-atelier.js');
-parseOnly(localeScript, 'locale.js');
-parseOnly(profileLiveScript, 'profile-live.js');
+parseOnly(script, 'assets/scripts/home.js');
+parseOnly(archiveScript, 'assets/scripts/archive.js');
+parseOnly(arcadeScript, 'assets/scripts/arcade.js');
+parseOnly(read('assets/scripts/spatial-atelier.js'), 'assets/scripts/spatial-atelier.js');
+parseOnly(localeScript, 'assets/scripts/locale.js');
+parseOnly(profileLiveScript, 'assets/data/profile-live.js');
 
 try {
   JSON.parse(manifestText);
@@ -306,9 +306,9 @@ const checkBalancedBraces = (source, label) => {
   if (depth !== 0) fail(`${label} has unbalanced braces: ${depth}`);
 };
 
-checkBalancedBraces(styles, 'styles.css');
-checkBalancedBraces(archiveCss, 'archive.css');
-checkBalancedBraces(arcadeCss, 'arcade.css');
+checkBalancedBraces(styles, 'assets/styles/site.css');
+checkBalancedBraces(archiveCss, 'assets/styles/archive.css');
+checkBalancedBraces(arcadeCss, 'assets/styles/arcade.css');
 
 const forbiddenLegacyCss = [
   '.research-card',
@@ -354,8 +354,8 @@ for (const token of [
   'data-game="breakout"',
   'data-game="orbit"',
   'data-game="memory"',
-  'src="arcade.js"',
-  'href="arcade.css"'
+  'src="assets/scripts/arcade.js"',
+  'href="assets/styles/arcade.css"'
 ]) {
   if (!arcade.includes(token)) fail('arcade.html missing required token: ' + token);
 }
@@ -382,31 +382,31 @@ for (const [i, project] of (data.projects || []).entries()) {
 }
 
 const assertLiveLoadOrder = (source, label) => {
-  const liveIndex = source.indexOf('<script defer src="profile-live.js"></script>');
-  const editorialIndex = source.indexOf('<script defer src="site-data.js"></script>');
-  if (liveIndex < 0) fail(label + ' missing profile-live.js');
-  if (editorialIndex < 0) fail(label + ' missing site-data.js');
+  const liveIndex = source.indexOf('<script defer src="assets/data/profile-live.js"></script>');
+  const editorialIndex = source.indexOf('<script defer src="assets/data/editorial.js"></script>');
+  if (liveIndex < 0) fail(label + ' missing assets/data/profile-live.js');
+  if (editorialIndex < 0) fail(label + ' missing assets/data/editorial.js');
   if (liveIndex >= 0 && editorialIndex >= 0 && liveIndex > editorialIndex) {
-    fail(label + ' must load profile-live.js before site-data.js');
+    fail(label + ' must load assets/data/profile-live.js before assets/data/editorial.js');
   }
 };
 
 assertLiveLoadOrder(index, 'homepage');
 assertLiveLoadOrder(archive, 'archive');
 
-const arcadeLocaleIndex = arcade.indexOf('<script src="locale.js"></script>');
-const arcadeLiveIndex = arcade.indexOf('<script defer src="profile-live.js"></script>');
-const arcadeScriptIndex = arcade.indexOf('<script defer src="arcade.js"></script>');
-if (arcadeLocaleIndex < 0) fail('arcade missing shared locale.js');
-if (arcadeLiveIndex < 0) fail('arcade missing canonical profile-live.js');
-if (arcadeScriptIndex < 0) fail('arcade missing arcade.js');
+const arcadeLocaleIndex = arcade.indexOf('<script src="assets/scripts/locale.js"></script>');
+const arcadeLiveIndex = arcade.indexOf('<script defer src="assets/data/profile-live.js"></script>');
+const arcadeScriptIndex = arcade.indexOf('<script defer src="assets/scripts/arcade.js"></script>');
+if (arcadeLocaleIndex < 0) fail('arcade missing shared assets/scripts/locale.js');
+if (arcadeLiveIndex < 0) fail('arcade missing canonical assets/data/profile-live.js');
+if (arcadeScriptIndex < 0) fail('arcade missing assets/scripts/arcade.js');
 if (
   arcadeLocaleIndex >= 0 &&
   arcadeLiveIndex >= 0 &&
   arcadeScriptIndex >= 0 &&
   !(arcadeLocaleIndex < arcadeLiveIndex && arcadeLiveIndex < arcadeScriptIndex)
 ) {
-  fail('arcade script load order must be locale.js → profile-live.js → arcade.js');
+  fail('arcade script load order must be assets/scripts/locale.js → assets/data/profile-live.js → assets/scripts/arcade.js');
 }
 if (arcade.includes('\\n')) fail('arcade.html contains literal backslash-n escape text');
 
@@ -446,7 +446,7 @@ if (!arcadeScript.includes('53 WEEKS × 7 DAYS')) {
   fail('arcade contribution snake must retain GitHub contribution-board geometry');
 }
 if (!profileLiveScript.includes('Generated from ') || !profileLiveScript.includes(' profile-data.json')) {
-  fail('profile-live.js must identify its canonical source');
+  fail('assets/data/profile-live.js must identify its canonical source');
 }
 
 for (const token of [
@@ -454,7 +454,7 @@ for (const token of [
   'PROFILE_SOURCE_OWNER: ${{ github.repository_owner }}',
   'PROFILE_SOURCE_REPO: ${{ github.repository_owner }}',
   'node scripts/sync-profile-live.mjs',
-  'profile-live.js'
+  'assets/data/profile-live.js'
 ]) {
   if (!profileSyncWorkflow.includes(token)) {
     fail('profile live sync workflow contract missing token: ' + token);
@@ -482,14 +482,14 @@ if (!profileSyncScript.includes('response.status === 403 || response.status === 
   fail('profile live sync must retain public fallback for cross-repo token scope');
 }
 
-if (!index.includes('<script src="locale.js"></script>')) {
-  fail('homepage must load shared locale.js before rendering');
+if (!index.includes('<script src="assets/scripts/locale.js"></script>')) {
+  fail('homepage must load shared assets/scripts/locale.js before rendering');
 }
-if (!archive.includes('<script src="locale.js"></script>')) {
-  fail('archive must load shared locale.js before rendering');
+if (!archive.includes('<script src="assets/scripts/locale.js"></script>')) {
+  fail('archive must load shared assets/scripts/locale.js before rendering');
 }
 if (index.includes('navigator.languages') || archive.includes('navigator.languages')) {
-  fail('page-local browser-language resolver returned; locale.js must remain the single locale authority');
+  fail('page-local browser-language resolver returned; assets/scripts/locale.js must remain the single locale authority');
 }
 
 for (const token of [

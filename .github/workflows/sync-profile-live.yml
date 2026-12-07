@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "scripts/sync-profile-live.mjs"
+      - "scripts/check-site.mjs"
       - ".github/workflows/sync-profile-live.yml"
 
 permissions:
@@ -23,11 +24,12 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-
+        with:
+          ref: main
+          fetch-depth: 1
       - uses: actions/setup-node@v4
         with:
-          node-version: "22"
-
+          node-version-file: .node-version
       - name: Sync canonical profile model
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -36,32 +38,28 @@ jobs:
           PROFILE_SOURCE_REF: main
           FORCE_PROFILE_LIVE_SYNC: ${{ github.event_name == 'push' }}
         run: node scripts/sync-profile-live.mjs
-
-      - name: Validate static site
-        run: node scripts/validate-site.mjs
-
-      - name: Commit live profile model when changed
+      - name: Publish changed profile data
+        env:
+          PROFILE_OWNER: ${{ github.repository_owner }}
+          PROFILE_OWNER_ID: ${{ github.repository_owner_id }}
         run: |
-          if [ -z "$(git status --porcelain -- profile-live.js)" ]; then
-            echo "Canonical profile snapshot unchanged; nothing to commit."
+          output=assets/data/profile-live.js
+          if git diff --quiet -- "$output"; then
+            echo "Canonical profile snapshot unchanged."
             exit 0
           fi
-
-          git config user.name "${{ github.repository_owner }}"
-          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
-
-          git add profile-live.js
+          node scripts/check-site.mjs
+          base=$(git rev-parse HEAD)
+          git config user.name "$PROFILE_OWNER"
+          git config user.email "$PROFILE_OWNER_ID+$PROFILE_OWNER@users.noreply.github.com"
+          git add -- "$output"
           git commit -m "Sync profile live data"
-
-          git pull --rebase origin main
-
-          GITHUB_TOKEN="${{ secrets.GITHUB_TOKEN }}"           PROFILE_SOURCE_OWNER="${{ github.repository_owner }}"           PROFILE_SOURCE_REPO="${{ github.repository_owner }}"           PROFILE_SOURCE_REF="main"           FORCE_PROFILE_LIVE_SYNC=true           node scripts/sync-profile-live.mjs
-
-          node scripts/validate-site.mjs
-          git add profile-live.js
-
-          if ! git diff --cached --quiet; then
-            git commit --amend --no-edit
+          if git push --force-with-lease="refs/heads/main:$base" origin HEAD:refs/heads/main; then
+            exit 0
           fi
-
-          git push
+          git fetch --no-tags origin refs/heads/main
+          remote=$(git rev-parse FETCH_HEAD)
+          if [ "$base" = "$remote" ]; then
+            exit 1
+          fi
+          echo "Source advanced during synchronization; the next scheduled run will reconcile."

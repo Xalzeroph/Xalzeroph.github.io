@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 
-const OUTPUT = new URL('../profile-live.js', import.meta.url);
+const OUTPUT = new URL('../assets/data/profile-live.js', import.meta.url);
 const owner =
   process.env.PROFILE_SOURCE_OWNER ||
   process.env.GITHUB_REPOSITORY_OWNER ||
@@ -23,15 +23,26 @@ if (token) headers.Authorization = 'Bearer ' + token;
 
 const baseApi='https://api.github.com/repos/'+encodeURIComponent(owner)+'/'+encodeURIComponent(repo);
 async function request(url){
-  let response=await fetch(url,{headers});
-  if (!response.ok && token && (response.status === 403 || response.status === 404)) {
+  let response=await fetch(url,{headers,signal:AbortSignal.timeout(30000)});
+  if (!response.ok && token && (response.status === 403 || response.status === 404) &&
+      !response.headers.get('retry-after') && response.headers.get('x-ratelimit-remaining') !== '0') {
     const publicHeaders={...headers};delete publicHeaders.Authorization;
-    response=await fetch(url,{headers:publicHeaders});
+    response=await fetch(url,{headers:publicHeaders,signal:AbortSignal.timeout(30000)});
   }
   if(!response.ok)throw new Error('Profile authority fetch failed: '+response.status+' '+url);
   return response.json();
 }
 const revision=(await request(baseApi+'/commits/'+encodeURIComponent(ref))).sha;
+let previous = '';
+try {
+  previous = await fs.readFile(OUTPUT, 'utf8');
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
+}
+if (!force && previous.match(/"revision":\s*"([a-f0-9]+)"/)?.[1] === revision) {
+  console.log(JSON.stringify({ changed: false, revision }));
+  process.exit(0);
+}
 const content=path=>request(baseApi+'/contents/'+path+'?ref='+encodeURIComponent(revision));
 const [payload,scenePayload,atelierFiles]=await Promise.all([content('profile-data.json'),content('data/profile/contribution-scene.json'),content('assets/atelier')]);
 const meshes=Object.fromEntries(atelierFiles.filter(x=>/^(works|theory)-(light|dark)\.mesh\.gz$/.test(x.name)).map(x=>[x.name,x.sha]).sort((a,b)=>a[0].localeCompare(b[0])));
@@ -65,7 +76,7 @@ let currentSourceSchemaVersion = 0;
 let currentSceneBlob = '';
 let currentMeshSignature = '';
 try {
-  const current = await fs.readFile(OUTPUT, 'utf8');
+  const current = previous;
   currentMeshSignature=current.match(/"meshSignature":\s*"([^"]*)"/)?.[1]||'';
   currentSceneBlob=current.match(/"sceneBlobSha":\s*"([a-f0-9]+)"/)?.[1]||'';
   currentHash = current.match(/"snapshotHash":\s*"([a-f0-9]{64})"/)?.[1] || '';

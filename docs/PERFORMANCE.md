@@ -1,0 +1,8 @@
+# Performance
+
+The committed live model contains 330207 bytes before compression.
+This is source size, not network transfer or measured browser latency.
+The writer skips unchanged source revisions and unchanged output.
+The site has no runtime framework dependency. Browser QA measures
+rendering across viewport, language and theme; actual cold/warm latency
+and transfer sizes require separate observation.

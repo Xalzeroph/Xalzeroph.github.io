@@ -6,17 +6,17 @@ on:
     paths:
       - "index.html"
       - "archive.html"
-      - "arcade.js"
-      - "arcade.css"
+      - "assets/scripts/arcade.js"
+      - "assets/styles/arcade.css"
       - "arcade.html"
-      - "styles.css"
-      - "archive.css"
-      - "script.js"
-      - "archive.js"
-      - "locale.js"
-      - "site-data.js"
-      - "profile-live.js"
-      - "spatial-atelier.js"
+      - "assets/styles/site.css"
+      - "assets/styles/archive.css"
+      - "assets/scripts/home.js"
+      - "assets/scripts/archive.js"
+      - "assets/scripts/locale.js"
+      - "assets/data/editorial.js"
+      - "assets/data/profile-live.js"
+      - "assets/scripts/spatial-atelier.js"
       - "scripts/visual-audit.mjs"
       - ".github/workflows/visual-audit.yml"
   push:
@@ -25,21 +25,25 @@ on:
       - "index.html"
       - "archive.html"
       - "arcade.html"
-      - "arcade.js"
-      - "arcade.css"
-      - "styles.css"
-      - "archive.css"
-      - "script.js"
-      - "archive.js"
-      - "locale.js"
-      - "site-data.js"
-      - "profile-live.js"
-      - "spatial-atelier.js"
+      - "assets/scripts/arcade.js"
+      - "assets/styles/arcade.css"
+      - "assets/styles/site.css"
+      - "assets/styles/archive.css"
+      - "assets/scripts/home.js"
+      - "assets/scripts/archive.js"
+      - "assets/scripts/locale.js"
+      - "assets/data/editorial.js"
+      - "assets/data/profile-live.js"
+      - "assets/scripts/spatial-atelier.js"
       - "scripts/visual-audit.mjs"
       - ".github/workflows/visual-audit.yml"
 
 permissions:
   contents: read
+
+concurrency:
+  group: visual-audit-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   capture:
@@ -50,7 +54,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version-file: .node-version
 
       - name: Install Playwright
         run: |

@@ -1,0 +1,22 @@
+{
+  "name": "xalzeroph-website",
+  "private": true,
+  "description": "Personal academic website and research portfolio.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Xalzeroph/Xalzeroph.github.io.git"
+  },
+  "homepage": "https://xalzeroph.github.io/",
+  "packageManager": "pnpm@10.30.0",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "check": "node scripts/check-site.mjs",
+    "site:validate": "node scripts/validate-site.mjs",
+    "site:sync": "node scripts/sync-profile-live.mjs",
+    "site:serve": "python -m http.server 8000",
+    "site:qa": "node scripts/visual-audit.mjs"
+  }
+}

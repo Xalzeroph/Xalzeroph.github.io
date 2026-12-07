@@ -10,10 +10,10 @@ Live authority:
 
 `Xalzeroph/Xalzeroph/profile-data.json`
 → hourly hash-based GitHub Actions sync
-→ local `profile-live.js`
+→ local `assets/data/profile-live.js`
 → Home / Archive renderers.
 
-`profile-live.js` is generated. Do not edit it by hand.
+`assets/data/profile-live.js` is generated. Do not edit it by hand.
 
 It currently carries:
 
@@ -28,7 +28,7 @@ It currently carries:
 
 The sync runs at minute 37 each hour, after the Profile README authority checks at minute 17. If `snapshotHash` is unchanged, the workflow performs no commit.
 
-The website keeps a separate editorial layer in `site-data.js` for information that should not oscillate with repository metadata:
+The website keeps a separate editorial layer in `assets/data/editorial.js` for information that should not oscillate with repository metadata:
 
 - durable research axes;
 - research domains;
@@ -48,7 +48,7 @@ This gives both the Profile README and GitHub Pages one factual data authority w
 
 ### Canonical NOW projection
 
-`profile-live.js` is now live-model **version 2** and records the upstream `profile-data.json` schema version.
+`assets/data/profile-live.js` is now live-model **version 2** and records the upstream `profile-data.json` schema version.
 
 It projects `now` directly from the Profile repository:
 
@@ -104,7 +104,7 @@ These are long-lived capability axes and should change rarely.
 - Memory & Self-Evolution
 - Scientific Infrastructure
 
-Domains live in `site-data.js` and are rendered automatically on both Home and Archive. Each domain declares its related durable-axis slugs, so the taxonomy is encoded rather than implied. They may expand over time without redefining the overall identity.
+Domains live in `assets/data/editorial.js` and are rendered automatically on both Home and Archive. Each domain declares its related durable-axis slugs, so the taxonomy is encoded rather than implied. They may expand over time without redefining the overall identity.
 
 ### 3. Projects
 
@@ -120,8 +120,8 @@ The homepage also renders a data-driven **Project × Domain Map** for featured p
 
 The Archive intentionally exposes two different layers:
 
-- **Projects** — curated editorial objects from `site-data.js`. They carry bilingual positioning, research-domain relationships, project type, state, and selected narrative.
-- **Repositories** — a zero-maintenance factual index from `profile-live.js`. Every public source repository from the canonical Profile model appears automatically with repository URL, description, language, Stars, Forks, topics, and recent-push date.
+- **Projects** — curated editorial objects from `assets/data/editorial.js`. They carry bilingual positioning, research-domain relationships, project type, state, and selected narrative.
+- **Repositories** — a zero-maintenance factual index from `assets/data/profile-live.js`. Every public source repository from the canonical Profile model appears automatically with repository URL, description, language, Stars, Forks, topics, and recent-push date.
 
 A new GitHub repository therefore appears in Archive without a site edit, but it does **not** automatically become a curated Project and is not assigned invented research domains.
 
@@ -175,7 +175,7 @@ The Hero remains curated; About can grow from the full verified link registry.
 
 
 
-`site-data.js` is the long-term content registry.
+`assets/data/editorial.js` is the long-term content registry.
 
 Current structured collections:
 
@@ -243,14 +243,14 @@ When a collection becomes non-empty, its section and navigation entry appear aut
 
 - `index.html` — curated homepage.
 - `archive.html` — scalable archive shell.
-- `profile-live.js` — generated canonical live-profile snapshot from the Profile repository.
-- `site-data.js` — curated bilingual editorial/taxonomy registry.
+- `assets/data/profile-live.js` — generated canonical live-profile snapshot from the Profile repository.
+- `assets/data/editorial.js` — curated bilingual editorial/taxonomy registry.
 - `scripts/sync-profile-live.mjs` — hash-based GitHub-native canonical data synchronizer.
-- `locale.js` — shared locale authority for URL, persisted preference, browser detection, and English fallback.
-- `archive.js` — archive rendering, filtering, search, language, and theme state.
-- `archive.css` — archive-specific visual system.
-- `styles.css` — shared homepage and design system.
-- `script.js` — homepage theme, language, command palette, motion, navigation, and archive gateway.
+- `assets/scripts/locale.js` — shared locale authority for URL, persisted preference, browser detection, and English fallback.
+- `assets/scripts/archive.js` — archive rendering, filtering, search, language, and theme state.
+- `assets/styles/archive.css` — archive-specific visual system.
+- `assets/styles/site.css` — shared homepage and design system.
+- `assets/scripts/home.js` — homepage theme, language, command palette, motion, navigation, and archive gateway.
 - `404.html` — bilingual monochrome fallback page.
 - `favicon.svg` / `site.webmanifest` — identity and install metadata.
 - `robots.txt` / `sitemap.xml` — crawl metadata.
@@ -309,7 +309,7 @@ Key changes:
 
 ## Locale routing
 
-`locale.js` is the single locale authority for both the curated homepage and the archive.
+`assets/scripts/locale.js` is the single locale authority for both the curated homepage and the archive.
 
 Resolution order:
 
@@ -322,3 +322,8 @@ Only English and Simplified Chinese are supported. `zh-*` resolves to Chinese, `
 The resolver runs before the stylesheets so the initial document language is stable before first paint. A manual language switch updates the root language state, persists the visitor preference, writes the shareable `?lang=` URL state, and emits a single locale-change event consumed by the homepage/archive renderers. Browser `languagechange` is honored only while the current language still comes from automatic browser detection; an explicit URL or visitor choice has precedence.
 
 The site publishes `hreflang="en"`, `hreflang="zh-CN"`, and `hreflang="x-default"` alternates. Chromium visual regression coverage includes both `zh-CN → zh` automatic detection and a non-supported locale such as `fr-FR → en` fallback.
+
+
+## Engineering
+
+[Architecture](docs/ARCHITECTURE.md) · [Development](docs/DEVELOPMENT.md) · [Operations](docs/OPERATIONS.md) · [Performance](docs/PERFORMANCE.md) · [Licensing](THIRD_PARTY_NOTICES.md)
