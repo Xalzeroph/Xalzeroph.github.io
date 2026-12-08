@@ -43,7 +43,7 @@ try {
 } catch (error) {
   if (error.code !== 'ENOENT') throw error;
 }
-const version = 2;
+const version = 3;
 if (!force && previous?.version === version && previous.source?.revision === revision) {
   console.log(JSON.stringify({ changed: false, revision }));
   process.exit(0);
@@ -64,13 +64,6 @@ const source = JSON.parse(
 if (!/^[a-f0-9]{64}$/.test(String(source.snapshotHash || ''))) {
   throw new Error('Profile authority snapshotHash is missing or invalid.');
 }
-if (!source.identity?.login) throw new Error('Profile authority identity.login is missing.');
-if (Number(source.schemaVersion || 0) < 2) {
-  throw new Error('Profile authority schemaVersion >= 2 is required for canonical NOW.');
-}
-if (!source.now || typeof source.now !== 'object') {
-  throw new Error('Profile authority now object is required.');
-}
 if (!Array.isArray(source.repositories?.source)) {
   throw new Error('Profile authority repositories.source must be an array.');
 }
@@ -84,7 +77,7 @@ const currentMeshSignature = previous?.meshSignature;
 if (
   !force &&
   currentHash === source.snapshotHash &&
-  currentVersion === 2 &&
+  currentVersion === version &&
   currentSourceSchemaVersion === Number(source.schemaVersion || 0) &&
   currentSceneBlob === scenePayload.sha && currentMeshSignature === meshSignature
 ) {
@@ -100,71 +93,28 @@ const contributionScene=JSON.parse(Buffer.from(String(scenePayload.content).repl
 if(contributionScene.snapshotHash!==source.snapshotHash)throw new Error('Profile and spatial scene snapshots differ; refusing mixed data');
 const live = {
   contributionScene,
-  sceneBlobSha:scenePayload.sha,
+  sceneBlobSha: scenePayload.sha,
   meshSignature,
   meshes,
   version,
   sourceSchemaVersion: Number(source.schemaVersion || 0),
   snapshotHash: source.snapshotHash,
-  source: {
-    repository: owner + '/' + repo,
-    ref,
-    revision,
-    path: 'profile-data.json'
-  },
-  identity: source.identity,
-  works:source.platform.works,
-  projectGraph:source.platform.projectGraph,
-  now: {
-    building: source.now?.building || null,
-    shipping: source.now?.shipping || null,
-    contributing: source.now?.contributing || null
-  },
+  source: { repository: owner + '/' + repo, ref, revision, path: 'profile-data.json' },
   repositories: {
-    checked: Number(source.repositories?.checked || 0),
-    selected: Array.isArray(source.repositories?.selected) ? source.repositories.selected : [],
-    recent: Array.isArray(source.repositories?.recent) ? source.repositories.recent : [],
-    totals: source.repositories?.totals || {},
-    inventory:[...source.repositories.source,...(source.repositories.archived||[]),...(source.repositories.forked||[]),...(source.repositories.infrastructure||[])].map(r=>({...r,repositoryClass:r.repositoryClass||'original'})),
-    source: source.repositories.source.map(item => ({
-      name: item.name || '',
-      fullName: item.fullName || '',
-      url: item.url || '',
-      description: item.description || '',
-      topics: Array.isArray(item.topics) ? item.topics : [],
-      language: item.language || '',
-      stars: Number(item.stars || 0),
-      forks: Number(item.forks || 0),
-      pushedAt: item.pushedAt || '',
-      updatedAt: item.updatedAt || '',
-      homepage: item.homepage || '',
-      license: item.license || ''
-    }))
+    totals: { repos: source.repositories?.totals?.repos },
+    source: source.repositories.source.map(({ name }) => ({ name }))
   },
   contributions: {
     current: {
-      from: source.contributions?.current?.from || '',
-      to: source.contributions?.current?.to || '',
-      summary: source.contributions?.current?.summary || {},
-      days: Array.isArray(source.contributions?.current?.days)
-        ? source.contributions.current.days
-        : []
-    },
-    previous: {
-      from: source.contributions?.previous?.from || '',
-      to: source.contributions?.previous?.to || '',
-      summary: source.contributions?.previous?.summary || {}
-    },
-    collaboration: source.contributions?.collaboration || {
-      repositories: [],
-      recentPullRequests: []
+      summary: {
+        total: source.contributions?.current?.summary?.total,
+        longestStreak: source.contributions?.current?.summary?.longestStreak
+      },
+      days: source.contributions?.current?.days || []
     }
   },
-  languages: Array.isArray(source.languages) ? source.languages : [],
-  researchSignals: Array.isArray(source.researchSignals) ? source.researchSignals : [],
-  publications: Array.isArray(source.publications) ? source.publications : [],
-  releases: Array.isArray(source.releases) ? source.releases : [],
-  stars: source.stars || {}
+  languages: (source.languages || []).map(({ name, percent }) => ({ name, percent })),
+  researchSignals: (source.researchSignals || []).map(({ slug }) => ({ slug }))
 };
 
 const output =
@@ -175,14 +125,4 @@ const output =
 
 await fs.writeFile(OUTPUT, output);
 
-console.log(JSON.stringify({
-  changed: true,
-  snapshotHash: source.snapshotHash,
-  repositories: live.repositories.source.length,
-  publications: live.publications.length,
-  now: {
-    building: live.now.building?.repository || null,
-    shipping: live.now.shipping?.repository || null,
-    contributing: live.now.contributing?.repository || null
-  }
-}, null, 2));
+console.log(JSON.stringify({ changed: true, snapshotHash: source.snapshotHash }, null, 2));

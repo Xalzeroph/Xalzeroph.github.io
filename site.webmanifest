@@ -1,5 +1,5 @@
 {
-  "name": "Zihan Xu — Xalzeroph",
+  "name": "Xalzeroph",
   "short_name": "Xalzeroph",
   "start_url": "/",
   "display": "standalone",
@@ -20,25 +20,5 @@
     }
   ],
   "id": "/",
-  "scope": "/",
-  "description": "Personal research and engineering homepage of Zihan Xu / Xalzeroph.",
-  "categories": [
-    "education",
-    "productivity",
-    "developer"
-  ],
-  "shortcuts": [
-    {
-      "name": "Archive",
-      "short_name": "Archive",
-      "description": "Projects and growing personal archive",
-      "url": "/archive.html"
-    },
-    {
-      "name": "Profile Arcade",
-      "short_name": "Arcade",
-      "description": "Interactive profile mini games",
-      "url": "/arcade.html"
-    }
-  ]
+  "scope": "/"
 }

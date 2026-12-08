@@ -1,7 +1,7 @@
 {
   "name": "xalzeroph-website",
   "private": true,
-  "description": "Personal academic website and research portfolio.",
+  "description": "Xalzeroph — a single-screen orbital artwork.",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
