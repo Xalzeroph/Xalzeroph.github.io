@@ -22,12 +22,13 @@ const headers = {
 if (token) headers.Authorization = 'Bearer ' + token;
 
 const baseApi='https://api.github.com/repos/'+encodeURIComponent(owner)+'/'+encodeURIComponent(repo);
-async function request(url){
-  let response=await fetch(url,{headers,signal:AbortSignal.timeout(30000)});
+async function request(url, accept = headers.Accept){
+  const requestHeaders={...headers,Accept:accept};
+  let response=await fetch(url,{headers:requestHeaders,signal:AbortSignal.timeout(30000)});
   if (!response.ok && token && (response.status === 403 || response.status === 404) &&
       !response.headers.get('retry-after') && response.headers.get('x-ratelimit-remaining') !== '0' &&
       !/rate limit|abuse detection/i.test(await response.clone().text())) {
-    const publicHeaders={...headers};delete publicHeaders.Authorization;
+    const publicHeaders={...requestHeaders};delete publicHeaders.Authorization;
     response=await fetch(url,{headers:publicHeaders,signal:AbortSignal.timeout(30000)});
   }
   if(!response.ok)throw new Error('Profile authority fetch failed: '+response.status+' '+url);
@@ -43,23 +44,30 @@ try {
 } catch (error) {
   if (error.code !== 'ENOENT') throw error;
 }
-const version = 3;
+const version = 4;
 if (!force && previous?.version === version && previous.source?.revision === revision) {
   console.log(JSON.stringify({ changed: false, revision }));
   process.exit(0);
 }
 const content=path=>request(baseApi+'/contents/'+path+'?ref='+encodeURIComponent(revision));
-const [payload,scenePayload,atelierFiles]=await Promise.all([content('profile-data.json'),content('data/profile/contribution-scene.json'),content('assets/atelier')]);
-const meshes=Object.fromEntries(atelierFiles.filter(x=>/^(works|theory)-(light|dark)\.mesh\.gz$/.test(x.name)).map(x=>[x.name,x.sha]).sort((a,b)=>a[0].localeCompare(b[0])));
+const profilePath='profile-data.json', scenePath='data/profile/contribution-scene.json';
+const [payload,scenePayload,assetDirectories]=await Promise.all([content(profilePath),content(scenePath),content('assets')]);
+const atelier=assetDirectories.find(entry=>entry.name==='atelier' && entry.type==='dir');
+const atelierFiles=(await request(baseApi+'/git/trees/'+atelier.sha)).tree;
+const meshes=Object.fromEntries(atelierFiles.filter(x=>/^(works|theory)-(light|dark)\.mesh\.gz$/.test(x.path)).map(x=>[x.path,x.sha]).sort((a,b)=>a[0].localeCompare(b[0])));
 const meshSignature=Object.values(meshes).join(':');
 
-if (payload?.encoding !== 'base64' || !payload?.content) {
-  throw new Error('Profile authority response does not contain base64 file content.');
+// The Contents API omits inline bytes for files larger than 1 MB. Resolve
+// their JSON at the same immutable revision through its raw media type.
+const decode = (entry, path) => entry.encoding === 'base64' && entry.content
+  ? JSON.parse(Buffer.from(entry.content,'base64').toString('utf8'))
+  : request(baseApi+'/contents/'+path+'?ref='+encodeURIComponent(revision),'application/vnd.github.raw+json');
+if (!force && previous?.version === version && previous.profileBlobSha === payload.sha &&
+    previous.sceneBlobSha === scenePayload.sha && previous.meshSignature === meshSignature) {
+  console.log(JSON.stringify({ changed: false, revision }));
+  process.exit(0);
 }
-
-const source = JSON.parse(
-  Buffer.from(String(payload.content).replace(/\s+/g, ''), 'base64').toString('utf8')
-);
+const source = await decode(payload,profilePath);
 
 if (!/^[a-f0-9]{64}$/.test(String(source.snapshotHash || ''))) {
   throw new Error('Profile authority snapshotHash is missing or invalid.');
@@ -89,10 +97,11 @@ if (
   process.exit(0);
 }
 
-const contributionScene=JSON.parse(Buffer.from(String(scenePayload.content).replace(/\s+/g,''),'base64').toString('utf8'));
+const contributionScene=await decode(scenePayload,scenePath);
 if(contributionScene.snapshotHash!==source.snapshotHash)throw new Error('Profile and spatial scene snapshots differ; refusing mixed data');
 const live = {
   contributionScene,
+  profileBlobSha: payload.sha,
   sceneBlobSha: scenePayload.sha,
   meshSignature,
   meshes,
